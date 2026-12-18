@@ -372,3 +372,29 @@ body {
 .lista-resultado .acertou::marker {
   color: var(--cor-destaque);
 }
+
+/* Diagramas de movimento */
+.diagrama {
+  display: block;
+  width: 100%;
+  max-width: 20rem;
+  height: auto;
+}
+
+.diagrama-seta {
+  fill: none;
+  stroke: var(--cor-primaria);
+  stroke-width: 6;
+  stroke-linecap: round;
+}
+
+.diagrama-ponta,
+.diagrama-objeto {
+  fill: var(--cor-primaria);
+}
+
+.diagrama-objeto-vazado {
+  fill: var(--cor-superficie);
+  stroke: var(--cor-primaria);
+  stroke-width: 4;
+}
