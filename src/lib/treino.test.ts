@@ -5,7 +5,8 @@ import {
   lerCalibracao,
   registrarTreino,
   salvarCalibracao,
-  type Pergunta,
+  sortearPedidos,
+  type Resposta,
 } from './treino'
 
 function localStorageDeTeste() {
@@ -16,11 +17,7 @@ function localStorageDeTeste() {
   }
 }
 
-const perguntas: Pergunta[] = [
-  { texto: 'Pergunta A', resposta: 'sim' },
-  { texto: 'Pergunta B', resposta: 'nao' },
-  { texto: 'Pergunta C', resposta: 'sim' },
-]
+const pedidos: Resposta[] = ['sim', 'nao', 'sim']
 
 describe('calibração', () => {
   beforeEach(() => vi.stubGlobal('localStorage', localStorageDeTeste()))
@@ -46,19 +43,40 @@ describe('calibração', () => {
     expect(JSON.parse(localStorage.getItem('oscila:calibracoes')!)).toHaveLength(1)
   })
 
-  it('não aceita o mesmo movimento para sim e não', () => {
+  it('não aceita o mesmo movimento para sim e não, nem "nenhum movimento"', () => {
     expect(() => salvarCalibracao('pendulo', 'vertical', 'vertical')).toThrow()
+    expect(() => salvarCalibracao('pendulo', 'nenhum', 'vertical')).toThrow()
     expect(lerCalibracao('pendulo')).toBeNull()
+  })
+
+  it('aceita as diagonais e o infinito', () => {
+    salvarCalibracao('pendulo', 'diagonal-direita', 'infinito')
+    expect(lerCalibracao('pendulo')).toMatchObject({ sim: 'diagonal-direita', nao: 'infinito' })
   })
 })
 
 describe('avaliação do treino', () => {
   it('compara o movimento visto com o movimento calibrado para a resposta', () => {
-    const r = avaliar(perguntas, ['vertical', 'horizontal', 'horario'], { sim: 'vertical', nao: 'horizontal' })
+    const r = avaliar(pedidos, ['vertical', 'horizontal', 'nenhum'], { sim: 'vertical', nao: 'horizontal' })
     expect(r.acertos).toBe(2)
     expect(r.total).toBe(3)
     expect(r.itens.map((i) => i.acertou)).toEqual([true, true, false])
     expect(r.itens[2].movimentoEsperado).toBe('vertical')
+  })
+})
+
+describe('sorteio dos pedidos', () => {
+  it('tem metade sim e metade não', () => {
+    const p = sortearPedidos(10)
+    expect(p).toHaveLength(10)
+    expect(p.filter((r) => r === 'sim')).toHaveLength(5)
+    expect(p.filter((r) => r === 'nao')).toHaveLength(5)
+  })
+
+  it('muda a ordem conforme o sorteio', () => {
+    const a = sortearPedidos(10, () => 0)
+    const b = sortearPedidos(10, () => 0.99)
+    expect(a).not.toEqual(b)
   })
 })
 

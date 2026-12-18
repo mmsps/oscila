@@ -5,10 +5,13 @@ import { nomesDosMovimentos, type Movimento } from '../../lib/instrumentos'
 // Vertical: entre dois objetos iguais. Horizontal: entre dois objetos diferentes.
 // Os textos ficam fora do desenho, em src/content.
 
+export type MovimentoDoDiagrama = Extract<Movimento, 'vertical' | 'horizontal' | 'horario' | 'antihorario'>
+export const movimentosDoDiagrama: MovimentoDoDiagrama[] = ['vertical', 'horizontal', 'horario', 'antihorario']
+
 const CX = 120
 const CY = 100
 
-export default function DiagramaDeMovimento({ movimento }: { movimento: Movimento }) {
+export default function DiagramaDeMovimento({ movimento }: { movimento: MovimentoDoDiagrama }) {
   const seta = useId()
   const pontas = { markerStart: `url(#${seta})`, markerEnd: `url(#${seta})` }
 

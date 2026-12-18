@@ -273,6 +273,11 @@ body {
   margin: 1rem auto;
 }
 
+.alvo.compacto {
+  width: min(60vw, 28dvh, 16rem);
+  margin: 0.5rem auto 1rem;
+}
+
 .alvo-anel {
   fill: none;
   stroke: var(--cor-borda);
@@ -397,4 +402,15 @@ body {
   fill: var(--cor-superficie);
   stroke: var(--cor-primaria);
   stroke-width: 4;
+}
+
+.fonte {
+  margin-top: 2rem;
+  font-size: 0.8rem;
+  line-height: 1.5;
+  color: var(--cor-texto-suave);
+}
+
+.treino .lista-passo {
+  margin-bottom: 0;
 }
