@@ -531,21 +531,31 @@ body {
   height: 100%;
 }
 
-.grafico-aberto-titulo {
+.grafico-aberto-topo {
   position: absolute;
-  top: max(0.75rem, env(safe-area-inset-top));
+  top: max(0.5rem, env(safe-area-inset-top));
   left: max(1rem, env(safe-area-inset-left));
-  margin: 0;
+  right: max(1rem, env(safe-area-inset-right));
+  display: flex;
+  align-items: flex-start;
+  gap: 0.75rem;
+}
+
+.grafico-aberto-titulo {
+  flex: 1;
+  min-width: 0;
+  margin: 0.25rem 0 0;
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
   font-size: 0.95rem;
   font-weight: 500;
   color: var(--cor-texto-suave);
 }
 
 .grafico-aberto-acoes {
-  position: absolute;
-  top: max(0.5rem, env(safe-area-inset-top));
-  right: max(1rem, env(safe-area-inset-right));
   display: flex;
+  flex: none;
   gap: 0.5rem;
 }
 
@@ -559,6 +569,40 @@ body {
   font: inherit;
   font-size: 0.9rem;
   cursor: pointer;
+}
+
+@media (max-width: 700px) {
+  .grafico-aberto-acoes {
+    gap: 0.35rem;
+  }
+
+  .grafico-aberto-acoes .botao-discreto {
+    padding: 0.5rem 0.6rem;
+    font-size: 0.85rem;
+  }
+}
+
+.botao-discreto:disabled {
+  opacity: 0.6;
+  cursor: progress;
+}
+
+.grafico-aberto-erro {
+  position: absolute;
+  bottom: max(0.5rem, env(safe-area-inset-bottom));
+  left: 50%;
+  transform: translateX(-50%);
+  margin: 0;
+  padding: 0.4rem 0.8rem;
+  border-radius: 0.6rem;
+  background: var(--cor-superficie);
+  color: var(--cor-texto);
+  font-size: 0.9rem;
+}
+
+/* A linha "Oscila" só aparece na impressão. */
+.grafico-aberto-rodape {
+  display: none;
 }
 
 .botao-discreto:focus-visible {
@@ -614,5 +658,57 @@ body {
 @media (prefers-reduced-motion: reduce) {
   .girar-celular {
     animation: none;
+  }
+}
+
+/* Impressão: só o gráfico, numa folha A4 deitada, com o nome em cima e "Oscila" embaixo. */
+@page {
+  size: A4 landscape;
+  margin: 12mm;
+}
+
+@media print {
+  .menu,
+  .grafico-aberto-acoes,
+  .grafico-aberto-erro,
+  .girar {
+    display: none !important;
+  }
+
+  body {
+    background: #fff;
+  }
+
+  .grafico-aberto {
+    position: static;
+    display: block;
+    padding: 0;
+    background: #fff;
+  }
+
+  .grafico-aberto-topo {
+    position: static;
+  }
+
+  .grafico-aberto-titulo {
+    margin: 0 0 4mm;
+    white-space: normal;
+    font-size: 16pt;
+    color: var(--cor-texto);
+  }
+
+  .grafico-aberto .grafico {
+    width: 100%;
+    height: auto;
+    max-height: 160mm;
+    print-color-adjust: exact;
+    -webkit-print-color-adjust: exact;
+  }
+
+  .grafico-aberto-rodape {
+    display: block;
+    margin: 3mm 0 0;
+    font-size: 8pt;
+    color: #9a9ea8;
   }
 }
