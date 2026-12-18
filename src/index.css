@@ -130,3 +130,123 @@ body {
   outline: 2px solid var(--cor-destaque);
   outline-offset: -4px;
 }
+
+/* Passo a passo guiado */
+.passo-a-passo h1 {
+  margin-bottom: 0.75rem;
+  font-size: 0.95rem;
+  font-weight: 500;
+  color: var(--cor-texto-suave);
+}
+
+.passo-a-passo h2 {
+  margin: 1.5rem 0 1rem;
+  font-size: 1.6rem;
+  font-weight: 500;
+  color: var(--cor-primaria);
+  outline: none;
+}
+
+.subtitulo {
+  margin-top: -0.75rem;
+  color: var(--cor-destaque);
+  font-weight: 600;
+}
+
+.nota {
+  color: var(--cor-texto-suave);
+  font-size: 0.95rem;
+}
+
+.progresso {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+}
+
+.progresso-texto {
+  font-size: 0.85rem;
+  color: var(--cor-texto-suave);
+}
+
+.progresso-trilho {
+  height: 0.4rem;
+  border-radius: 1rem;
+  background: var(--cor-borda);
+  overflow: hidden;
+}
+
+.progresso-barra {
+  height: 100%;
+  border-radius: 1rem;
+  background: var(--cor-destaque);
+  transition: width 0.3s ease;
+}
+
+.citacao {
+  margin: 0 0 1rem;
+  padding: 1rem 1.25rem;
+  border-left: 3px solid var(--cor-destaque);
+  border-radius: 0 0.75rem 0.75rem 0;
+  background: var(--cor-superficie);
+  font-size: 1.1rem;
+  line-height: 1.6;
+  font-style: italic;
+}
+
+.lista-passo {
+  margin: 0 0 1rem;
+  padding-left: 1.25rem;
+  line-height: 1.6;
+}
+
+.lista-passo li + li {
+  margin-top: 0.75rem;
+}
+
+.botoes {
+  display: flex;
+  gap: 0.75rem;
+  margin-top: 2rem;
+}
+
+.botao {
+  flex: 1;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 3rem;
+  padding: 0.75rem 1rem;
+  border-radius: 0.75rem;
+  border: 1px solid var(--cor-primaria);
+  font: inherit;
+  font-weight: 600;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.botao.primario {
+  background: var(--cor-primaria);
+  color: var(--cor-superficie);
+}
+
+.botao.secundario {
+  background: transparent;
+  color: var(--cor-primaria);
+}
+
+.botao:disabled {
+  opacity: 0.35;
+  cursor: default;
+}
+
+.botao:focus-visible {
+  outline: 2px solid var(--cor-destaque);
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .progresso-barra {
+    transition: none;
+  }
+}
