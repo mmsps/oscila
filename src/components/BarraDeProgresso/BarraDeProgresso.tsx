@@ -1,10 +1,11 @@
 type Props = {
   atual: number // começa em 1
   total: number
+  prefixo?: string
 }
 
-export default function BarraDeProgresso({ atual, total }: Props) {
-  const rotulo = `Passo ${atual} de ${total}`
+export default function BarraDeProgresso({ atual, total, prefixo = 'Passo' }: Props) {
+  const rotulo = `${prefixo} ${atual} de ${total}`
   return (
     <div className="progresso">
       <span className="progresso-texto">{rotulo}</span>
