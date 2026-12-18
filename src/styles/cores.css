@@ -1,0 +1,12 @@
+/* Todas as cores do app ficam aqui. */
+:root {
+  --cor-fundo: #f6f3ee;
+  --cor-superficie: #fffdf9;
+  --cor-texto: #2b313b;
+  --cor-texto-suave: #5f6673;
+  --cor-primaria: #3f4a5c;
+  --cor-destaque: #7d9a8c;
+  --cor-borda: #e4ded4;
+  --cor-aviso-fundo: #eef3ef;
+  --cor-aviso-borda: #b9cdc2;
+}
