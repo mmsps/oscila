@@ -1,26 +1,59 @@
 {
   "instrumento": "pendulo",
   "titulo": "Treinar sim e não",
+  "fonte": "Adaptado do Pequeno Manual do Pêndulo, de Julien Lejamble, na tradução de Maria Fernanda Coelho e edição de subtil.net, sob a licença CC BY-SA 4.0.",
   "preparo": {
-    "titulo": "Prepare o celular",
-    "texto": "Deite o celular na mesa e segure o pêndulo sobre a cruz, no centro do alvo."
+    "titulo": "Prepare-se",
+    "blocos": [
+      {
+        "tipo": "paragrafo",
+        "texto": "Deite o celular na mesa e segure o pêndulo sobre a cruz, no centro do alvo."
+      },
+      {
+        "tipo": "lista",
+        "itens": [
+          {
+            "rotulo": "Como segurar",
+            "texto": "Segure o fio com firmeza, mas sem esticar, para que o peso se mova com toda a liberdade. Uma forma simples é segurar com a mão dominante, entre o polegar e o indicador, com o fio dentro da mão e o peso pendurado sob o indicador."
+          },
+          {
+            "rotulo": "Acalme a mente",
+            "texto": "Use a respiração, uma meditação ou outro meio da sua escolha. Fique leve e descontraído, de olhos abertos."
+          }
+        ]
+      }
+    ]
   },
   "calibracao": {
     "sim": {
-      "titulo": "Calibrar o sim",
-      "texto": "Peça ao pêndulo que mostre o seu sim. Qual movimento ele fez?"
+      "titulo": "Primeiro contato: o seu sim",
+      "texto": "Peça ao pêndulo que mostre o seu “sim” e observe o movimento. De agora em diante, ele será o sinal do “sim” para você. Qual movimento ele fez?"
     },
     "nao": {
-      "titulo": "Calibrar o não",
-      "texto": "Agora peça ao pêndulo que mostre o seu não. Qual movimento ele fez?"
+      "titulo": "Segundo contato: o seu não",
+      "texto": "Seguindo o mesmo processo, descubra qual movimento significa o “não” para você. Qual movimento ele fez?"
+    },
+    "verificar": {
+      "titulo": "Verifique",
+      "texto": "Relaxe a mente, esqueça o pedido e veja o pêndulo parar de se mover. Depois, repita a experiência algumas vezes para verificar o resultado. O movimento se repetiu?"
+    },
+    "mudou": "Se as respostas mudarem, é melhor tentar de novo mais tarde, pois você pode estar agitado demais.",
+    "convencao": {
+      "titulo": "Sua convenção",
+      "texto": "Se outras pessoas tiverem convenções diferentes da sua, isso não tem importância e não deve fazer você duvidar dela nem mudá-la: foi você quem a estabeleceu."
     }
   },
   "pratica": {
-    "texto": "Faça a pergunta, observe o pêndulo e marque o movimento que você viu."
+    "texto": "Concentre-se no pedido, e não na resposta. Marque o movimento que você viu e deixe o pêndulo parar antes do próximo pedido.",
+    "pedidos": {
+      "sim": "Pêndulo, me dê um sim.",
+      "nao": "Pêndulo, me dê um não."
+    },
+    "quantidade": 10
   },
-  "semPerguntas": "As perguntas do treino ainda não foram adicionadas.",
   "resultado": {
-    "titulo": "Treino concluído"
-  },
-  "perguntas": []
+    "titulo": "Treino concluído",
+    "todasCertas": "Fique contente: você acaba de lançar a pedra fundamental de uma relação benéfica entre duas partes de si mesmo.",
+    "algumasErradas": "Se as respostas mudaram, é melhor tentar de novo mais tarde, com a mente mais calma."
+  }
 }

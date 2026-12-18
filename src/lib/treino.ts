@@ -18,10 +18,8 @@ export type RegistroDeTreino = {
   calibracao: { sim: Movimento; nao: Movimento }
 }
 
-export type Pergunta = { texto: string; resposta: Resposta }
-
 export type ItemDoResultado = {
-  pergunta: Pergunta
+  esperada: Resposta
   movimentoEsperado: Movimento
   movimentoVisto: Movimento
   acertou: boolean
@@ -49,25 +47,37 @@ export function salvarCalibracao(
   quando: Date = new Date(),
 ): Calibracao {
   if (sim === nao) throw new Error('O sim e o não precisam ser movimentos diferentes.')
+  if (sim === 'nenhum' || nao === 'nenhum') throw new Error('A convenção precisa de um movimento.')
   const calibracao = { instrumento, sim, nao, calibradaEm: quando.toISOString() }
   const outras = lista<Calibracao>(CHAVE_CALIBRACOES).filter((c) => c.instrumento !== instrumento)
   gravar(CHAVE_CALIBRACOES, [...outras, calibracao])
   return calibracao
 }
 
+// Pedidos da prática ("me dê um sim" / "me dê um não"): metade de cada, em ordem sorteada.
+
+export function sortearPedidos(quantidade: number, aleatorio: () => number = Math.random): Resposta[] {
+  const pedidos: Resposta[] = Array.from({ length: quantidade }, (_, i) => (i % 2 === 0 ? 'sim' : 'nao'))
+  for (let i = pedidos.length - 1; i > 0; i--) {
+    const j = Math.floor(aleatorio() * (i + 1))
+    ;[pedidos[i], pedidos[j]] = [pedidos[j], pedidos[i]]
+  }
+  return pedidos
+}
+
 // Resultado de um treino.
 
 export function avaliar(
-  perguntas: Pergunta[],
+  esperadas: Resposta[],
   vistos: Movimento[],
   calibracao: Pick<Calibracao, 'sim' | 'nao'>,
 ): { acertos: number; total: number; itens: ItemDoResultado[] } {
-  const itens = perguntas.map((pergunta, i) => {
-    const movimentoEsperado = calibracao[pergunta.resposta]
+  const itens = esperadas.map((esperada, i) => {
+    const movimentoEsperado = calibracao[esperada]
     const movimentoVisto = vistos[i]
-    return { pergunta, movimentoEsperado, movimentoVisto, acertou: movimentoVisto === movimentoEsperado }
+    return { esperada, movimentoEsperado, movimentoVisto, acertou: movimentoVisto === movimentoEsperado }
   })
-  return { acertos: itens.filter((i) => i.acertou).length, total: perguntas.length, itens }
+  return { acertos: itens.filter((i) => i.acertou).length, total: esperadas.length, itens }
 }
 
 // Histórico de treinos, do mais antigo para o mais recente. Guarda os últimos 100.

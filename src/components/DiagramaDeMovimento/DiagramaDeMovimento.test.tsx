@@ -1,10 +1,9 @@
 import { describe, expect, it } from 'vitest'
 import { renderToString } from 'react-dom/server'
-import DiagramaDeMovimento from './DiagramaDeMovimento'
-import { movimentosDoInstrumento } from '../../lib/instrumentos'
+import DiagramaDeMovimento, { movimentosDoDiagrama } from './DiagramaDeMovimento'
 
 describe('diagrama de movimento', () => {
-  it.each(movimentosDoInstrumento.pendulo)('desenha o movimento %s com seta e descrição', (movimento) => {
+  it.each(movimentosDoDiagrama)('desenha o movimento %s com seta e descrição', (movimento) => {
     const html = renderToString(<DiagramaDeMovimento movimento={movimento} />)
     expect(html).toContain('role="img"')
     expect(html).toMatch(/aria-label="Movimento [a-zá-ú -]+"/)
