@@ -414,3 +414,190 @@ body {
 .treino .lista-passo {
   margin-bottom: 0;
 }
+
+/* Gráficos de radiestesia */
+.grafico {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.grafico-fundo {
+  fill: var(--cor-superficie);
+}
+
+.grafico-divisoria {
+  stroke: var(--cor-texto-suave);
+  stroke-width: 1.5;
+}
+
+.grafico-borda {
+  fill: none;
+  stroke: var(--cor-primaria);
+  stroke-width: 10;
+}
+
+.grafico-base {
+  stroke: var(--cor-texto-suave);
+  stroke-width: 1.5;
+}
+
+.grafico-centro {
+  fill: var(--cor-fundo);
+  stroke: var(--cor-destaque);
+  stroke-width: 2.5;
+}
+
+.grafico-ponto {
+  fill: var(--cor-primaria);
+}
+
+.grafico-rotulo {
+  fill: var(--cor-texto);
+  font-family: inherit;
+}
+
+.lista-graficos {
+  display: grid;
+  gap: 1rem;
+  margin: 1.5rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.cartao-grafico {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  width: 100%;
+  padding: 1rem;
+  border: 1px solid var(--cor-borda);
+  border-radius: 0.75rem;
+  background: var(--cor-superficie);
+  color: var(--cor-texto);
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+}
+
+.cartao-grafico .grafico {
+  margin-bottom: 0.5rem;
+}
+
+.cartao-grafico-titulo {
+  font-weight: 600;
+  color: var(--cor-primaria);
+}
+
+.cartao-grafico .nota {
+  margin: 0;
+}
+
+.cartao-grafico:focus-visible {
+  outline: 2px solid var(--cor-destaque);
+  outline-offset: 2px;
+}
+
+/* Gráfico aberto em tela cheia */
+.grafico-aberto {
+  position: fixed;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: max(2.75rem, env(safe-area-inset-top)) max(1rem, env(safe-area-inset-right))
+    max(0.75rem, env(safe-area-inset-bottom)) max(1rem, env(safe-area-inset-left));
+  background: var(--cor-fundo);
+}
+
+.grafico-aberto .grafico {
+  width: auto;
+  max-width: 100%;
+  height: 100%;
+}
+
+.grafico-aberto-titulo {
+  position: absolute;
+  top: max(0.75rem, env(safe-area-inset-top));
+  left: max(1rem, env(safe-area-inset-left));
+  margin: 0;
+  font-size: 0.95rem;
+  font-weight: 500;
+  color: var(--cor-texto-suave);
+}
+
+.grafico-aberto-acoes {
+  position: absolute;
+  top: max(0.5rem, env(safe-area-inset-top));
+  right: max(1rem, env(safe-area-inset-right));
+  display: flex;
+  gap: 0.5rem;
+}
+
+.botao-discreto {
+  min-height: 2.75rem;
+  padding: 0.5rem 0.9rem;
+  border: 1px solid var(--cor-borda);
+  border-radius: 0.6rem;
+  background: var(--cor-superficie);
+  color: var(--cor-primaria);
+  font: inherit;
+  font-size: 0.9rem;
+  cursor: pointer;
+}
+
+.botao-discreto:focus-visible {
+  outline: 2px solid var(--cor-destaque);
+  outline-offset: 2px;
+}
+
+.girar {
+  position: fixed;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+  padding: 2rem;
+  background: var(--cor-fundo);
+  text-align: center;
+}
+
+.girar p {
+  margin: 0;
+  font-size: 1.2rem;
+  color: var(--cor-primaria);
+}
+
+.girar .botao {
+  flex: none;
+  min-width: 10rem;
+}
+
+.girar-icone {
+  width: 5rem;
+  height: 5rem;
+  fill: none;
+  stroke: var(--cor-primaria);
+  stroke-width: 2.5;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.girar-celular {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: girar 2.4s ease-in-out infinite;
+}
+
+@keyframes girar {
+  0%, 30% { transform: rotate(0deg); }
+  60%, 100% { transform: rotate(-90deg); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .girar-celular {
+    animation: none;
+  }
+}

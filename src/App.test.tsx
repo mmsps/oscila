@@ -11,6 +11,28 @@ const telas = [
   { rota: '/sobre', titulo: 'Sobre' },
 ]
 
+describe('gráfico aberto', () => {
+  it('abre um gráfico em tela cheia, sem o menu', () => {
+    const html = renderToString(
+      <MemoryRouter initialEntries={['/graficos/sim-nao-talvez']}>
+        <App />
+      </MemoryRouter>,
+    )
+    expect(html).toContain('Sim, Não e Talvez')
+    expect(html).toContain('class="grafico"')
+    expect(html).not.toContain('aria-label="Menu principal"')
+  })
+
+  it('avisa quando o gráfico não existe', () => {
+    const html = renderToString(
+      <MemoryRouter initialEntries={['/graficos/nao-existe']}>
+        <App />
+      </MemoryRouter>,
+    )
+    expect(html).toContain('não foi encontrado')
+  })
+})
+
 describe('navegação', () => {
   it.each(telas)('abre a tela $rota com o título "$titulo" e o menu', ({ rota, titulo }) => {
     const html = renderToString(

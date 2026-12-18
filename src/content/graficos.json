@@ -1,0 +1,19 @@
+{
+  "titulo": "Gráficos",
+  "introducao": "Escolha um gráfico. Ele abre em tela cheia, na horizontal. Deite o celular na mesa, segure o pêndulo sobre o pequeno semicírculo do centro e veja para qual setor ele oscila.",
+  "girar": "Gire o celular para a horizontal.",
+  "graficos": [
+    {
+      "id": "sim-nao-talvez",
+      "titulo": "Sim, Não e Talvez",
+      "descricao": "Para perguntas de resposta sim ou não.",
+      "setores": ["Sim", "Talvez", "Não"]
+    },
+    {
+      "id": "porcentagem",
+      "titulo": "De 0 a 100%",
+      "descricao": "Para respostas que possam ser medidas em porcentagem.",
+      "setores": ["0", "10", "20", "30", "40", "50", "60", "70", "80", "90", "100"]
+    }
+  ]
+}
