@@ -1,5 +1,6 @@
 import { describe, expect, it } from 'vitest'
-import { buscarGrafico, graficos } from './graficos'
+import { aneisDoGrafico, buscarGrafico, descreverGrafico, graficos } from './graficos'
+import { textoDoSetor } from '../lib/graficos'
 
 describe('definições dos gráficos', () => {
   it('tem os textos da tela', () => {
@@ -11,8 +12,16 @@ describe('definições dos gráficos', () => {
   it.each(graficos.graficos)('o gráfico "$id" é válido', (g) => {
     expect(g.id).toMatch(/^[a-z0-9]+(-[a-z0-9]+)*$/)
     expect(g.titulo.trim()).not.toBe('')
-    expect(g.setores.length).toBeGreaterThanOrEqual(2)
-    for (const s of g.setores) expect(s.trim()).not.toBe('')
+    // ou setores, ou anéis
+    expect(!!g.setores !== !!g.aneis).toBe(true)
+    for (const anel of aneisDoGrafico(g)) {
+      expect(anel.setores.length).toBeGreaterThanOrEqual(2)
+      if (anel.espessura !== undefined) expect(anel.espessura).toBeGreaterThan(0)
+      for (const s of anel.setores) {
+        expect(textoDoSetor(s).trim()).not.toBe('')
+        if (typeof s !== 'string' && s.cor !== undefined) expect(s.cor).toMatch(/^#[0-9a-f]{6}$/i)
+      }
+    }
   })
 
   it('não repete identificadores', () => {
@@ -23,5 +32,13 @@ describe('definições dos gráficos', () => {
   it('encontra um gráfico pelo identificador', () => {
     expect(buscarGrafico('sim-nao-talvez')?.setores).toEqual(['Sim', 'Talvez', 'Não'])
     expect(buscarGrafico('nao-existe')).toBeUndefined()
+  })
+
+  it('descreve todos os anéis para leitores de tela', () => {
+    const aura = buscarGrafico('aura')!
+    const descricao = descreverGrafico(aura)
+    expect(descricao).toContain('0%')
+    expect(descricao).toContain('Encolhida')
+    expect(descricao.split('; ')).toHaveLength(aneisDoGrafico(aura).length)
   })
 })

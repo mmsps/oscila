@@ -1,30 +1,35 @@
 import { ALTURA, CX, CY, LARGURA, RAIO, RAIO_CENTRO, desenharGrafico } from '../../lib/graficos'
-import type { DefinicaoDeGrafico } from '../../content/graficos'
+import { aneisDoGrafico, descreverGrafico, type DefinicaoDeGrafico } from '../../content/graficos'
+
+const arco = (r: number) => `M${CX - r} ${CY} A${r} ${r} 0 0 1 ${CX + r} ${CY}`
 
 export default function Grafico({ definicao }: { definicao: DefinicaoDeGrafico }) {
-  const { divisorias, rotulos } = desenharGrafico(definicao.setores)
+  const { fatias, divisorias, limites, rotulos } = desenharGrafico(aneisDoGrafico(definicao))
   return (
     <svg
       className="grafico"
       viewBox={`0 0 ${LARGURA} ${ALTURA}`}
       role="img"
-      aria-label={`${definicao.titulo}: ${definicao.setores.join(', ')}`}
+      aria-label={`${definicao.titulo}: ${descreverGrafico(definicao)}`}
     >
-      <path className="grafico-fundo" d={`M${CX - RAIO} ${CY} A${RAIO} ${RAIO} 0 0 1 ${CX + RAIO} ${CY} Z`} />
+      <path className="grafico-fundo" d={`${arco(RAIO)} Z`} />
+      {fatias.map((f, i) => (
+        <path key={i} d={f.d} fill={f.cor} />
+      ))}
       {divisorias.map((l, i) => (
         <line key={i} className="grafico-divisoria" {...l} />
       ))}
-      <path className="grafico-borda" d={`M${CX - RAIO} ${CY} A${RAIO} ${RAIO} 0 0 1 ${CX + RAIO} ${CY}`} />
+      {limites.map((r) => (
+        <path key={r} className="grafico-limite" d={arco(r)} />
+      ))}
+      <path className="grafico-borda" d={arco(RAIO)} />
       <line className="grafico-base" x1={CX - RAIO} y1={CY} x2={CX + RAIO} y2={CY} />
-      <path
-        className="grafico-centro"
-        d={`M${CX - RAIO_CENTRO} ${CY} A${RAIO_CENTRO} ${RAIO_CENTRO} 0 0 1 ${CX + RAIO_CENTRO} ${CY} Z`}
-      />
+      <path className="grafico-centro" d={`${arco(RAIO_CENTRO)} Z`} />
       <circle className="grafico-ponto" cx={CX} cy={CY - 2} r="5" />
       {rotulos.map((r, i) => (
         <text
           key={i}
-          className="grafico-rotulo"
+          className={r.claro ? 'grafico-rotulo claro' : 'grafico-rotulo'}
           x={r.x}
           y={r.y}
           fontSize={r.tamanho}

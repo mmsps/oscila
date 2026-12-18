@@ -23,6 +23,7 @@ export default function Graficos() {
               <Grafico definicao={g} />
               <span className="cartao-grafico-titulo">{g.titulo}</span>
               {g.descricao && <span className="nota">{g.descricao}</span>}
+              {g.fonte && <span className="cartao-grafico-fonte">{g.fonte}</span>}
             </button>
           </li>
         ))}

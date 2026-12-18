@@ -437,6 +437,12 @@ body {
   stroke-width: 10;
 }
 
+.grafico-limite {
+  fill: none;
+  stroke: var(--cor-texto-suave);
+  stroke-width: 1.5;
+}
+
 .grafico-base {
   stroke: var(--cor-texto-suave);
   stroke-width: 1.5;
@@ -455,6 +461,10 @@ body {
 .grafico-rotulo {
   fill: var(--cor-texto);
   font-family: inherit;
+}
+
+.grafico-rotulo.claro {
+  fill: var(--cor-superficie);
 }
 
 .lista-graficos {
@@ -487,6 +497,11 @@ body {
 .cartao-grafico-titulo {
   font-weight: 600;
   color: var(--cor-primaria);
+}
+
+.cartao-grafico-fonte {
+  font-size: 0.8rem;
+  color: var(--cor-texto-suave);
 }
 
 .cartao-grafico .nota {

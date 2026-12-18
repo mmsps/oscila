@@ -7,13 +7,374 @@
       "id": "sim-nao-talvez",
       "titulo": "Sim, Não e Talvez",
       "descricao": "Para perguntas de resposta sim ou não.",
-      "setores": ["Sim", "Talvez", "Não"]
+      "setores": [
+        "Sim",
+        "Talvez",
+        "Não"
+      ]
     },
     {
       "id": "porcentagem",
       "titulo": "De 0 a 100%",
       "descricao": "Para respostas que possam ser medidas em porcentagem.",
-      "setores": ["0", "10", "20", "30", "40", "50", "60", "70", "80", "90", "100"]
+      "setores": [
+        "0",
+        "10",
+        "20",
+        "30",
+        "40",
+        "50",
+        "60",
+        "70",
+        "80",
+        "90",
+        "100"
+      ]
+    },
+    {
+      "id": "raios",
+      "titulo": "Raios",
+      "descricao": "Os doze raios, cada um com a sua cor.",
+      "fonte": "Baseado em gráfico criado com subtil.net.",
+      "setores": [
+        {
+          "texto": "Raio 1",
+          "cor": "#4f5bff"
+        },
+        {
+          "texto": "Raio 2",
+          "cor": "#ffdd70"
+        },
+        {
+          "texto": "Raio 3",
+          "cor": "#ff5cbf"
+        },
+        {
+          "texto": "Raio 4",
+          "cor": "#ffffff"
+        },
+        {
+          "texto": "Raio 5",
+          "cor": "#4dff73"
+        },
+        {
+          "texto": "Raio 6",
+          "cor": "#e8394a"
+        },
+        {
+          "texto": "Raio 7",
+          "cor": "#cc8ee4"
+        },
+        {
+          "texto": "Raio 8",
+          "cor": "#99f8ff"
+        },
+        {
+          "texto": "Raio 9",
+          "cor": "#b8001b"
+        },
+        {
+          "texto": "Raio 10",
+          "cor": "#e3ff8a"
+        },
+        {
+          "texto": "Raio 11",
+          "cor": "#fbbb80"
+        },
+        {
+          "texto": "Raio 12",
+          "cor": "#add8e6"
+        }
+      ]
+    },
+    {
+      "id": "aura",
+      "titulo": "Aura",
+      "descricao": "De fora para dentro: porcentagem, cor, tamanho, estado, proteção e sim ou não.",
+      "fonte": "Baseado em gráfico criado com subtil.net.",
+      "aneis": [
+        {
+          "setores": [
+            "0%",
+            "5%",
+            "10%",
+            "15%",
+            "20%",
+            "25%",
+            "30%",
+            "35%",
+            "40%",
+            "45%",
+            "50%",
+            "55%",
+            "60%",
+            "65%",
+            "70%",
+            "75%",
+            "80%",
+            "85%",
+            "90%",
+            "95%",
+            "100%"
+          ],
+          "espessura": 0.8
+        },
+        {
+          "setores": [
+            {
+              "texto": "Verde",
+              "cor": "#00ff00"
+            },
+            {
+              "texto": "Vd. Escuro",
+              "cor": "#006400"
+            },
+            {
+              "texto": "Vd. Floresta",
+              "cor": "#228b22"
+            },
+            {
+              "texto": "Vd. Turquesa",
+              "cor": "#40e0d0"
+            },
+            {
+              "texto": "Azul",
+              "cor": "#0000ff"
+            },
+            {
+              "texto": "Azul Claro",
+              "cor": "#87cefa"
+            },
+            {
+              "texto": "Azul Escuro",
+              "cor": "#1a1a8c"
+            },
+            {
+              "texto": "Azul Índigo",
+              "cor": "#0b3a6e"
+            },
+            {
+              "texto": "Violeta",
+              "cor": "#8a1fd6"
+            },
+            {
+              "texto": "Rosa",
+              "cor": "#ffa0d0"
+            },
+            {
+              "texto": "Rosa Escuro",
+              "cor": "#ff69b4"
+            },
+            {
+              "texto": "Dourada",
+              "cor": "#daa520"
+            },
+            {
+              "texto": "Amarela",
+              "cor": "#ffff00"
+            },
+            {
+              "texto": "Am. Limão",
+              "cor": "#ccff00"
+            },
+            {
+              "texto": "Am. Brilhante",
+              "cor": "#f5d033"
+            },
+            {
+              "texto": "Am. Pálido",
+              "cor": "#ffff99"
+            },
+            {
+              "texto": "Vermelho",
+              "cor": "#d00000"
+            },
+            {
+              "texto": "Vm. Escuro",
+              "cor": "#a00000"
+            },
+            {
+              "texto": "Vm. Brilhante",
+              "cor": "#ff1010"
+            },
+            {
+              "texto": "Vm. Nublado",
+              "cor": "#cd5c5c"
+            },
+            {
+              "texto": "Laranja",
+              "cor": "#ff8c00"
+            },
+            {
+              "texto": "Lj. Escuro",
+              "cor": "#ff6600"
+            },
+            {
+              "texto": "Lj. Claro",
+              "cor": "#ffa500"
+            },
+            {
+              "texto": "Branco",
+              "cor": "#f8f8f8"
+            },
+            {
+              "texto": "Br. Cristalino",
+              "cor": "#ffffff"
+            },
+            {
+              "texto": "Br. Leitoso",
+              "cor": "#eeeeee"
+            },
+            {
+              "texto": "Prateada",
+              "cor": "#c0c0c0"
+            },
+            {
+              "texto": "Cinza",
+              "cor": "#888888"
+            },
+            {
+              "texto": "Preto",
+              "cor": "#000000"
+            }
+          ],
+          "espessura": 2.2
+        },
+        {
+          "setores": [
+            "0 cm",
+            "5 cm",
+            "10 cm",
+            "15 cm",
+            "20 cm",
+            "25 cm",
+            "30 cm",
+            "35 cm",
+            "40 cm",
+            "45 cm",
+            "50 cm",
+            "55 cm",
+            "60 cm",
+            "65 cm",
+            "70 cm",
+            "75 cm",
+            "80 cm",
+            "85 cm",
+            "90 cm",
+            "95 cm",
+            "100 cm",
+            "105 cm",
+            "110 cm",
+            "115 cm",
+            "120 cm",
+            "125 cm",
+            "130 cm",
+            "135 cm",
+            "140 cm",
+            "145 cm",
+            "150 cm",
+            "155 cm",
+            "160 cm",
+            "165 cm",
+            "170 cm",
+            "175 cm",
+            "180 cm",
+            "185 cm",
+            "190 cm",
+            "195 cm",
+            "200 cm +"
+          ],
+          "espessura": 1.6
+        },
+        {
+          "setores": [
+            "Encolhida",
+            "Regular",
+            "Expandida"
+          ],
+          "espessura": 1
+        },
+        {
+          "setores": [
+            "Aberta",
+            "Média",
+            "Fechada"
+          ],
+          "espessura": 0.9
+        },
+        {
+          "setores": [
+            "Não",
+            "Sim"
+          ],
+          "espessura": 0.8
+        }
+      ]
+    },
+    {
+      "id": "relacionamentos",
+      "titulo": "Relacionamentos",
+      "descricao": "De fora para dentro: aspectos da relação, plano e duração.",
+      "fonte": "Baseado em gráfico criado com subtil.net.",
+      "aneis": [
+        {
+          "setores": [
+            "Atração física",
+            "Amizade",
+            "Indecisão / Confusão",
+            "Triângulo amoroso",
+            "Casual",
+            "Falsidade",
+            "Traição",
+            "Possessividade",
+            "Ciúme",
+            "Amor",
+            "Flerte",
+            "Paixão",
+            "Mágoa",
+            "Compromisso",
+            "Ego",
+            "Dependência",
+            "Controle",
+            "Cumplicidade",
+            "Namoro",
+            "Desconfiança",
+            "Carência",
+            "Respeito",
+            "Provocar outro(a)",
+            "Raiva / revolta",
+            "Fim",
+            "Fidelidade",
+            "Aventura",
+            "Oscilação",
+            "Afastamento",
+            "Comodismo",
+            "Decepção",
+            "Confiança",
+            "Apoio financeiro",
+            "Conhecer melhor",
+            "Firmar relacionamento"
+          ],
+          "espessura": 2.6
+        },
+        {
+          "setores": [
+            "Física",
+            "Mental",
+            "Emocional",
+            "Espiritual"
+          ],
+          "espessura": 1
+        },
+        {
+          "setores": [
+            "Curta",
+            "Média",
+            "Longa"
+          ],
+          "espessura": 0.9
+        }
+      ]
     }
   ]
 }
