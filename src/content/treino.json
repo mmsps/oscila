@@ -1,0 +1,26 @@
+{
+  "instrumento": "pendulo",
+  "titulo": "Treinar sim e não",
+  "preparo": {
+    "titulo": "Prepare o celular",
+    "texto": "Deite o celular na mesa e segure o pêndulo sobre a cruz, no centro do alvo."
+  },
+  "calibracao": {
+    "sim": {
+      "titulo": "Calibrar o sim",
+      "texto": "Peça ao pêndulo que mostre o seu sim. Qual movimento ele fez?"
+    },
+    "nao": {
+      "titulo": "Calibrar o não",
+      "texto": "Agora peça ao pêndulo que mostre o seu não. Qual movimento ele fez?"
+    }
+  },
+  "pratica": {
+    "texto": "Faça a pergunta, observe o pêndulo e marque o movimento que você viu."
+  },
+  "semPerguntas": "As perguntas do treino ainda não foram adicionadas.",
+  "resultado": {
+    "titulo": "Treino concluído"
+  },
+  "perguntas": []
+}
