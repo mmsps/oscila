@@ -2,6 +2,7 @@ import { describe, expect, it } from 'vitest'
 import { renderToString } from 'react-dom/server'
 import { MemoryRouter } from 'react-router'
 import App from './App'
+import pacote from '../package.json'
 
 const telas = [
   { rota: '/', titulo: 'Oscila' },
@@ -30,6 +31,17 @@ describe('gráfico aberto', () => {
       </MemoryRouter>,
     )
     expect(html).toContain('não foi encontrado')
+  })
+})
+
+describe('sobre', () => {
+  it('mostra a versão do app', () => {
+    const html = renderToString(
+      <MemoryRouter initialEntries={['/sobre']}>
+        <App />
+      </MemoryRouter>,
+    )
+    expect(html).toContain(`Versão ${pacote.version}`)
   })
 })
 
