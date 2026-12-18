@@ -375,6 +375,315 @@
           "espessura": 0.9
         }
       ]
+    },
+    {
+      "id": "escala-de-consciencia",
+      "titulo": "Escala de consciência",
+      "descricao": "De fora para dentro: a frequência e o nível de consciência.",
+      "fonte": "Baseado em gráfico criado com subtil.net.",
+      "aneis": [
+        {
+          "setores": [
+            "0 Hz",
+            "20 Hz",
+            "30 Hz",
+            "50 Hz",
+            "75 Hz",
+            "100 Hz",
+            "125 Hz",
+            "150 Hz",
+            "175 Hz",
+            "200 Hz",
+            "250 Hz",
+            "310 Hz",
+            "350 Hz",
+            "400 Hz",
+            "430 Hz",
+            "480 Hz",
+            "500 Hz",
+            "520 Hz",
+            "540 Hz",
+            "550 Hz",
+            "580 Hz",
+            "600 Hz",
+            "660 Hz",
+            "720 Hz",
+            "800 Hz",
+            "1000 Hz"
+          ],
+          "espessura": 0.9
+        },
+        {
+          "setores": [
+            {
+              "texto": "Desconstruir a própria vida",
+              "cor": "#fff0ee"
+            },
+            {
+              "texto": "Vergonha · Primitivo",
+              "cor": "#efb3b3"
+            },
+            {
+              "texto": "Culpa · Primitivo",
+              "cor": "#f2c9c9"
+            },
+            {
+              "texto": "Apatia · Primitivo",
+              "cor": "#e8b5b5"
+            },
+            {
+              "texto": "Tristeza · Primitivo",
+              "cor": "#b98e8e"
+            },
+            {
+              "texto": "Medo · Primitivo / Apego",
+              "cor": "#f8c9b0"
+            },
+            {
+              "texto": "Desejo · Apego",
+              "cor": "#dccbb5"
+            },
+            {
+              "texto": "Raiva · Apego",
+              "cor": "#f3d8a6"
+            },
+            {
+              "texto": "Orgulho · Apego",
+              "cor": "#c9baa6"
+            },
+            {
+              "texto": "Coragem · Apego / Movimento",
+              "cor": "#d6cbb0"
+            },
+            {
+              "texto": "Neutralidade · Movimento",
+              "cor": "#eef5c0"
+            },
+            {
+              "texto": "Boa vontade · Intuição",
+              "cor": "#b5d9b0"
+            },
+            {
+              "texto": "Aceitação · Intuição",
+              "cor": "#7c9b77"
+            },
+            {
+              "texto": "Razão · Intuição · Sabedoria",
+              "cor": "#b4dcc9"
+            },
+            {
+              "texto": "Abundância · Sabedoria",
+              "cor": "#82cdea"
+            },
+            {
+              "texto": "Esperança · Sabedoria",
+              "cor": "#b7dcef"
+            },
+            {
+              "texto": "Amor · Sabedoria · Servir",
+              "cor": "#6b97e8"
+            },
+            {
+              "texto": "Entrega · Servir",
+              "cor": "#c9d9f1"
+            },
+            {
+              "texto": "Alegria · Servir",
+              "cor": "#c8ccd4"
+            },
+            {
+              "texto": "Compaixão · Servir",
+              "cor": "#c2d5f5"
+            },
+            {
+              "texto": "Completude · Servir",
+              "cor": "#dfe6f6"
+            },
+            {
+              "texto": "Paz · Servir · Fluir da vida",
+              "cor": "#c1c5f1"
+            },
+            {
+              "texto": "Clareza · Fluir da vida",
+              "cor": "#dcdcf8"
+            },
+            {
+              "texto": "Conexão · Consciente",
+              "cor": "#6a6a78"
+            },
+            {
+              "texto": "Gratidão · Consciente",
+              "cor": "#b1b1cd"
+            },
+            {
+              "texto": "Consciência maior",
+              "cor": "#c9c5e9"
+            }
+          ],
+          "espessura": 3
+        }
+      ]
+    },
+    {
+      "id": "chakras",
+      "titulo": "Chakras",
+      "descricao": "De fora para dentro: o estado, o chakra e a porcentagem.",
+      "fonte": "Baseado em gráfico criado com subtil.net.",
+      "aneis": [
+        {
+          "setores": [
+            "Hipoativo",
+            "Equilibrado",
+            "Hiperativo"
+          ],
+          "espessura": 0.7
+        },
+        {
+          "setores": [
+            {
+              "texto": "Coronário",
+              "cor": "#7646cc"
+            },
+            {
+              "texto": "Frontal",
+              "cor": "#23297a"
+            },
+            {
+              "texto": "Laríngeo",
+              "cor": "#00b8cc"
+            },
+            {
+              "texto": "Cardíaco",
+              "cor": "#56e596"
+            },
+            {
+              "texto": "Plexo Solar",
+              "cor": "#ffc928"
+            },
+            {
+              "texto": "Sacral",
+              "cor": "#ff8c10"
+            },
+            {
+              "texto": "Básico",
+              "cor": "#d1292a"
+            }
+          ],
+          "espessura": 1.2
+        },
+        {
+          "setores": [
+            "0%",
+            "10%",
+            "20%",
+            "30%",
+            "40%",
+            "50%",
+            "60%",
+            "70%",
+            "80%",
+            "90%",
+            "100%"
+          ],
+          "espessura": 1.2
+        }
+      ]
+    },
+    {
+      "id": "objetos-desaparecidos",
+      "titulo": "Busca de objetos desaparecidos",
+      "descricao": "De fora para dentro: direção, assunto, resposta, situação e sim ou não.",
+      "fonte": "Baseado em gráfico criado com subtil.net.",
+      "aneis": [
+        {
+          "setores": [
+            "Norte",
+            "Sul",
+            "Leste",
+            "Oeste"
+          ],
+          "espessura": 0.55
+        },
+        {
+          "setores": [
+            "Dentro da casa",
+            "Distância",
+            "Situação",
+            "Quem pegou"
+          ],
+          "espessura": 0.55
+        },
+        {
+          "setores": [
+            "Sala",
+            "Quarto",
+            "Cozinha",
+            "Banheiro",
+            "Área",
+            "1-2 km",
+            "3-5 km",
+            "6-10 km",
+            "Outro bairro",
+            "Outra cidade",
+            "Está perdido",
+            "Foi roubado",
+            "Quebrou",
+            "Estão procurando o dono",
+            "Escondido",
+            "Parente",
+            "Visita",
+            "Funcionário",
+            "Morador da casa",
+            "Desconhecido"
+          ],
+          "espessura": 3.6
+        },
+        {
+          "setores": [
+            "Mau",
+            "Regular",
+            "Bom",
+            "Ótimo"
+          ],
+          "espessura": 0.7
+        },
+        {
+          "setores": [
+            "Sim",
+            "Não"
+          ],
+          "espessura": 0.55
+        }
+      ]
+    },
+    {
+      "id": "aspectos-do-relacionamento",
+      "titulo": "Aspectos do relacionamento",
+      "descricao": "O que mais pesa numa relação.",
+      "fonte": "Baseado em gráfico criado com subtil.net.",
+      "setores": [
+        "Amor condicional",
+        "Amor incondicional",
+        "Parceiro em potencial",
+        "Atração",
+        "Atração sexual",
+        "Atração financeira",
+        "Estagnar e sufocar",
+        "Possessividade",
+        "Imagem da mãe",
+        "Imagem do pai",
+        "Opostos",
+        "Dívida cármica",
+        "Crianças",
+        "Família",
+        "Amigos",
+        "Apoio financeiro",
+        "Manipulação",
+        "Controle",
+        "Lealdade",
+        "Honestidade",
+        "Confiança"
+      ]
     }
   ]
 }
