@@ -1,7 +1,9 @@
+@import './styles/cores.css';
+
 :root {
   font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
-  color: #2b313b;
-  background: #f6f3ee;
+  color: var(--cor-texto);
+  background: var(--cor-fundo);
   -webkit-text-size-adjust: 100%;
 }
 
@@ -14,28 +16,117 @@ body {
   min-height: 100dvh;
 }
 
-.inicio {
+/* Estrutura: conteúdo em cima, menu fixo embaixo */
+.layout {
   min-height: 100dvh;
   display: flex;
   flex-direction: column;
-  justify-content: center;
+}
+
+.conteudo {
+  flex: 1;
+  width: 100%;
+  max-width: 40rem;
+  margin: 0 auto;
+  padding: 1.5rem 1.25rem calc(5.5rem + env(safe-area-inset-bottom));
+}
+
+.conteudo h1 {
+  margin: 0 0 1rem;
+  font-size: 1.6rem;
+  font-weight: 500;
+  color: var(--cor-primaria);
+}
+
+.conteudo p {
+  margin: 0 0 1rem;
+  line-height: 1.6;
+}
+
+.exemplo {
+  color: var(--cor-texto-suave);
+  font-style: italic;
+}
+
+/* Tela inicial */
+.inicio {
+  display: flex;
+  flex-direction: column;
   align-items: center;
-  gap: 0.75rem;
-  padding: 1.5rem;
   text-align: center;
+  padding-top: 3rem;
 }
 
 .inicio h1 {
-  margin: 0;
   font-size: 2.5rem;
-  font-weight: 500;
   letter-spacing: 0.04em;
-  color: #3f4a5c;
 }
 
 .inicio p {
-  margin: 0;
   max-width: 28rem;
   font-size: 1.1rem;
+}
+
+/* Aviso */
+.aviso {
+  margin: 1rem 0;
+  padding: 1rem 1.25rem;
+  border: 1px solid var(--cor-aviso-borda);
+  border-radius: 0.75rem;
+  background: var(--cor-aviso-fundo);
+  text-align: left;
   line-height: 1.5;
+}
+
+.aviso strong {
+  display: block;
+  margin-bottom: 0.25rem;
+  color: var(--cor-primaria);
+  font-weight: 600;
+}
+
+/* Menu inferior */
+.menu {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: var(--cor-superficie);
+  border-top: 1px solid var(--cor-borda);
+  padding-bottom: env(safe-area-inset-bottom);
+}
+
+.menu ul {
+  display: flex;
+  max-width: 40rem;
+  margin: 0 auto;
+  padding: 0;
+  list-style: none;
+}
+
+.menu li {
+  flex: 1;
+}
+
+.menu a {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 3.5rem;
+  padding: 0.5rem 0.25rem;
+  font-size: 0.8rem;
+  color: var(--cor-texto-suave);
+  text-decoration: none;
+  border-top: 2px solid transparent;
+}
+
+.menu a.active {
+  color: var(--cor-primaria);
+  font-weight: 600;
+  border-top-color: var(--cor-destaque);
+}
+
+.menu a:focus-visible {
+  outline: 2px solid var(--cor-destaque);
+  outline-offset: -4px;
 }

@@ -1,10 +1,21 @@
 import { Route, Routes } from 'react-router'
+import Layout from './components/Layout/Layout'
 import Inicio from './pages/Inicio/Inicio'
+import Consagrar from './pages/Consagrar/Consagrar'
+import Treinar from './pages/Treinar/Treinar'
+import Graficos from './pages/Graficos/Graficos'
+import Sobre from './pages/Sobre/Sobre'
 
 export default function App() {
   return (
     <Routes>
-      <Route path="/" element={<Inicio />} />
+      <Route element={<Layout />}>
+        <Route path="/" element={<Inicio />} />
+        <Route path="/consagrar" element={<Consagrar />} />
+        <Route path="/treinar" element={<Treinar />} />
+        <Route path="/graficos" element={<Graficos />} />
+        <Route path="/sobre" element={<Sobre />} />
+      </Route>
     </Routes>
   )
 }
