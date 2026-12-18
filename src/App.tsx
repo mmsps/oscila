@@ -5,6 +5,7 @@ import Consagrar from './pages/Consagrar/Consagrar'
 import Treinar from './pages/Treinar/Treinar'
 import Graficos from './pages/Graficos/Graficos'
 import Sobre from './pages/Sobre/Sobre'
+import GraficoAberto from './pages/GraficoAberto/GraficoAberto'
 
 export default function App() {
   return (
@@ -16,6 +17,8 @@ export default function App() {
         <Route path="/graficos" element={<Graficos />} />
         <Route path="/sobre" element={<Sobre />} />
       </Route>
+      {/* Gráfico em tela cheia, sem o menu */}
+      <Route path="/graficos/:id" element={<GraficoAberto />} />
     </Routes>
   )
 }
