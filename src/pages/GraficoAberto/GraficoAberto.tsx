@@ -1,7 +1,8 @@
-import { useEffect } from 'react'
+import { useEffect, useRef, useState } from 'react'
 import { Link, useNavigate, useParams } from 'react-router'
 import Grafico from '../../components/Grafico/Grafico'
 import { buscarGrafico, graficos } from '../../content/graficos'
+import { salvarPdf, salvarPng } from '../../lib/exportar'
 import { useTelaAcesa } from '../../lib/telaAcesa'
 import { abrirNaHorizontal, sairDaTelaCheia, useEmTelaCheia, useNaVertical } from '../../lib/telaCheia'
 
@@ -12,6 +13,10 @@ export default function GraficoAberto() {
   const naVertical = useNaVertical()
   const emTelaCheia = useEmTelaCheia()
   const podeTelaCheia = typeof document !== 'undefined' && document.fullscreenEnabled
+
+  const area = useRef<HTMLElement>(null)
+  const [salvando, setSalvando] = useState(false)
+  const [erro, setErro] = useState(false)
 
   useTelaAcesa(!!definicao)
   useEffect(() => () => sairDaTelaCheia(), [])
@@ -28,20 +33,51 @@ export default function GraficoAberto() {
     )
   }
 
+  const salvar = async (como: typeof salvarPng) => {
+    const svg = area.current?.querySelector<SVGSVGElement>('svg.grafico')
+    if (!svg) return
+    setSalvando(true)
+    setErro(false)
+    try {
+      await como(svg, definicao.titulo, `oscila-${definicao.id}`)
+    } catch {
+      setErro(true)
+    } finally {
+      setSalvando(false)
+    }
+  }
+
   return (
-    <main className="grafico-aberto">
-      <h1 className="grafico-aberto-titulo">{definicao.titulo}</h1>
-      <div className="grafico-aberto-acoes">
-        {podeTelaCheia && !emTelaCheia && (
-          <button type="button" className="botao-discreto" onClick={() => abrirNaHorizontal()}>
-            Tela cheia
+    <main className="grafico-aberto" ref={area}>
+      <header className="grafico-aberto-topo">
+        <h1 className="grafico-aberto-titulo">{definicao.titulo}</h1>
+        <div className="grafico-aberto-acoes">
+          {podeTelaCheia && !emTelaCheia && (
+            <button type="button" className="botao-discreto" onClick={() => abrirNaHorizontal()}>
+              Tela cheia
+            </button>
+          )}
+          <button type="button" className="botao-discreto" disabled={salvando} onClick={() => salvar(salvarPng)}>
+            Salvar PNG
           </button>
-        )}
-        <button type="button" className="botao-discreto" onClick={() => navigate('/graficos')}>
-          Fechar
-        </button>
-      </div>
+          <button type="button" className="botao-discreto" disabled={salvando} onClick={() => salvar(salvarPdf)}>
+            Salvar PDF
+          </button>
+          <button type="button" className="botao-discreto" onClick={() => window.print()}>
+            Imprimir
+          </button>
+          <button type="button" className="botao-discreto" onClick={() => navigate('/graficos')}>
+            Fechar
+          </button>
+        </div>
+      </header>
+      {erro && (
+        <p className="grafico-aberto-erro" role="alert">
+          Não foi possível salvar. Tente de novo.
+        </p>
+      )}
       <Grafico definicao={definicao} />
+      <p className="grafico-aberto-rodape">Oscila</p>
       {naVertical && (
         <div className="girar" role="alert">
           <svg className="girar-icone" viewBox="0 0 64 64" aria-hidden="true">
