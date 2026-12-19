@@ -1,0 +1,28 @@
+# Roteiro
+
+Passos combinados para o fim do projeto, depois que o app estiver completo.
+As regras das lojas mudam com frequência: confira cada item na documentação oficial na hora de fazer.
+
+## Passo 1: Publicar na Google Play
+
+O Oscila já é um PWA instalável. Para a loja, ele é empacotado como um app Android que abre o site (Trusted Web Activity), sem reescrever o código.
+
+- [ ] Conta de desenvolvedor no Google Play Console (taxa única).
+- [ ] Empacotar o PWA como Android (Bubblewrap ou PWABuilder) e assinar o pacote.
+- [ ] Publicar o arquivo `.well-known/assetlinks.json` na raiz do domínio, que liga o app ao site. No GitHub Pages ele precisa estar em `mmsps.github.io/.well-known/`, fora da pasta `/oscila/`, ou o app passa a usar um domínio próprio.
+- [ ] Política de privacidade numa página pública, dizendo que o app não coleta dados e guarda tudo só no aparelho.
+- [ ] Formulário de segurança dos dados (Data safety): nenhum dado coletado nem compartilhado.
+- [ ] Questionário de classificação indicativa, público-alvo e declaração de anúncios (nenhum).
+- [ ] Ficha da loja: ícone 512 px, imagem de destaque, capturas de tela de celular, descrição curta e completa.
+- [ ] Revisar os textos contra as políticas de conteúdo: nenhuma afirmação de saúde ou científica (já é regra do CLAUDE.md).
+- [ ] Teste fechado antes da produção, se a conta for pessoal e nova (a Google exige um número mínimo de testadores por alguns dias).
+
+## Passo 2: Levar para o iOS
+
+No iPhone, o Oscila já pode ser instalado pelo Safari em "Adicionar à Tela de Início". Para a App Store é preciso um app nativo por fora.
+
+- [ ] Decidir: continuar só como PWA no iPhone ou publicar na App Store.
+- [ ] Para a App Store: empacotar com um invólucro nativo (por exemplo Capacitor), o que exige um Mac com Xcode e a conta do Apple Developer Program (anual).
+- [ ] Atender à diretriz de funcionalidade mínima da Apple: apps que só mostram um site costumam ser recusados, então vale usar recursos nativos (travar a tela na horizontal nos gráficos, manter a tela acesa, salvar PNG e PDF nos Arquivos).
+- [ ] Rótulo de privacidade da App Store e a mesma política de privacidade do Passo 1.
+- [ ] Testar no aparelho: tela cheia e orientação, tela acesa no treino, salvar PNG e PDF, modo avião.
