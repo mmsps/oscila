@@ -2,6 +2,8 @@
   {
     "id": "valores",
     "titulo": "Valores e troca de energia",
+    "descricao": "Valor ou troca de energia por um atendimento.",
+    "fonte": "Baseado em gráfico criado com subtil.net.",
     "borda": {
       "r": 474,
       "largura": 8
@@ -194,6 +196,8 @@
   {
     "id": "roda-das-emocoes",
     "titulo": "Roda das emoções",
+    "descricao": "De dentro para fora: a emoção principal e os seus matizes.",
+    "fonte": "Baseado em gráfico criado com subtil.net.",
     "inicio": -13.17,
     "aneis": [
       {
@@ -793,6 +797,8 @@
   {
     "id": "obsessor",
     "titulo": "Tipo de obsessor, espírito ou entidade não corpórea",
+    "descricao": "De dentro para fora: intenções, encarnações, relacionamento e tipo.",
+    "fonte": "Baseado em gráfico criado com subtil.net.",
     "inicio": 192,
     "fim": 528,
     "borda": {
@@ -952,6 +958,8 @@
   {
     "id": "vidas-passadas",
     "titulo": "Vidas passadas",
+    "descricao": "Temas de vidas passadas, com Sim, Não e Fim na borda.",
+    "fonte": "Baseado em gráfico criado com subtil.net.",
     "borda": {
       "r": 474,
       "largura": 8
@@ -1165,6 +1173,8 @@
   {
     "id": "yin-yang",
     "titulo": "Yin e yang",
+    "descricao": "De dentro para fora: intensidade, yin ou yang, porcentagem e origem.",
+    "fonte": "Baseado em gráfico criado com subtil.net.",
     "borda": {
       "r": 474,
       "largura": 6
@@ -1377,6 +1387,8 @@
   {
     "id": "causas-de-desequilibrio",
     "titulo": "Causas de desequilíbrio",
+    "descricao": "Temas de alimentação, hábitos e relacionamentos.",
+    "fonte": "Baseado em gráfico criado com subtil.net.",
     "inicio": 227.6,
     "fim": 492.4,
     "borda": {
@@ -1504,8 +1516,10 @@
     ]
   },
   {
-    "id": "chakras",
-    "titulo": "Chakras",
+    "id": "chakras-e-corpo",
+    "titulo": "Chakras, corpo e emoções",
+    "descricao": "De dentro para fora: estado, glândula, corpo e emoções de cada chakra.",
+    "fonte": "Baseado em gráfico criado com subtil.net.",
     "inicio": 227.4,
     "fim": 492.6,
     "miolo": 40,
@@ -1642,6 +1656,8 @@
   {
     "id": "codigos-grabovoi",
     "titulo": "Códigos Grabovoi",
+    "descricao": "Sequências numéricas de Grabovoi.",
+    "fonte": "Baseado em gráfico criado com subtil.net.",
     "borda": {
       "r": 474,
       "largura": 8
@@ -1763,6 +1779,8 @@
   {
     "id": "missao-de-vida",
     "titulo": "Missão de vida",
+    "descricao": "Perguntas para refletir sobre a missão de vida.",
+    "fonte": "Baseado em gráfico criado com subtil.net.",
     "inicio": 225,
     "fim": 495,
     "linha": "#b8b8b8",
@@ -2085,6 +2103,8 @@
   {
     "id": "cristais",
     "titulo": "Cristais",
+    "descricao": "Formas e tipos de cristais.",
+    "fonte": "Baseado em gráfico criado com subtil.net.",
     "inicio": 185,
     "fim": 535,
     "linha": "#000080",
@@ -2281,6 +2301,8 @@
   {
     "id": "localizacao",
     "titulo": "Localização",
+    "descricao": "Direção, distância, lugar e estado.",
+    "fonte": "Baseado em gráfico criado com subtil.net.",
     "linha": "#c8c8c8",
     "miolo": 46,
     "aneis": [
@@ -2594,6 +2616,8 @@
   {
     "id": "graficos-radionicos",
     "titulo": "Gráficos radiônicos",
+    "descricao": "Para escolher um gráfico radiônico.",
+    "fonte": "Baseado em gráfico criado com subtil.net.",
     "borda": {
       "r": 474,
       "largura": 8

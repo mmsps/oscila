@@ -1,4 +1,4 @@
-// Desenha os gráficos circulares de src/content/graficos-circulares.json como SVG em public/graficos/.
+// Desenha os gráficos circulares de src/content/graficos-circulares.json como SVG em src/content/graficos-circulares/.
 // Uso: node scripts/desenhar-graficos.mjs
 //
 // Ângulos em graus, no sentido horário, a partir do topo (0 = 12 horas, 90 = 3 horas).
@@ -142,9 +142,10 @@ function blocoDeLinhas({ linhas, rho, g, rotacao, ancora, tamanho, cor }) {
 }
 
 let contadorDeCaminhos = 0
+let prefixo = '' // ids únicos por gráfico, porque a lista mostra vários SVGs na mesma página
 // Texto curvo sobre um círculo de raio r, centrado no ângulo gc, sentido horário (topo das letras para fora).
 function textoCurvo({ texto, r, gc, tamanho, cor, negrito }) {
-  const id = `curva${++contadorDeCaminhos}`
+  const id = `${prefixo}-curva${++contadorDeCaminhos}`
   const base = r - tamanho * 0.35
   const d = arco(base, gc - 180, gc + 180)
   return (
@@ -156,6 +157,7 @@ function textoCurvo({ texto, r, gc, tamanho, cor, negrito }) {
 
 function desenhar(grafico) {
   contadorDeCaminhos = 0
+  prefixo = grafico.id
   const inicio = grafico.inicio ?? 0
   const fim = grafico.fim ?? inicio + 360
   const completo = fim - inicio >= 359.99
@@ -260,13 +262,13 @@ function desenhar(grafico) {
 
   return [
     `<?xml version="1.0" encoding="UTF-8"?>`,
-    `<svg xmlns="http://www.w3.org/2000/svg" viewBox="${x0} ${y0} ${x1 - x0} ${y1 - y0}" width="${x1 - x0}" height="${y1 - y0}" font-family="${FONTE}">`,
+    `<svg xmlns="http://www.w3.org/2000/svg" class="grafico" viewBox="${x0} ${y0} ${x1 - x0} ${y1 - y0}" width="${x1 - x0}" height="${y1 - y0}" font-family="${FONTE}">`,
     `<title>${escapar(grafico.titulo)}</title>`,
     `<desc>Centro do gráfico em (${CX}, ${CY}). Ângulos no sentido horário a partir do topo: de ${inicio} a ${fim} graus.</desc>`,
     `<rect x="${x0}" y="${y0}" width="${x1 - x0}" height="${y1 - y0}" fill="#ffffff"/>`,
-    `<g id="fundos" fill-rule="evenodd">${fundos.join('\n')}</g>`,
-    `<g id="linhas" fill="none" stroke="${linha}" stroke-width="${larguraDaLinha}">${tracos.join('\n')}</g>`,
-    `<g id="textos">${textos.join('\n')}</g>`,
+    `<g fill-rule="evenodd">${fundos.join('\n')}</g>`,
+    `<g fill="none" stroke="${linha}" stroke-width="${larguraDaLinha}">${tracos.join('\n')}</g>`,
+    `<g>${textos.join('\n')}</g>`,
     borda,
     mioloSvg,
     grafico.extra ?? '',
@@ -275,9 +277,9 @@ function desenhar(grafico) {
 }
 
 const dados = JSON.parse(readFileSync(join(raiz, 'src/content/graficos-circulares.json'), 'utf8'))
-const destino = join(raiz, 'public/graficos')
+const destino = join(raiz, 'src/content/graficos-circulares')
 mkdirSync(destino, { recursive: true })
 for (const grafico of dados) {
   writeFileSync(join(destino, `${grafico.id}.svg`), desenhar(grafico) + '\n')
-  console.log(`public/graficos/${grafico.id}.svg`)
+  console.log(`src/content/graficos-circulares/${grafico.id}.svg`)
 }

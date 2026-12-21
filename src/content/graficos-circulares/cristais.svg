@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="12 12 976 974" width="976" height="974" font-family="Arial, Helvetica, sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" class="grafico" viewBox="12 12 976 974" width="976" height="974" font-family="Arial, Helvetica, sans-serif">
 <title>Cristais</title>
 <desc>Centro do gráfico em (500, 500). Ângulos no sentido horário a partir do topo: de 185 a 535 graus.</desc>
 <rect x="12" y="12" width="976" height="974" fill="#ffffff"/>
-<g id="fundos" fill-rule="evenodd"><path d="M459.04 968.21 A470 470 0 0 1 500 30 A470 470 0 0 1 540.96 968.21 L537.65 930.36 A432 432 0 0 0 500 68 A432 432 0 0 0 462.35 930.36 Z" fill="#ececff"/></g>
-<g id="linhas" fill="none" stroke="#000080" stroke-width="1.2"><path d="M462.41 532.97 L372.19 612.09"/>
+<g fill-rule="evenodd"><path d="M459.04 968.21 A470 470 0 0 1 500 30 A470 470 0 0 1 540.96 968.21 L537.65 930.36 A432 432 0 0 0 500 68 A432 432 0 0 0 462.35 930.36 Z" fill="#ececff"/></g>
+<g fill="none" stroke="#000080" stroke-width="1.2"><path d="M462.41 532.97 L372.19 612.09"/>
 <path d="M450.05 497.82 L330.16 492.58"/>
 <path d="M465.42 463.88 L382.44 377.2"/>
 <path d="M500 450 L500 330"/>
@@ -51,7 +51,7 @@
 <path d="M541.73 664.8 L606.05 918.78"/>
 <path d="M462.35 930.36 A432 432 0 0 1 500 68 A432 432 0 0 1 537.65 930.36 L514.82 669.35 A170 170 0 0 0 500 330 A170 170 0 0 0 485.18 669.35 Z"/>
 <path d="M459.04 968.21 A470 470 0 0 1 500 30 A470 470 0 0 1 540.96 968.21 L537.65 930.36 A432 432 0 0 0 500 68 A432 432 0 0 0 462.35 930.36 Z"/></g>
-<g id="textos"><text x="456.21" y="601.13" transform="rotate(296.88 456.21 601.13)" text-anchor="middle" font-size="19" fill="#000000">Pontas</text>
+<g><text x="456.21" y="601.13" transform="rotate(296.88 456.21 601.13)" text-anchor="middle" font-size="19" fill="#000000">Pontas</text>
 <text x="398.44" y="542.77" transform="rotate(340.63 398.44 542.77)" text-anchor="middle" font-size="19" fill="#000000">Drusas</text>
 <text x="397.06" y="460.66" transform="rotate(384.38 397.06 460.66)" text-anchor="middle" font-size="19" fill="#000000">Roladas</text>
 <text x="452.84" y="400.4" transform="rotate(428.13 452.84 400.4)" text-anchor="middle" font-size="19" fill="#000000">Brutas</text>
@@ -100,9 +100,9 @@
 <text x="690.23" y="872.27" transform="rotate(61.97 690.23 872.27)" text-anchor="end" font-size="20" fill="#000000">Sodalita</text>
 <text x="628.19" y="897.92" transform="rotate(71.18 628.19 897.92)" text-anchor="end" font-size="20" fill="#000000">Granada</text>
 <text x="562.85" y="913.31" transform="rotate(80.39 562.85 913.31)" text-anchor="end" font-size="20" fill="#000000">Outros</text>
-<path id="curva1" d="M500 943.65 A443.65 443.65 0 0 1 115.79 278.17 A443.65 443.65 0 0 1 884.21 278.17 A443.65 443.65 0 0 1 500 943.65" fill="none"/><text font-size="21" fill="#000080"><textPath href="#curva1" startOffset="50%" text-anchor="middle">-- -- -- CRISTAIS -- -- --</textPath></text>
-<path id="curva2" d="M66.04 407.76 A443.65 443.65 0 0 1 796.86 170.3 A443.65 443.65 0 0 1 637.1 921.94 A443.65 443.65 0 0 1 66.04 407.76" fill="none"/><text font-size="21" fill="#000080"><textPath href="#curva2" startOffset="50%" text-anchor="middle">O consultado necessita fazer uso de algum cristal dentro ou fora da terapia?</textPath></text>
-<path id="curva3" d="M876.24 264.9 A443.65 443.65 0 0 1 515.48 943.38 A443.65 443.65 0 0 1 108.28 291.72 A443.65 443.65 0 0 1 876.24 264.9" fill="none"/><text font-size="21" fill="#000080"><textPath href="#curva3" startOffset="50%" text-anchor="middle">Se sim, qual e de que forma...</textPath></text></g>
+<path id="cristais-curva1" d="M500 943.65 A443.65 443.65 0 0 1 115.79 278.17 A443.65 443.65 0 0 1 884.21 278.17 A443.65 443.65 0 0 1 500 943.65" fill="none"/><text font-size="21" fill="#000080"><textPath href="#cristais-curva1" startOffset="50%" text-anchor="middle">-- -- -- CRISTAIS -- -- --</textPath></text>
+<path id="cristais-curva2" d="M66.04 407.76 A443.65 443.65 0 0 1 796.86 170.3 A443.65 443.65 0 0 1 637.1 921.94 A443.65 443.65 0 0 1 66.04 407.76" fill="none"/><text font-size="21" fill="#000080"><textPath href="#cristais-curva2" startOffset="50%" text-anchor="middle">O consultado necessita fazer uso de algum cristal dentro ou fora da terapia?</textPath></text>
+<path id="cristais-curva3" d="M876.24 264.9 A443.65 443.65 0 0 1 515.48 943.38 A443.65 443.65 0 0 1 108.28 291.72 A443.65 443.65 0 0 1 876.24 264.9" fill="none"/><text font-size="21" fill="#000080"><textPath href="#cristais-curva3" startOffset="50%" text-anchor="middle">Se sim, qual e de que forma...</textPath></text></g>
 <path d="M458.69 972.2 A474 474 0 0 1 500 26 A474 474 0 0 1 541.31 972.2" fill="none" stroke="#000080" stroke-width="8" stroke-linecap="butt"/>
 <path d="M500 500 L495.64 549.81 A50 50 0 0 1 500 450 A50 50 0 0 1 504.36 549.81 Z" fill="#ffffff" stroke="none"/><path d="M495.64 549.81 A50 50 0 0 1 500 450 A50 50 0 0 1 504.36 549.81" fill="none" stroke="#000080" stroke-width="1.2"/>
 

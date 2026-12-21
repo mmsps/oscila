@@ -534,6 +534,53 @@ body {
   height: 100%;
 }
 
+/* Gráficos circulares: o SVG pronto entra direto no lugar do componente. */
+.grafico-svg {
+  display: contents;
+}
+
+/* Zoom do gráfico aberto: só escala e posição, sem girar. */
+.zoom {
+  position: relative;
+  width: 100%;
+  height: 100%;
+}
+
+.zoom-area {
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  touch-action: none;
+  user-select: none;
+  -webkit-user-select: none;
+  cursor: zoom-in;
+}
+
+.zoom-conteudo {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: 100%;
+  transform-origin: 0 0;
+}
+
+.zoom-conteudo.animado {
+  transition: transform 0.3s ease-out;
+}
+
+.zoom-voltar {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .zoom-conteudo.animado {
+    transition: none;
+  }
+}
+
 .grafico-aberto-topo {
   position: absolute;
   top: max(0.5rem, env(safe-area-inset-top));
@@ -698,6 +745,19 @@ body {
     white-space: normal;
     font-size: 16pt;
     color: var(--cor-texto);
+  }
+
+  .zoom,
+  .zoom-area,
+  .zoom-conteudo {
+    display: block;
+    height: auto;
+    overflow: visible;
+    transform: none !important;
+  }
+
+  .zoom-voltar {
+    display: none;
   }
 
   .grafico-aberto .grafico {

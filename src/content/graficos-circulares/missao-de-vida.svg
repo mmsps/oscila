@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="12 12 976 836" width="976" height="836" font-family="Arial, Helvetica, sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" class="grafico" viewBox="12 12 976 836" width="976" height="836" font-family="Arial, Helvetica, sans-serif">
 <title>Missão de vida</title>
 <desc>Centro do gráfico em (500, 500). Ângulos no sentido horário a partir do topo: de 225 a 495 graus.</desc>
 <rect x="12" y="12" width="976" height="836" fill="#ffffff"/>
-<g id="fundos" fill-rule="evenodd"><path d="M218.57 781.43 A398 398 0 0 1 197.01 758.08 L461.94 532.42 A50 50 0 0 0 464.64 535.36 Z" fill="#ffebeb"/>
+<g fill-rule="evenodd"><path d="M218.57 781.43 A398 398 0 0 1 197.01 758.08 L461.94 532.42 A50 50 0 0 0 464.64 535.36 Z" fill="#ffebeb"/>
 <path d="M197.01 758.08 A398 398 0 0 1 177.39 733.08 L459.47 529.28 A50 50 0 0 0 461.94 532.42 Z" fill="#ffebeb"/>
 <path d="M177.39 733.08 A398 398 0 0 1 159.82 706.6 L457.26 525.95 A50 50 0 0 0 459.47 529.28 Z" fill="#ffebeb"/>
 <path d="M159.82 706.6 A398 398 0 0 1 144.42 678.8 L455.33 522.46 A50 50 0 0 0 457.26 525.95 Z" fill="#ffebeb"/>
@@ -70,7 +70,7 @@
 <path d="M836.17 197.85 A452 452 0 0 1 951.96 493.98 L919.96 494.41 A420 420 0 0 0 812.37 219.24 Z" fill="#d2eefd"/>
 <path d="M951.96 493.98 A452 452 0 0 1 819.61 819.61 L796.98 796.98 A420 420 0 0 0 919.96 494.41 Z" fill="#d4fdd6"/>
 <path d="M162 838 A478 478 0 0 1 500 22 A478 478 0 0 1 838 838 L819.61 819.61 A452 452 0 0 0 500 48 A452 452 0 0 0 180.39 819.61 Z" fill="#e6e6e6"/></g>
-<g id="linhas" fill="none" stroke="#b8b8b8" stroke-width="1.2"><path d="M461.94 532.42 L197.01 758.08"/>
+<g fill="none" stroke="#b8b8b8" stroke-width="1.2"><path d="M461.94 532.42 L197.01 758.08"/>
 <path d="M459.47 529.28 L177.39 733.08"/>
 <path d="M457.26 525.95 L159.82 706.6"/>
 <path d="M455.33 522.46 L144.42 678.8"/>
@@ -137,7 +137,7 @@
 <path d="M919.96 494.41 L951.96 493.98"/>
 <path d="M180.39 819.61 A452 452 0 0 1 500 48 A452 452 0 0 1 819.61 819.61 L796.98 796.98 A420 420 0 0 0 500 80 A420 420 0 0 0 203.02 796.98 Z"/>
 <path d="M162 838 A478 478 0 0 1 500 22 A478 478 0 0 1 838 838 L819.61 819.61 A452 452 0 0 0 500 48 A452 452 0 0 0 180.39 819.61 Z"/></g>
-<g id="textos"><text x="220.7" y="763.56" transform="rotate(317.29 220.7 763.56)" text-anchor="start" font-size="12" fill="#000000">O que eu gosto de fazer?</text>
+<g><text x="220.7" y="763.56" transform="rotate(317.29 220.7 763.56)" text-anchor="start" font-size="12" fill="#000000">O que eu gosto de fazer?</text>
 <text x="200.56" y="740.43" transform="rotate(321.86 200.56 740.43)" text-anchor="start" font-size="12" fill="#000000">Quais minhas habilidades?</text>
 <text x="182.33" y="715.78" transform="rotate(326.44 182.33 715.78)" text-anchor="start" font-size="12" fill="#000000">Quais minhas qualidades?</text>
 <text x="166.13" y="689.74" transform="rotate(331.02 166.13 689.74)" text-anchor="start" font-size="12" fill="#000000">O que valorizo num trabalho?</text>
@@ -198,14 +198,14 @@
 <text x="817.67" y="715.78" transform="rotate(33.56 817.67 715.78)" text-anchor="end" font-size="12" fill="#000000">O que faz as pessoas serem gratas a mim?</text>
 <text x="799.44" y="740.43" transform="rotate(38.14 799.44 740.43)" text-anchor="end" font-size="12" fill="#000000">Qual minha seção favorita numa livraria?</text>
 <text x="779.3" y="763.56" transform="rotate(42.71 779.3 763.56)" text-anchor="end" font-size="12" fill="#000000">O que desperta sua curiosidade?</text>
-<path id="curva1" d="M500 903.75 A403.75 403.75 0 0 1 150.34 298.12 A403.75 403.75 0 0 1 849.66 298.12 A403.75 403.75 0 0 1 500 903.75" fill="none"/><text font-size="15" fill="#000000"><textPath href="#curva1" startOffset="50%" text-anchor="middle">Perguntas direcionadoras em busca da missão de vida:</textPath></text>
-<path id="curva2" d="M890.34 322.88 A428.65 428.65 0 0 1 458.22 926.61 A428.65 428.65 0 0 1 151.43 250.51 A428.65 428.65 0 0 1 890.34 322.88" fill="none"/><text font-size="21" fill="#000000"><textPath href="#curva2" startOffset="50%" text-anchor="middle">Profissão</textPath></text>
-<path id="curva3" d="M905.13 640.03 A428.65 428.65 0 0 1 176.16 780.84 A428.65 428.65 0 0 1 418.71 79.13 A428.65 428.65 0 0 1 905.13 640.03" fill="none"/><text font-size="21" fill="#000000"><textPath href="#curva3" startOffset="50%" text-anchor="middle">Talento</textPath></text>
-<path id="curva4" d="M682.3 887.95 A428.65 428.65 0 0 1 72.87 463.9 A428.65 428.65 0 0 1 744.82 148.14 A428.65 428.65 0 0 1 682.3 887.95" fill="none"/><text font-size="21" fill="#000000"><textPath href="#curva4" startOffset="50%" text-anchor="middle">Trabalho voluntário</textPath></text>
-<path id="curva5" d="M333.33 894.92 A428.65 428.65 0 0 1 241.32 158.2 A428.65 428.65 0 0 1 925.35 446.88 A428.65 428.65 0 0 1 333.33 894.92" fill="none"/><text font-size="21" fill="#000000"><textPath href="#curva5" startOffset="50%" text-anchor="middle">Trabalho holístico</textPath></text>
-<path id="curva6" d="M100.78 656.1 A428.65 428.65 0 0 1 564.42 76.22 A428.65 428.65 0 0 1 834.79 767.68 A428.65 428.65 0 0 1 100.78 656.1" fill="none"/><text font-size="21" fill="#000000"><textPath href="#curva6" startOffset="50%" text-anchor="middle">Trabalho espiritual</textPath></text>
-<path id="curva7" d="M102.9 338.6 A428.65 428.65 0 0 1 838.33 236.8 A428.65 428.65 0 0 1 558.78 924.6 A428.65 428.65 0 0 1 102.9 338.6" fill="none"/><text font-size="21" fill="#000000"><textPath href="#curva7" startOffset="50%" text-anchor="middle">Outras buscas</textPath></text>
-<path id="curva8" d="M500 958.35 A458.35 458.35 0 0 1 103.06 270.82 A458.35 458.35 0 0 1 896.94 270.82 A458.35 458.35 0 0 1 500 958.35" fill="none"/><text font-size="19" fill="#000000"><textPath href="#curva8" startOffset="50%" text-anchor="middle">Em que área posso me conectar à minha missão de vida?</textPath></text></g>
+<path id="missao-de-vida-curva1" d="M500 903.75 A403.75 403.75 0 0 1 150.34 298.12 A403.75 403.75 0 0 1 849.66 298.12 A403.75 403.75 0 0 1 500 903.75" fill="none"/><text font-size="15" fill="#000000"><textPath href="#missao-de-vida-curva1" startOffset="50%" text-anchor="middle">Perguntas direcionadoras em busca da missão de vida:</textPath></text>
+<path id="missao-de-vida-curva2" d="M890.34 322.88 A428.65 428.65 0 0 1 458.22 926.61 A428.65 428.65 0 0 1 151.43 250.51 A428.65 428.65 0 0 1 890.34 322.88" fill="none"/><text font-size="21" fill="#000000"><textPath href="#missao-de-vida-curva2" startOffset="50%" text-anchor="middle">Profissão</textPath></text>
+<path id="missao-de-vida-curva3" d="M905.13 640.03 A428.65 428.65 0 0 1 176.16 780.84 A428.65 428.65 0 0 1 418.71 79.13 A428.65 428.65 0 0 1 905.13 640.03" fill="none"/><text font-size="21" fill="#000000"><textPath href="#missao-de-vida-curva3" startOffset="50%" text-anchor="middle">Talento</textPath></text>
+<path id="missao-de-vida-curva4" d="M682.3 887.95 A428.65 428.65 0 0 1 72.87 463.9 A428.65 428.65 0 0 1 744.82 148.14 A428.65 428.65 0 0 1 682.3 887.95" fill="none"/><text font-size="21" fill="#000000"><textPath href="#missao-de-vida-curva4" startOffset="50%" text-anchor="middle">Trabalho voluntário</textPath></text>
+<path id="missao-de-vida-curva5" d="M333.33 894.92 A428.65 428.65 0 0 1 241.32 158.2 A428.65 428.65 0 0 1 925.35 446.88 A428.65 428.65 0 0 1 333.33 894.92" fill="none"/><text font-size="21" fill="#000000"><textPath href="#missao-de-vida-curva5" startOffset="50%" text-anchor="middle">Trabalho holístico</textPath></text>
+<path id="missao-de-vida-curva6" d="M100.78 656.1 A428.65 428.65 0 0 1 564.42 76.22 A428.65 428.65 0 0 1 834.79 767.68 A428.65 428.65 0 0 1 100.78 656.1" fill="none"/><text font-size="21" fill="#000000"><textPath href="#missao-de-vida-curva6" startOffset="50%" text-anchor="middle">Trabalho espiritual</textPath></text>
+<path id="missao-de-vida-curva7" d="M102.9 338.6 A428.65 428.65 0 0 1 838.33 236.8 A428.65 428.65 0 0 1 558.78 924.6 A428.65 428.65 0 0 1 102.9 338.6" fill="none"/><text font-size="21" fill="#000000"><textPath href="#missao-de-vida-curva7" startOffset="50%" text-anchor="middle">Outras buscas</textPath></text>
+<path id="missao-de-vida-curva8" d="M500 958.35 A458.35 458.35 0 0 1 103.06 270.82 A458.35 458.35 0 0 1 896.94 270.82 A458.35 458.35 0 0 1 500 958.35" fill="none"/><text font-size="19" fill="#000000"><textPath href="#missao-de-vida-curva8" startOffset="50%" text-anchor="middle">Em que área posso me conectar à minha missão de vida?</textPath></text></g>
 
 <path d="M500 500 L464.64 535.36 A50 50 0 0 1 500 450 A50 50 0 0 1 535.36 535.36 Z" fill="#ffffff" stroke="none"/><path d="M464.64 535.36 A50 50 0 0 1 500 450 A50 50 0 0 1 535.36 535.36" fill="none" stroke="#b8b8b8" stroke-width="1.2"/>
 

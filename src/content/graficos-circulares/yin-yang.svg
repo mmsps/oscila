@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="13 13 974 974" width="974" height="974" font-family="Arial, Helvetica, sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" class="grafico" viewBox="13 13 974 974" width="974" height="974" font-family="Arial, Helvetica, sans-serif">
 <title>Yin e yang</title>
 <desc>Centro do gráfico em (500, 500). Ângulos no sentido horário a partir do topo: de 0 a 360 graus.</desc>
 <rect x="13" y="13" width="974" height="974" fill="#ffffff"/>
-<g id="fundos" fill-rule="evenodd"><path d="M500 668 A168 168 0 0 1 332 500 A168 168 0 0 1 500 332 L500 395 A105 105 0 0 0 395 500 A105 105 0 0 0 500 605 Z" fill="#000000"/>
+<g fill-rule="evenodd"><path d="M500 668 A168 168 0 0 1 332 500 A168 168 0 0 1 500 332 L500 395 A105 105 0 0 0 395 500 A105 105 0 0 0 500 605 Z" fill="#000000"/>
 <path d="M953.98 370.83 A472 472 0 0 1 969.99 456.45 L743.95 477.39 A245 245 0 0 0 735.65 432.95 Z" fill="#336fb0"/>
 <path d="M969.99 456.45 A472 472 0 0 1 969.99 543.55 L743.95 522.61 A245 245 0 0 0 743.95 477.39 Z" fill="#336fb0"/>
 <path d="M817.98 848.81 A472 472 0 0 1 748.48 901.3 L628.98 708.3 A245 245 0 0 0 665.06 681.06 Z" fill="#e33535"/>
@@ -12,7 +12,7 @@
 <path d="M586.73 963.96 A472 472 0 0 1 500 972 L500 745 A245 245 0 0 0 545.02 740.83 Z" fill="#5a7457"/>
 <path d="M500 972 A472 472 0 0 1 413.27 963.96 L454.98 740.83 A245 245 0 0 0 500 745 Z" fill="#336fb0"/>
 <path d="M182.02 151.19 A472 472 0 0 1 251.52 98.7 L371.02 291.7 A245 245 0 0 0 334.94 318.94 Z" fill="#336fb0"/></g>
-<g id="linhas" fill="none" stroke="#000000" stroke-width="1.2"><path d="M500 450 L500 395"/>
+<g fill="none" stroke="#000000" stroke-width="1.2"><path d="M500 450 L500 395"/>
 <path d="M535.36 464.64 L574.25 425.75"/>
 <path d="M550 500 L605 500"/>
 <path d="M535.36 535.36 L574.25 574.25"/>
@@ -74,7 +74,7 @@
 <path d="M454.98 259.17 L413.27 36.04"/>
 <path d="M500 28 A472 472 0 0 1 908.76 736 A472 472 0 0 1 91.24 736 A472 472 0 0 1 500 28"/>
 <path d="M500 255 A245 245 0 0 1 712.18 622.5 A245 245 0 0 1 287.82 622.5 A245 245 0 0 1 500 255"/></g>
-<g id="textos"><text x="526.98" y="434.87" transform="rotate(22.5 526.98 434.87)" text-anchor="middle" font-size="20" fill="#000000">25</text>
+<g><text x="526.98" y="434.87" transform="rotate(22.5 526.98 434.87)" text-anchor="middle" font-size="20" fill="#000000">25</text>
 <text x="565.13" y="473.02" transform="rotate(67.5 565.13 473.02)" text-anchor="middle" font-size="20" fill="#000000">50</text>
 <text x="565.13" y="526.98" transform="rotate(112.5 565.13 526.98)" text-anchor="middle" font-size="20" fill="#000000">75</text>
 <text x="526.98" y="565.13" transform="rotate(157.5 526.98 565.13)" text-anchor="middle" font-size="20" fill="#000000">100</text>

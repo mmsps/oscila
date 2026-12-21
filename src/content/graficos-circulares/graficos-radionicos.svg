@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="12 12 976 976" width="976" height="976" font-family="Arial, Helvetica, sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" class="grafico" viewBox="12 12 976 976" width="976" height="976" font-family="Arial, Helvetica, sans-serif">
 <title>Gráficos radiônicos</title>
 <desc>Centro do gráfico em (500, 500). Ângulos no sentido horário a partir do topo: de 0 a 360 graus.</desc>
 <rect x="12" y="12" width="976" height="976" fill="#ffffff"/>
-<g id="fundos" fill-rule="evenodd"><path d="M500 30 A470 470 0 0 1 907.03 735 A470 470 0 0 1 92.97 735 A470 470 0 0 1 500 30 Z M500 450 A50 50 0 0 1 543.3 525 A50 50 0 0 1 456.7 525 A50 50 0 0 1 500 450 Z" fill="#d7efdf"/></g>
-<g id="linhas" fill="none" stroke="#000000" stroke-width="1.2"><path d="M500 450 L500 30"/>
+<g fill-rule="evenodd"><path d="M500 30 A470 470 0 0 1 907.03 735 A470 470 0 0 1 92.97 735 A470 470 0 0 1 500 30 Z M500 450 A50 50 0 0 1 543.3 525 A50 50 0 0 1 456.7 525 A50 50 0 0 1 500 450 Z" fill="#d7efdf"/></g>
+<g fill="none" stroke="#000000" stroke-width="1.2"><path d="M500 450 L500 30"/>
 <path d="M504.55 450.21 L542.74 31.95"/>
 <path d="M509.06 450.83 L585.12 37.77"/>
 <path d="M513.49 451.85 L626.8 47.43"/>
@@ -75,7 +75,7 @@
 <path d="M495.45 450.21 L457.26 31.95"/>
 <path d="M500 30 A470 470 0 0 1 907.03 735 A470 470 0 0 1 92.97 735 A470 470 0 0 1 500 30"/>
 <path d="M500 450 A50 50 0 0 1 543.3 525 A50 50 0 0 1 456.7 525 A50 50 0 0 1 500 450"/></g>
-<g id="textos"><text x="527.57" y="44.78" transform="rotate(-87.39 527.57 44.78)" text-anchor="end" font-size="19.5" fill="#000000">labi. chartres</text>
+<g><text x="527.57" y="44.78" transform="rotate(-87.39 527.57 44.78)" text-anchor="end" font-size="19.5" fill="#000000">labi. chartres</text>
 <text x="568.85" y="49.18" transform="rotate(-82.17 568.85 49.18)" text-anchor="end" font-size="19.5" fill="#000000">lab. amiens</text>
 <text x="609.56" y="57.31" transform="rotate(-76.96 609.56 57.31)" text-anchor="end" font-size="19.5" fill="#000000">losango solar</text>
 <text x="649.37" y="69.1" transform="rotate(-71.74 649.37 69.1)" text-anchor="end" font-size="19.5" fill="#000000">luxor</text>

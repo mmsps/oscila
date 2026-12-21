@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="17 17 966 812" width="966" height="812" font-family="Arial, Helvetica, sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" class="grafico" viewBox="17 17 966 812" width="966" height="812" font-family="Arial, Helvetica, sans-serif">
 <title>Causas de desequilíbrio</title>
 <desc>Centro do gráfico em (500, 500). Ângulos no sentido horário a partir do topo: de 227.6 a 492.4 graus.</desc>
 <rect x="17" y="17" width="966" height="812" fill="#ffffff"/>
-<g id="fundos" fill-rule="evenodd"><path d="M415.08 577.54 A115 115 0 0 1 500 385 A115 115 0 0 1 584.92 577.54 L536.92 533.72 A50 50 0 0 0 500 450 A50 50 0 0 0 463.08 533.72 Z" fill="#ff0000"/>
+<g fill-rule="evenodd"><path d="M415.08 577.54 A115 115 0 0 1 500 385 A115 115 0 0 1 584.92 577.54 L536.92 533.72 A50 50 0 0 0 500 450 A50 50 0 0 0 463.08 533.72 Z" fill="#ff0000"/>
 <path d="M400.31 591.03 A135 135 0 0 1 500 365 A135 135 0 0 1 599.69 591.03 L584.92 577.54 A115 115 0 0 0 500 385 A115 115 0 0 0 415.08 577.54 Z" fill="#000000"/></g>
-<g id="linhas" fill="none" stroke="#000000" stroke-width="1.2"><path d="M415.08 577.54 A115 115 0 0 1 500 385 A115 115 0 0 1 584.92 577.54 L536.92 533.72 A50 50 0 0 0 500 450 A50 50 0 0 0 463.08 533.72 Z"/>
+<g fill="none" stroke="#000000" stroke-width="1.2"><path d="M415.08 577.54 A115 115 0 0 1 500 385 A115 115 0 0 1 584.92 577.54 L536.92 533.72 A50 50 0 0 0 500 450 A50 50 0 0 0 463.08 533.72 Z"/>
 <path d="M400.31 591.03 A135 135 0 0 1 500 365 A135 135 0 0 1 599.69 591.03 L584.92 577.54 A115 115 0 0 0 500 385 A115 115 0 0 0 415.08 577.54 Z"/>
 <path d="M387.52 574.66 L117.57 753.83"/>
 <path d="M377.4 556.51 L83.15 692.14"/>
@@ -37,7 +37,7 @@
 <path d="M622.6 556.51 L916.85 692.14"/>
 <path d="M612.48 574.66 L882.43 753.83"/>
 <path d="M161.05 809.5 A459 459 0 0 1 500 41 A459 459 0 0 1 838.95 809.5 L599.69 591.03 A135 135 0 0 0 500 365 A135 135 0 0 0 400.31 591.03 Z"/></g>
-<g id="textos"><text x="153.36" y="779.13" transform="rotate(322.01 153.36 779.13)" text-anchor="start" font-size="19" fill="#000000">Dislipemia / Colesterol</text>
+<g><text x="153.36" y="779.13" transform="rotate(322.01 153.36 779.13)" text-anchor="start" font-size="19" fill="#000000">Dislipemia / Colesterol</text>
 <text x="114.64" y="722.63" transform="rotate(330.84 114.64 722.63)" text-anchor="start" font-size="19" fill="#000000">Dislipemia / Triglicerídeos</text>
 <text x="85.04" y="660.86" transform="rotate(339.67 85.04 660.86)" text-anchor="start" font-size="19" fill="#000000">Ácido Úrico</text>
 <text x="65.27" y="595.29" transform="rotate(348.49 65.27 595.29)" text-anchor="start" font-size="19" fill="#000000">Inflamação Subclínica</text>

@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="12 12 976 976" width="976" height="976" font-family="Arial, Helvetica, sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" class="grafico" viewBox="12 12 976 976" width="976" height="976" font-family="Arial, Helvetica, sans-serif">
 <title>Códigos Grabovoi</title>
 <desc>Centro do gráfico em (500, 500). Ângulos no sentido horário a partir do topo: de 0 a 360 graus.</desc>
 <rect x="12" y="12" width="976" height="976" fill="#ffffff"/>
-<g id="fundos" fill-rule="evenodd"><path d="M500 30 A470 470 0 0 1 907.03 735 A470 470 0 0 1 92.97 735 A470 470 0 0 1 500 30 Z M500 70 A430 430 0 0 1 872.39 715 A430 430 0 0 1 127.61 715 A430 430 0 0 1 500 70 Z" fill="#33dcc4"/></g>
-<g id="linhas" fill="none" stroke="#000000" stroke-width="1.2"><path d="M494.59 450.29 L453.51 72.52"/>
+<g fill-rule="evenodd"><path d="M500 30 A470 470 0 0 1 907.03 735 A470 470 0 0 1 92.97 735 A470 470 0 0 1 500 30 Z M500 70 A430 430 0 0 1 872.39 715 A430 430 0 0 1 127.61 715 A430 430 0 0 1 500 70 Z" fill="#33dcc4"/></g>
+<g fill="none" stroke="#000000" stroke-width="1.2"><path d="M494.59 450.29 L453.51 72.52"/>
 <path d="M505.41 450.29 L546.49 72.52"/>
 <path d="M515.97 452.62 L637.3 92.51"/>
 <path d="M525.78 457.16 L721.69 131.55"/>
@@ -37,7 +37,7 @@
 <path d="M494.59 450.29 A50 50 0 0 1 545.75 520.17 A50 50 0 0 1 459.66 529.54 A50 50 0 0 1 494.59 450.29"/>
 <path d="M500 30 A470 470 0 0 1 907.03 735 A470 470 0 0 1 92.97 735 A470 470 0 0 1 500 30"/>
 <path d="M500 70 A430 430 0 0 1 872.39 715 A430 430 0 0 1 127.61 715 A430 430 0 0 1 500 70"/></g>
-<g id="textos"><text x="504.73" y="84" transform="rotate(90 504.73 84)" text-anchor="start" font-size="21" fill="#000000">consciência elevada</text>
+<g><text x="504.73" y="84" transform="rotate(90 504.73 84)" text-anchor="start" font-size="21" fill="#000000">consciência elevada</text>
 <text x="480.58" y="84" transform="rotate(90 480.58 84)" text-anchor="start" font-size="21" fill="#000000">519 377898 997</text>
 <text x="584.81" y="92.71" transform="rotate(-77.59 584.81 92.71)" text-anchor="end" font-size="21" fill="#000000">rejuvenecer</text>
 <text x="608.4" y="97.9" transform="rotate(-77.59 608.4 97.9)" text-anchor="end" font-size="21" fill="#000000">2145432</text>
@@ -93,7 +93,7 @@
 <text x="307.7" y="130.6" transform="rotate(425.17 307.7 130.6)" text-anchor="start" font-size="21" fill="#000000">318514517618</text>
 <text x="415.19" y="92.71" transform="rotate(437.59 415.19 92.71)" text-anchor="start" font-size="21" fill="#000000">prosperidade</text>
 <text x="391.6" y="97.9" transform="rotate(437.59 391.6 97.9)" text-anchor="start" font-size="21" fill="#000000">71427321893</text>
-<path id="curva1" d="M500 941.6 A441.6 441.6 0 0 1 117.56 279.2 A441.6 441.6 0 0 1 882.44 279.2 A441.6 441.6 0 0 1 500 941.6" fill="none"/><text font-size="24" fill="#000000"><textPath href="#curva1" startOffset="50%" text-anchor="middle">Códigos Grabovoï</textPath></text></g>
+<path id="codigos-grabovoi-curva1" d="M500 941.6 A441.6 441.6 0 0 1 117.56 279.2 A441.6 441.6 0 0 1 882.44 279.2 A441.6 441.6 0 0 1 500 941.6" fill="none"/><text font-size="24" fill="#000000"><textPath href="#codigos-grabovoi-curva1" startOffset="50%" text-anchor="middle">Códigos Grabovoï</textPath></text></g>
 <path d="M500 26 A474 474 0 0 1 910.5 737 A474 474 0 0 1 89.5 737 A474 474 0 0 1 500 26" fill="none" stroke="#000000" stroke-width="8"/>
 <circle cx="500" cy="500" r="50" fill="#ffffff" stroke="#000000" stroke-width="1.2"/>
 
