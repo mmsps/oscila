@@ -1,6 +1,7 @@
 import { useEffect, useRef, useState } from 'react'
 import { Link, useNavigate, useParams } from 'react-router'
 import Grafico from '../../components/Grafico/Grafico'
+import Zoom from '../../components/Zoom/Zoom'
 import { buscarGrafico, graficos } from '../../content/graficos'
 import { salvarPdf, salvarPng } from '../../lib/exportar'
 import { useTelaAcesa } from '../../lib/telaAcesa'
@@ -76,7 +77,9 @@ export default function GraficoAberto() {
           Não foi possível salvar. Tente de novo.
         </p>
       )}
-      <Grafico definicao={definicao} />
+      <Zoom>
+        <Grafico definicao={definicao} />
+      </Zoom>
       <p className="grafico-aberto-rodape">Oscila</p>
       {naVertical && (
         <div className="girar" role="alert">

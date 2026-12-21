@@ -9,7 +9,16 @@ describe('definições dos gráficos', () => {
     }
   })
 
-  it.each(graficos.graficos)('o gráfico "$id" é válido', (g) => {
+  it.each(graficos.graficos.filter((g) => g.svg))('o gráfico circular "$id" tem desenho e textos', (g) => {
+    expect(g.id).toMatch(/^[a-z0-9]+(-[a-z0-9]+)*$/)
+    expect(g.titulo.trim()).not.toBe('')
+    expect(g.svg).toMatch(/^<svg [^>]*class="grafico"/)
+    expect(g.textos?.length).toBeGreaterThan(0)
+    // O texto curvo usa ids próprios de cada gráfico, porque a lista mostra todos juntos.
+    for (const id of g.svg!.matchAll(/ id="([^"]+)"/g)) expect(id[1].startsWith(`${g.id}-`)).toBe(true)
+  })
+
+  it.each(graficos.graficos.filter((g) => !g.svg))('o gráfico "$id" é válido', (g) => {
     expect(g.id).toMatch(/^[a-z0-9]+(-[a-z0-9]+)*$/)
     expect(g.titulo.trim()).not.toBe('')
     // ou setores, ou anéis

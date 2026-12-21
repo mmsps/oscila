@@ -4,6 +4,17 @@ import { aneisDoGrafico, descreverGrafico, type DefinicaoDeGrafico } from '../..
 const arco = (r: number) => `M${CX - r} ${CY} A${r} ${r} 0 0 1 ${CX + r} ${CY}`
 
 export default function Grafico({ definicao }: { definicao: DefinicaoDeGrafico }) {
+  // Gráfico circular: o SVG já vem desenhado e é colocado direto na página, para poder ser salvo e impresso.
+  if (definicao.svg) {
+    return (
+      <div
+        className="grafico-svg"
+        role="img"
+        aria-label={`${definicao.titulo}: ${descreverGrafico(definicao)}`}
+        dangerouslySetInnerHTML={{ __html: definicao.svg }}
+      />
+    )
+  }
   const { fatias, divisorias, limites, rotulos } = desenharGrafico(aneisDoGrafico(definicao))
   return (
     <svg

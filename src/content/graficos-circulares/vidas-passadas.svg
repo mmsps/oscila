@@ -1,12 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="12 12 976 976" width="976" height="976" font-family="Arial, Helvetica, sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" class="grafico" viewBox="12 12 976 976" width="976" height="976" font-family="Arial, Helvetica, sans-serif">
 <title>Vidas passadas</title>
 <desc>Centro do gráfico em (500, 500). Ângulos no sentido horário a partir do topo: de 0 a 360 graus.</desc>
 <rect x="12" y="12" width="976" height="976" fill="#ffffff"/>
-<g id="fundos" fill-rule="evenodd"><path d="M92.97 265 A470 470 0 0 1 907.03 265 L859.4 292.5 A415 415 0 0 0 140.6 292.5 Z" fill="#c31daa"/>
+<g fill-rule="evenodd"><path d="M92.97 265 A470 470 0 0 1 907.03 265 L859.4 292.5 A415 415 0 0 0 140.6 292.5 Z" fill="#c31daa"/>
 <path d="M907.03 265 A470 470 0 0 1 500 970 L500 915 A415 415 0 0 0 859.4 292.5 Z" fill="#78b014"/>
 <path d="M500 970 A470 470 0 0 1 92.97 265 L140.6 292.5 A415 415 0 0 0 500 915 Z" fill="#1e2a6e"/></g>
-<g id="linhas" fill="none" stroke="#000000" stroke-width="1.2"><path d="M490.8 450.85 L457.69 273.92"/>
+<g fill="none" stroke="#000000" stroke-width="1.2"><path d="M490.8 450.85 L457.69 273.92"/>
 <path d="M509.18 450.85 L542.22 273.91"/>
 <path d="M526.31 457.48 L621.04 304.43"/>
 <path d="M539.89 469.86 L683.52 361.36"/>
@@ -70,7 +70,7 @@
 <path d="M500 915 L500 970"/>
 <path d="M92.97 265 A470 470 0 0 1 907.03 265 A470 470 0 0 1 500 970 A470 470 0 0 1 92.97 265"/>
 <path d="M140.6 292.5 A415 415 0 0 1 859.4 292.5 A415 415 0 0 1 500 915 A415 415 0 0 1 140.6 292.5"/></g>
-<g id="textos"><text x="494.01" y="284" transform="rotate(449.99 494.01 284)" text-anchor="start" font-size="17" fill="#000000">Criminoso</text>
+<g><text x="494.01" y="284" transform="rotate(449.99 494.01 284)" text-anchor="start" font-size="17" fill="#000000">Criminoso</text>
 <text x="583.54" y="300.72" transform="rotate(-68.84 583.54 300.72)" text-anchor="end" font-size="17" fill="#000000">Voto Solidão</text>
 <text x="649.88" y="344.35" transform="rotate(-47.66 649.88 344.35)" text-anchor="end" font-size="17" fill="#000000">Voto Doença</text>
 <text x="691.63" y="400.26" transform="rotate(-26.48 691.63 400.26)" text-anchor="end" font-size="17" fill="#000000">Voto</text>
@@ -128,9 +128,9 @@
 <text x="332.19" y="135.73" transform="rotate(426.32 332.19 135.73)" text-anchor="start" font-size="21" fill="#000000">Medicina</text>
 <text x="394.44" y="113.07" transform="rotate(435.79 394.44 113.07)" text-anchor="start" font-size="21" fill="#000000">Egito</text>
 <text x="459.56" y="100.98" transform="rotate(445.26 459.56 100.98)" text-anchor="start" font-size="21" fill="#000000">Autoridade</text>
-<path id="curva1" d="M500 927.8 A427.8 427.8 0 0 1 129.51 286.1 A427.8 427.8 0 0 1 870.49 286.1 A427.8 427.8 0 0 1 500 927.8" fill="none"/><text font-size="42" fill="#ffffff"><textPath href="#curva1" startOffset="50%" text-anchor="middle">Não</textPath></text>
-<path id="curva2" d="M129.51 286.1 A427.8 427.8 0 0 1 870.49 286.1 A427.8 427.8 0 0 1 500 927.8 A427.8 427.8 0 0 1 129.51 286.1" fill="none"/><text font-size="42" fill="#000000"><textPath href="#curva2" startOffset="50%" text-anchor="middle">Fim</textPath></text>
-<path id="curva3" d="M870.49 286.1 A427.8 427.8 0 0 1 500 927.8 A427.8 427.8 0 0 1 129.51 286.1 A427.8 427.8 0 0 1 870.49 286.1" fill="none"/><text font-size="42" fill="#ffffff"><textPath href="#curva3" startOffset="50%" text-anchor="middle">Sim</textPath></text></g>
+<path id="vidas-passadas-curva1" d="M500 927.8 A427.8 427.8 0 0 1 129.51 286.1 A427.8 427.8 0 0 1 870.49 286.1 A427.8 427.8 0 0 1 500 927.8" fill="none"/><text font-size="42" fill="#ffffff"><textPath href="#vidas-passadas-curva1" startOffset="50%" text-anchor="middle">Não</textPath></text>
+<path id="vidas-passadas-curva2" d="M129.51 286.1 A427.8 427.8 0 0 1 870.49 286.1 A427.8 427.8 0 0 1 500 927.8 A427.8 427.8 0 0 1 129.51 286.1" fill="none"/><text font-size="42" fill="#000000"><textPath href="#vidas-passadas-curva2" startOffset="50%" text-anchor="middle">Fim</textPath></text>
+<path id="vidas-passadas-curva3" d="M870.49 286.1 A427.8 427.8 0 0 1 500 927.8 A427.8 427.8 0 0 1 129.51 286.1 A427.8 427.8 0 0 1 870.49 286.1" fill="none"/><text font-size="42" fill="#ffffff"><textPath href="#vidas-passadas-curva3" startOffset="50%" text-anchor="middle">Sim</textPath></text></g>
 <path d="M500 26 A474 474 0 0 1 910.5 737 A474 474 0 0 1 89.5 737 A474 474 0 0 1 500 26" fill="none" stroke="#000000" stroke-width="8"/>
 <circle cx="500" cy="500" r="50" fill="#ffffff" stroke="#000000" stroke-width="1.2"/>
 

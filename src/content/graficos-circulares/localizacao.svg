@@ -1,13 +1,13 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="14 14 972 972" width="972" height="972" font-family="Arial, Helvetica, sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" class="grafico" viewBox="14 14 972 972" width="972" height="972" font-family="Arial, Helvetica, sans-serif">
 <title>Localização</title>
 <desc>Centro do gráfico em (500, 500). Ângulos no sentido horário a partir do topo: de 0 a 360 graus.</desc>
 <rect x="14" y="14" width="972" height="972" fill="#ffffff"/>
-<g id="fundos" fill-rule="evenodd"><path d="M500 372 A128 128 0 0 1 610.85 564 A128 128 0 0 1 389.15 564 A128 128 0 0 1 500 372 Z M500 400 A100 100 0 0 1 586.6 550 A100 100 0 0 1 413.4 550 A100 100 0 0 1 500 400 Z" fill="#ffffa8"/>
+<g fill-rule="evenodd"><path d="M500 372 A128 128 0 0 1 610.85 564 A128 128 0 0 1 389.15 564 A128 128 0 0 1 500 372 Z M500 400 A100 100 0 0 1 586.6 550 A100 100 0 0 1 413.4 550 A100 100 0 0 1 500 400 Z" fill="#ffffa8"/>
 <path d="M500 142 A358 358 0 0 1 810.04 679 A358 358 0 0 1 189.96 679 A358 358 0 0 1 500 142 Z M500 264 A236 236 0 0 1 704.38 618 A236 236 0 0 1 295.62 618 A236 236 0 0 1 500 264 Z" fill="#ffffa8"/>
 <path d="M500 82 A418 418 0 0 1 862 709 A418 418 0 0 1 138 709 A418 418 0 0 1 500 82 Z M500 112 A388 388 0 0 1 836.02 694 A388 388 0 0 1 163.98 694 A388 388 0 0 1 500 112 Z" fill="#ffffa8"/>
 <path d="M500 24 A476 476 0 0 1 912.23 738 A476 476 0 0 1 87.77 738 A476 476 0 0 1 500 24 Z M500 54 A446 446 0 0 1 886.25 723 A446 446 0 0 1 113.75 723 A446 446 0 0 1 500 54 Z" fill="#ffffa8"/></g>
-<g id="linhas" fill="none" stroke="#c8c8c8" stroke-width="1.2"><path d="M500 454 L500 400"/>
+<g fill="none" stroke="#c8c8c8" stroke-width="1.2"><path d="M500 454 L500 400"/>
 <path d="M546 500 L600 500"/>
 <path d="M500 546 L500 600"/>
 <path d="M454 500 L400 500"/>
@@ -94,7 +94,7 @@
 <path d="M184.63 184.63 L163.42 163.42"/>
 <path d="M500 24 A476 476 0 0 1 912.23 738 A476 476 0 0 1 87.77 738 A476 476 0 0 1 500 24"/>
 <path d="M500 54 A446 446 0 0 1 886.25 723 A446 446 0 0 1 113.75 723 A446 446 0 0 1 500 54"/></g>
-<g id="textos"><text x="547.41" y="452.59" transform="rotate(45 547.41 452.59)" text-anchor="middle" font-size="17" fill="#000000">Direita</text>
+<g><text x="547.41" y="452.59" transform="rotate(45 547.41 452.59)" text-anchor="middle" font-size="17" fill="#000000">Direita</text>
 <text x="547.41" y="547.41" transform="rotate(135 547.41 547.41)" text-anchor="middle" font-size="17" fill="#000000">Baixo</text>
 <text x="452.59" y="547.41" transform="rotate(225 452.59 547.41)" text-anchor="middle" font-size="17" fill="#000000">Esquerda</text>
 <text x="452.59" y="452.59" transform="rotate(315 452.59 452.59)" text-anchor="middle" font-size="17" fill="#000000">Cima</text>
