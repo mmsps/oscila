@@ -1,0 +1,2819 @@
+[
+  {
+    "id": "valores",
+    "titulo": "Valores e troca de energia",
+    "borda": {
+      "r": 474,
+      "largura": 8
+    },
+    "aneis": [
+      {
+        "r0": 50,
+        "r1": 88,
+        "inicio": -180,
+        "fim": 180,
+        "modo": "curvo",
+        "semDivisorias": true,
+        "tamanho": 19,
+        "setores": [
+          {
+            "t": "PODE TER TROCA DE ENERGIA?"
+          }
+        ]
+      },
+      {
+        "r0": 88,
+        "r1": 170,
+        "modo": "tangencial",
+        "tamanho": 22,
+        "setores": [
+          {
+            "t": "NÃO",
+            "c": "#bcff1f"
+          },
+          {
+            "t": "TROCA DE\nSERVIÇO",
+            "c": "#2fe43b"
+          },
+          {
+            "t": "VALOR\nSIMBÓLICO",
+            "c": "#bcff1f"
+          },
+          {
+            "t": "SIM",
+            "c": "#2fe43b"
+          }
+        ]
+      },
+      {
+        "r0": 170,
+        "r1": 255,
+        "modo": "tangencial",
+        "tamanho": 22,
+        "setores": [
+          {
+            "t": "TRATAMENTO\nCOMPLETO",
+            "c": "#fff5b8"
+          },
+          {
+            "t": "CADA SESSÃO",
+            "c": "#d2aeef"
+          }
+        ]
+      },
+      {
+        "r0": 255,
+        "r1": 375,
+        "modo": "tangencial",
+        "tamanho": 21,
+        "setores": [
+          {
+            "t": "600 a 700\nReais"
+          },
+          {
+            "t": "700 a 800\nReais",
+            "c": "#fdbff6"
+          },
+          {
+            "t": "800 a 900\nReais"
+          },
+          {
+            "t": "900 a 1.000\nReais",
+            "c": "#fdbff6"
+          },
+          {
+            "t": "1000 a 1100\nReais"
+          },
+          {
+            "t": "1100 a 1200\nReais",
+            "c": "#fdbff6"
+          },
+          {
+            "t": "1200 a 1300\nReais"
+          },
+          {
+            "t": "10 a 50\nReais",
+            "c": "#fdbff6"
+          },
+          {
+            "t": "100 a 150\nReais"
+          },
+          {
+            "t": "150 a 200\nReais",
+            "c": "#fdbff6"
+          },
+          {
+            "t": "200 a 300\nReais"
+          },
+          {
+            "t": "300 a 400\nReais",
+            "c": "#fdbff6"
+          },
+          {
+            "t": "400 a 500\nReais"
+          },
+          {
+            "t": "500 a 600\nReais",
+            "c": "#fdbff6"
+          }
+        ]
+      },
+      {
+        "r0": 375,
+        "r1": 470,
+        "modo": "tangencial",
+        "tamanho": 21,
+        "setores": [
+          {
+            "t": "2200 a 2300\nReais",
+            "c": "#8afdff"
+          },
+          {
+            "t": "2300 a 2400\nReais"
+          },
+          {
+            "t": "2400 a 2500\nReais",
+            "c": "#8afdff"
+          },
+          {
+            "t": "2500 a 2600\nReais"
+          },
+          {
+            "t": "2600 a 2700\nReais",
+            "c": "#8afdff"
+          },
+          {
+            "t": "2700 a 2800\nReais"
+          },
+          {
+            "t": "2800 a 2900\nReais",
+            "c": "#8afdff"
+          },
+          {
+            "t": "2900 a 3000\nReais"
+          },
+          {
+            "t": "> 3000\nReais",
+            "c": "#8afdff"
+          },
+          {
+            "t": "1300 a 1400\nReais"
+          },
+          {
+            "t": "1400 a 1500\nReais",
+            "c": "#8afdff"
+          },
+          {
+            "t": "1500 a 1600\nReais"
+          },
+          {
+            "t": "1600 a 1700\nReais",
+            "c": "#8afdff"
+          },
+          {
+            "t": "1700 a 1800\nReais"
+          },
+          {
+            "t": "1800 a 1900\nReais",
+            "c": "#8afdff"
+          },
+          {
+            "t": "1900 a 2000\nReais"
+          },
+          {
+            "t": "2000 a 2100\nReais",
+            "c": "#8afdff"
+          },
+          {
+            "t": "2100 a 2200\nReais"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "roda-das-emocoes",
+    "titulo": "Roda das emoções",
+    "inicio": -13.17,
+    "aneis": [
+      {
+        "r0": 50,
+        "r1": 150,
+        "alinhar": "meio",
+        "tamanho": 24,
+        "setores": [
+          {
+            "t": "Mal",
+            "c": "#8ed67b",
+            "p": 8
+          },
+          {
+            "t": "Medo",
+            "c": "#fdc84a",
+            "p": 12
+          },
+          {
+            "t": "Raiva",
+            "c": "#b26b68",
+            "p": 16
+          },
+          {
+            "t": "Enojado",
+            "c": "#cfcbca",
+            "p": 8
+          },
+          {
+            "t": "Tristeza",
+            "c": "#b8e2fb",
+            "p": 12
+          },
+          {
+            "t": "Feliz",
+            "c": "#fdfd9f",
+            "p": 18
+          },
+          {
+            "t": "Surpresa",
+            "c": "#df5ee7",
+            "p": 8,
+            "tamanho": 19
+          }
+        ]
+      },
+      {
+        "r0": 150,
+        "r1": 280,
+        "alinhar": "meio",
+        "tamanho": 17,
+        "setores": [
+          {
+            "t": "Cansaço",
+            "c": "#dfeddc",
+            "p": 2
+          },
+          {
+            "t": "Estresse",
+            "c": "#dfeddc",
+            "p": 2
+          },
+          {
+            "t": "Ocupado",
+            "c": "#dfeddc",
+            "p": 2
+          },
+          {
+            "t": "Tédio",
+            "c": "#dfeddc",
+            "p": 2
+          },
+          {
+            "t": "Assustado",
+            "c": "#f6e9c7",
+            "p": 2
+          },
+          {
+            "t": "Ansiedade",
+            "c": "#f6e9c7",
+            "p": 2
+          },
+          {
+            "t": "Insegurança",
+            "c": "#f6e9c7",
+            "p": 2
+          },
+          {
+            "t": "Fraco",
+            "c": "#f6e9c7",
+            "p": 2
+          },
+          {
+            "t": "Rejeitado",
+            "c": "#f6e9c7",
+            "p": 2
+          },
+          {
+            "t": "Ameaçado",
+            "c": "#f6e9c7",
+            "p": 2
+          },
+          {
+            "t": "Desapontado",
+            "c": "#e0aeac",
+            "p": 2
+          },
+          {
+            "t": "Humilhado",
+            "c": "#e0aeac",
+            "p": 2
+          },
+          {
+            "t": "Amargurado",
+            "c": "#e0aeac",
+            "p": 2
+          },
+          {
+            "t": "Ensandecido",
+            "c": "#e0aeac",
+            "p": 2
+          },
+          {
+            "t": "Agressivo",
+            "c": "#e0aeac",
+            "p": 2
+          },
+          {
+            "t": "Frustrado",
+            "c": "#e0aeac",
+            "p": 2
+          },
+          {
+            "t": "Reservado",
+            "c": "#e0aeac",
+            "p": 2
+          },
+          {
+            "t": "Crítico",
+            "c": "#e0aeac",
+            "p": 2
+          },
+          {
+            "t": "Desaprovação",
+            "c": "#e9e9e9",
+            "p": 2
+          },
+          {
+            "t": "Desapontado",
+            "c": "#e9e9e9",
+            "p": 2
+          },
+          {
+            "t": "Terrível",
+            "c": "#e9e9e9",
+            "p": 2
+          },
+          {
+            "t": "Rejeitado",
+            "c": "#e9e9e9",
+            "p": 2
+          },
+          {
+            "t": "Magoado",
+            "c": "#dcf0fc",
+            "p": 2
+          },
+          {
+            "t": "Depressivo",
+            "c": "#dcf0fc",
+            "p": 2
+          },
+          {
+            "t": "Culpa",
+            "c": "#dcf0fc",
+            "p": 2
+          },
+          {
+            "t": "Desespero",
+            "c": "#dcf0fc",
+            "p": 2
+          },
+          {
+            "t": "Vulnerável",
+            "c": "#dcf0fc",
+            "p": 2
+          },
+          {
+            "t": "Solidão",
+            "c": "#dcf0fc",
+            "p": 2
+          },
+          {
+            "t": "Otimismo",
+            "c": "#fdfdd2",
+            "p": 2
+          },
+          {
+            "t": "Confiança",
+            "c": "#fdfdd2",
+            "p": 2
+          },
+          {
+            "t": "Paz",
+            "c": "#fdfdd2",
+            "p": 2
+          },
+          {
+            "t": "Poder",
+            "c": "#fdfdd2",
+            "p": 2
+          },
+          {
+            "t": "Aceitação",
+            "c": "#fdfdd2",
+            "p": 2
+          },
+          {
+            "t": "Orgulho",
+            "c": "#fdfdd2",
+            "p": 2
+          },
+          {
+            "t": "Interesse",
+            "c": "#fdfdd2",
+            "p": 2
+          },
+          {
+            "t": "Satisfação",
+            "c": "#fdfdd2",
+            "p": 2
+          },
+          {
+            "t": "Diversão",
+            "c": "#fdfdd2",
+            "p": 2
+          },
+          {
+            "t": "Excitação",
+            "c": "#f7c0fc",
+            "p": 2
+          },
+          {
+            "t": "Espanto",
+            "c": "#f7c0fc",
+            "p": 2
+          },
+          {
+            "t": "Confusão",
+            "c": "#f7c0fc",
+            "p": 2
+          },
+          {
+            "t": "Assombro",
+            "c": "#f7c0fc",
+            "p": 2
+          }
+        ]
+      },
+      {
+        "r0": 280,
+        "r1": 474,
+        "tamanho": 18.5,
+        "setores": [
+          {
+            "t": "Disperso",
+            "c": "#8dd97d"
+          },
+          {
+            "t": "Sonolento",
+            "c": "#8dd97d"
+          },
+          {
+            "t": "Sem Controle",
+            "c": "#8dd97d"
+          },
+          {
+            "t": "Sobrecarregado",
+            "c": "#8dd97d"
+          },
+          {
+            "t": "Agradecimento",
+            "c": "#8dd97d"
+          },
+          {
+            "t": "Pressionado",
+            "c": "#8dd97d"
+          },
+          {
+            "t": "Apatia",
+            "c": "#8dd97d"
+          },
+          {
+            "t": "Indiferença",
+            "c": "#8dd97d"
+          },
+          {
+            "t": "Indefeso",
+            "c": "#fecf4d"
+          },
+          {
+            "t": "Aterrorizado",
+            "c": "#fecf4d"
+          },
+          {
+            "t": "Sobrecarregado",
+            "c": "#fecf4d"
+          },
+          {
+            "t": "Preocupação",
+            "c": "#fecf4d"
+          },
+          {
+            "t": "Inadequado",
+            "c": "#fecf4d"
+          },
+          {
+            "t": "Inferior",
+            "c": "#fecf4d"
+          },
+          {
+            "t": "Incapaz",
+            "c": "#fecf4d"
+          },
+          {
+            "t": "Insignificante",
+            "c": "#fecf4d"
+          },
+          {
+            "t": "Excluído",
+            "c": "#fecf4d"
+          },
+          {
+            "t": "Reprimido",
+            "c": "#fecf4d"
+          },
+          {
+            "t": "Nervoso",
+            "c": "#fecf4d"
+          },
+          {
+            "t": "Exposto",
+            "c": "#fecf4d"
+          },
+          {
+            "t": "Traído",
+            "c": "#b16f6c"
+          },
+          {
+            "t": "Ressentido",
+            "c": "#b16f6c"
+          },
+          {
+            "t": "Desrespeitado",
+            "c": "#b16f6c"
+          },
+          {
+            "t": "Ridicularizado",
+            "c": "#b16f6c"
+          },
+          {
+            "t": "Indignado",
+            "c": "#b16f6c"
+          },
+          {
+            "t": "Violado",
+            "c": "#b16f6c"
+          },
+          {
+            "t": "Fúria",
+            "c": "#b16f6c"
+          },
+          {
+            "t": "Inveja",
+            "c": "#b16f6c"
+          },
+          {
+            "t": "Provocador",
+            "c": "#b16f6c"
+          },
+          {
+            "t": "Hostil",
+            "c": "#b16f6c"
+          },
+          {
+            "t": "Enfurecido",
+            "c": "#b16f6c"
+          },
+          {
+            "t": "Aborrecido",
+            "c": "#b16f6c"
+          },
+          {
+            "t": "Retraído",
+            "c": "#b16f6c"
+          },
+          {
+            "t": "Entorpecido",
+            "c": "#b16f6c"
+          },
+          {
+            "t": "Cético",
+            "c": "#b16f6c"
+          },
+          {
+            "t": "Arrogante",
+            "c": "#b16f6c"
+          },
+          {
+            "t": "Julgamento",
+            "c": "#d2cecd"
+          },
+          {
+            "t": "Constrangido",
+            "c": "#d2cecd"
+          },
+          {
+            "t": "Chocado",
+            "c": "#d2cecd"
+          },
+          {
+            "t": "Revoltado",
+            "c": "#d2cecd"
+          },
+          {
+            "t": "Nauseado",
+            "c": "#d2cecd"
+          },
+          {
+            "t": "Detestável",
+            "c": "#d2cecd"
+          },
+          {
+            "t": "Horrorizado",
+            "c": "#d2cecd"
+          },
+          {
+            "t": "Hesitação",
+            "c": "#d2cecd"
+          },
+          {
+            "t": "Constrangido",
+            "c": "#b6e3fc"
+          },
+          {
+            "t": "Desapontado",
+            "c": "#b6e3fc"
+          },
+          {
+            "t": "Inferior",
+            "c": "#b6e3fc"
+          },
+          {
+            "t": "Vazio",
+            "c": "#b6e3fc"
+          },
+          {
+            "t": "Remorso",
+            "c": "#b6e3fc"
+          },
+          {
+            "t": "Vergonha",
+            "c": "#b6e3fc"
+          },
+          {
+            "t": "Impotente",
+            "c": "#b6e3fc"
+          },
+          {
+            "t": "Sofrimento",
+            "c": "#b6e3fc"
+          },
+          {
+            "t": "Frágil",
+            "c": "#b6e3fc"
+          },
+          {
+            "t": "Vitimado",
+            "c": "#b6e3fc"
+          },
+          {
+            "t": "Abandonado",
+            "c": "#b6e3fc"
+          },
+          {
+            "t": "Isolado",
+            "c": "#b6e3fc"
+          },
+          {
+            "t": "Inspiração",
+            "c": "#fdfd9f"
+          },
+          {
+            "t": "Esperança",
+            "c": "#fdfd9f"
+          },
+          {
+            "t": "Intimidade",
+            "c": "#fdfd9f"
+          },
+          {
+            "t": "Sensibilidade",
+            "c": "#fdfd9f"
+          },
+          {
+            "t": "Agradecimento",
+            "c": "#fdfd9f"
+          },
+          {
+            "t": "Amoroso",
+            "c": "#fdfd9f"
+          },
+          {
+            "t": "Criatividade",
+            "c": "#fdfd9f"
+          },
+          {
+            "t": "Coragem",
+            "c": "#fdfd9f"
+          },
+          {
+            "t": "Reconhecimento",
+            "c": "#fdfd9f"
+          },
+          {
+            "t": "Respeito",
+            "c": "#fdfd9f"
+          },
+          {
+            "t": "Confiança",
+            "c": "#fdfd9f"
+          },
+          {
+            "t": "Satisfação",
+            "c": "#fdfd9f"
+          },
+          {
+            "t": "Indagação",
+            "c": "#fdfd9f"
+          },
+          {
+            "t": "Curiosidade",
+            "c": "#fdfd9f"
+          },
+          {
+            "t": "Felicidade",
+            "c": "#fdfd9f"
+          },
+          {
+            "t": "Liberdade",
+            "c": "#fdfd9f"
+          },
+          {
+            "t": "Atrevimento",
+            "c": "#fdfd9f"
+          },
+          {
+            "t": "Excitação",
+            "c": "#fdfd9f"
+          },
+          {
+            "t": "Energético",
+            "c": "#df5ee7"
+          },
+          {
+            "t": "Ansiedade",
+            "c": "#df5ee7"
+          },
+          {
+            "t": "Temor",
+            "c": "#df5ee7"
+          },
+          {
+            "t": "Atônito",
+            "c": "#df5ee7"
+          },
+          {
+            "t": "Perplexidade",
+            "c": "#df5ee7"
+          },
+          {
+            "t": "Desilusão",
+            "c": "#df5ee7"
+          },
+          {
+            "t": "Desânimo",
+            "c": "#df5ee7"
+          },
+          {
+            "t": "Choque",
+            "c": "#df5ee7"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "obsessor",
+    "titulo": "Tipo de obsessor, espírito ou entidade não corpórea",
+    "inicio": 192,
+    "fim": 528,
+    "borda": {
+      "r": 474,
+      "largura": 3
+    },
+    "aneis": [
+      {
+        "r0": 50,
+        "r1": 158,
+        "cor": "#d3d3d3",
+        "modo": "tangencial",
+        "tamanho": 15,
+        "titulo": {
+          "t": "INTENÇÕES",
+          "altura": 26,
+          "tamanho": 15
+        },
+        "setores": [
+          {
+            "t": "Neutras"
+          },
+          {
+            "t": "Boas"
+          },
+          {
+            "t": "Perturbar\nAtrapalhar"
+          },
+          {
+            "t": "Perigosas"
+          }
+        ]
+      },
+      {
+        "r0": 158,
+        "r1": 232,
+        "modo": "tangencial",
+        "tamanho": 15,
+        "titulo": {
+          "t": "RELAÇÃO A QUANTAS ENCARNAÇÕES ATRÁS",
+          "altura": 24,
+          "tamanho": 15
+        },
+        "setores": [
+          {
+            "t": "1"
+          },
+          {
+            "t": "2"
+          },
+          {
+            "t": "3"
+          },
+          {
+            "t": "4"
+          },
+          {
+            "t": "5"
+          },
+          {
+            "t": "6"
+          },
+          {
+            "t": "7"
+          },
+          {
+            "t": "8"
+          },
+          {
+            "t": "9"
+          },
+          {
+            "t": "10"
+          },
+          {
+            "t": ">10"
+          }
+        ]
+      },
+      {
+        "r0": 232,
+        "r1": 318,
+        "cor": "#d3d3d3",
+        "modo": "tangencial",
+        "tamanho": 17,
+        "titulo": {
+          "t": "GRAU DE RELACIONAMENTO DO OBSESSOR COM AS PESSOAS E/OU LOCAL",
+          "altura": 26,
+          "tamanho": 15
+        },
+        "setores": [
+          {
+            "t": "Nenhum nesta\nencarnação"
+          },
+          {
+            "t": "Ver com o biômetro dos\n\"Agentes Encarnados\""
+          },
+          {
+            "t": "Nenhum nas últimas\n\"X\" encarnações"
+          },
+          {
+            "t": "Nenhuma relação\na nenhum tempo"
+          }
+        ]
+      },
+      {
+        "r0": 318,
+        "r1": 472,
+        "modo": "tangencial",
+        "tamanho": 14.5,
+        "titulo": {
+          "t": "TIPO DE OBSESSOR / ESPÍRITO / ENTIDADE NÃO CORPÓREA",
+          "altura": 30,
+          "tamanho": 18
+        },
+        "setores": [
+          {
+            "t": "Rival ou inimigo\na procura de\nvingança"
+          },
+          {
+            "t": "Antigo morador"
+          },
+          {
+            "t": "Errante\ninadvertidamente\natraído por\nalguém do local"
+          },
+          {
+            "t": "Errante\ninadvertidamente\natraído por Várias\npessoas do local"
+          },
+          {
+            "t": "Pessoa amada\nque se recusa a\ndeixar o(s) seu(s)\nquerido(s)"
+          },
+          {
+            "t": "Pessoa Amada\npresa por\nsentimentos de\nente encarnado"
+          },
+          {
+            "t": "Ente Querido muito\npreocupado com os\nque aqui ficaram"
+          },
+          {
+            "t": "Obsessor escravizado\ne manipulado por\nencarnado"
+          },
+          {
+            "t": "Obcecado pelos sabores\ndo mundo e que\nusa encarnados\npara satisfazer-se"
+          },
+          {
+            "t": "Soldado do mal.\nDedica-se a atacar e\nsubverter pessoas\ndedicadas ao bem"
+          },
+          {
+            "t": "Errante que acredita\nestar ali para ajudar"
+          },
+          {
+            "t": "Outro(s) tipo(s) de\nentidade(s) não\ncorpórea(s)"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "vidas-passadas",
+    "titulo": "Vidas passadas",
+    "borda": {
+      "r": 474,
+      "largura": 8
+    },
+    "aneis": [
+      {
+        "r0": 50,
+        "r1": 230,
+        "inicio": -10.6,
+        "fim": 349.4,
+        "tamanho": 17,
+        "setores": [
+          {
+            "t": "Criminoso"
+          },
+          {
+            "t": "Voto Solidão"
+          },
+          {
+            "t": "Voto Doença"
+          },
+          {
+            "t": "Voto\nSofrimento"
+          },
+          {
+            "t": "Voto Silêncio"
+          },
+          {
+            "t": "Voto\nObediência"
+          },
+          {
+            "t": "Voto Pobreza"
+          },
+          {
+            "t": "Voto\nCastidade"
+          },
+          {
+            "t": "Magia"
+          },
+          {
+            "t": "Vícios"
+          },
+          {
+            "t": "Pactos Negros"
+          },
+          {
+            "t": "Missão"
+          },
+          {
+            "t": "Suicídios"
+          },
+          {
+            "t": "Amarrações"
+          },
+          {
+            "t": "Sacrifícios"
+          },
+          {
+            "t": "Caridade"
+          },
+          {
+            "t": "Maldição"
+          }
+        ]
+      },
+      {
+        "r0": 230,
+        "r1": 415,
+        "tamanho": 21,
+        "setores": [
+          {
+            "t": "Atlântida"
+          },
+          {
+            "t": "Vida Planetária"
+          },
+          {
+            "t": "Curandeiro"
+          },
+          {
+            "t": "Ásia"
+          },
+          {
+            "t": "Escravo/Preso"
+          },
+          {
+            "t": "Celta"
+          },
+          {
+            "t": "Maia"
+          },
+          {
+            "t": "Intelectual"
+          },
+          {
+            "t": "Fobia/Trauma"
+          },
+          {
+            "t": "Cavaleiro"
+          },
+          {
+            "t": "Religioso"
+          },
+          {
+            "t": "Vida Amorosa"
+          },
+          {
+            "t": "Criminoso"
+          },
+          {
+            "t": "Bruxo"
+          },
+          {
+            "t": "Idade Média"
+          },
+          {
+            "t": "Romano"
+          },
+          {
+            "t": "Sumério"
+          },
+          {
+            "t": "Primitivo"
+          },
+          {
+            "t": "Traição/Perda"
+          },
+          {
+            "t": "Relação"
+          },
+          {
+            "t": "Campo"
+          },
+          {
+            "t": "Morte Violenta"
+          },
+          {
+            "t": "Batalhas"
+          },
+          {
+            "t": "Familiar"
+          },
+          {
+            "t": "Pobreza"
+          },
+          {
+            "t": "Sacerdote"
+          },
+          {
+            "t": "Nômade"
+          },
+          {
+            "t": "Fome"
+          },
+          {
+            "t": "Nobreza"
+          },
+          {
+            "t": "Artista Artesão"
+          },
+          {
+            "t": "Sexo Diferente"
+          },
+          {
+            "t": "Floresta"
+          },
+          {
+            "t": "Veículos"
+          },
+          {
+            "t": "Inquisição"
+          },
+          {
+            "t": "Solitária"
+          },
+          {
+            "t": "Medicina"
+          },
+          {
+            "t": "Egito"
+          },
+          {
+            "t": "Autoridade"
+          }
+        ]
+      },
+      {
+        "r0": 415,
+        "r1": 470,
+        "inicio": -60,
+        "fim": 300,
+        "modo": "curvo",
+        "tamanho": 42,
+        "setores": [
+          {
+            "t": "Não",
+            "c": "#c31daa"
+          },
+          {
+            "t": "Fim",
+            "c": "#78b014"
+          },
+          {
+            "t": "Sim",
+            "c": "#1e2a6e"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "yin-yang",
+    "titulo": "Yin e yang",
+    "borda": {
+      "r": 474,
+      "largura": 6
+    },
+    "aneis": [
+      {
+        "r0": 50,
+        "r1": 105,
+        "modo": "tangencial",
+        "tamanho": 20,
+        "setores": [
+          {
+            "t": "25"
+          },
+          {
+            "t": "50"
+          },
+          {
+            "t": "75"
+          },
+          {
+            "t": "100"
+          },
+          {
+            "t": "100"
+          },
+          {
+            "t": "75"
+          },
+          {
+            "t": "50"
+          },
+          {
+            "t": "25"
+          }
+        ]
+      },
+      {
+        "r0": 105,
+        "r1": 168,
+        "modo": "tangencial",
+        "tamanho": 22,
+        "setores": [
+          {
+            "t": "YANG"
+          },
+          {
+            "t": "YIN",
+            "c": "#000000"
+          }
+        ]
+      },
+      {
+        "r0": 168,
+        "r1": 245,
+        "tamanho": 20,
+        "alinhar": "meio",
+        "setores": [
+          {
+            "t": "60%"
+          },
+          {
+            "t": "70%"
+          },
+          {
+            "t": "80%"
+          },
+          {
+            "t": "90%"
+          },
+          {
+            "t": "100%"
+          },
+          {
+            "t": "10%"
+          },
+          {
+            "t": "20%"
+          },
+          {
+            "t": "30%"
+          },
+          {
+            "t": "40%"
+          },
+          {
+            "t": "50%"
+          }
+        ]
+      },
+      {
+        "r0": 245,
+        "r1": 472,
+        "tamanho": 20,
+        "setores": [
+          {
+            "t": "Amor próprio"
+          },
+          {
+            "t": "Medo e\nInsegurança"
+          },
+          {
+            "t": "Sentimento de\nCulpa"
+          },
+          {
+            "t": "Violência"
+          },
+          {
+            "t": "Ocorrência de\nVidas Passadas"
+          },
+          {
+            "t": "Ideias Rígidas"
+          },
+          {
+            "t": "Lembrança do\nPassado"
+          },
+          {
+            "t": "Chakras",
+            "c": "#336fb0"
+          },
+          {
+            "t": "Triângulo Prânico",
+            "c": "#336fb0"
+          },
+          {
+            "t": "Ciclos"
+          },
+          {
+            "t": "Sistemas"
+          },
+          {
+            "t": "Glândulas"
+          },
+          {
+            "t": "Órgãos"
+          },
+          {
+            "t": "Espiritual/ Fogo",
+            "c": "#e33535"
+          },
+          {
+            "t": "Mental/ Ar",
+            "c": "#f5ec66"
+          },
+          {
+            "t": "Emocional/ Água",
+            "c": "#7abdf0"
+          },
+          {
+            "t": "Físico/ Terra",
+            "c": "#5a7457"
+          },
+          {
+            "t": "INFLUÊNCIA\nEXTERNA",
+            "c": "#336fb0"
+          },
+          {
+            "t": "Algum Lugar"
+          },
+          {
+            "t": "Energia Telúrica"
+          },
+          {
+            "t": "Energia de Forma"
+          },
+          {
+            "t": "Desequilíbrio de\nÍons"
+          },
+          {
+            "t": "Energia Provocada"
+          },
+          {
+            "t": "Ambiente Familiar"
+          },
+          {
+            "t": "Ambiente\nProfissional"
+          },
+          {
+            "t": "Influência de S.F.F"
+          },
+          {
+            "t": "Relacionamentos"
+          },
+          {
+            "t": "Energia de Pessoas"
+          },
+          {
+            "t": "Falha Geológica"
+          },
+          {
+            "t": "Presença de Água"
+          },
+          {
+            "t": "INFLUÊNCIA\nINTERNA",
+            "c": "#336fb0"
+          },
+          {
+            "t": "Forma Pensamento"
+          },
+          {
+            "t": "Programa de Vida"
+          },
+          {
+            "t": "Realização"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "causas-de-desequilibrio",
+    "titulo": "Causas de desequilíbrio",
+    "inicio": 227.6,
+    "fim": 492.4,
+    "borda": {
+      "r": 466,
+      "largura": 14
+    },
+    "aneis": [
+      {
+        "r0": 50,
+        "r1": 115,
+        "setores": [
+          {
+            "c": "#ff0000"
+          }
+        ],
+        "semDivisorias": true
+      },
+      {
+        "r0": 115,
+        "r1": 135,
+        "setores": [
+          {
+            "c": "#000000"
+          }
+        ],
+        "semDivisorias": true
+      },
+      {
+        "r0": 135,
+        "r1": 459,
+        "tamanho": 19,
+        "setores": [
+          {
+            "t": "Dislipemia / Colesterol"
+          },
+          {
+            "t": "Dislipemia / Triglicerídeos"
+          },
+          {
+            "t": "Ácido Úrico"
+          },
+          {
+            "t": "Inflamação Subclínica"
+          },
+          {
+            "t": "pH Sanguíneo / Acidez"
+          },
+          {
+            "t": "Fumo / Tabagismo"
+          },
+          {
+            "t": "Álcool / Etilismo"
+          },
+          {
+            "t": "Drogas / Drogagismo"
+          },
+          {
+            "t": "Medicamentos"
+          },
+          {
+            "t": "Dentes / Focos Dentários"
+          },
+          {
+            "t": "Dentes / Má Oclusão"
+          },
+          {
+            "t": "Açúcar"
+          },
+          {
+            "t": "Farinha Refinada"
+          },
+          {
+            "t": "Carência de Minerais"
+          },
+          {
+            "t": "Carência de Vitaminas"
+          },
+          {
+            "t": "Desidratação Crônica"
+          },
+          {
+            "t": "Stress / Esgotamento Físico"
+          },
+          {
+            "t": "Stress / Esgotamento Mental"
+          },
+          {
+            "t": "Relacionamento Afetivo"
+          },
+          {
+            "t": "Relacionamento Familiar"
+          },
+          {
+            "t": "Relacionamento no Trabalho"
+          },
+          {
+            "t": "Intoxicação por Metais"
+          },
+          {
+            "t": "Parasitas / Infecção"
+          },
+          {
+            "t": "Má Mastigação"
+          },
+          {
+            "t": "Má Digestão"
+          },
+          {
+            "t": "Má Absorção"
+          },
+          {
+            "t": "Má Eliminação"
+          },
+          {
+            "t": "Alergias Alimentares"
+          },
+          {
+            "t": "Intolerâncias Alimentares"
+          },
+          {
+            "t": "Disfunção Glandular"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "chakras",
+    "titulo": "Chakras",
+    "inicio": 227.4,
+    "fim": 492.6,
+    "miolo": 40,
+    "aneis": [
+      {
+        "r0": 40,
+        "r1": 78,
+        "modo": "tangencial",
+        "tamanho": 16,
+        "setores": [
+          {
+            "t": "doente"
+          },
+          {
+            "t": "frágil"
+          },
+          {
+            "t": "são"
+          },
+          {
+            "t": "exagero"
+          }
+        ]
+      },
+      {
+        "r0": 78,
+        "r1": 210,
+        "alinhar": "meio",
+        "quebrarEm": "auto",
+        "tamanhoMaximo": 17,
+        "corTexto": "#1a1a1a",
+        "setores": [
+          {
+            "t": "supra-renais\nchakra raiz\neu incorporo o que\nque eu sou\nEu tenho",
+            "c": "#e40000"
+          },
+          {
+            "t": "gônadas\nchacra sacro\neu gosto do que\nEu sou\nEu sinto",
+            "c": "#ff8000"
+          },
+          {
+            "t": "pâncreas\nchakra do plexo\neu irradio o que\nEu sou\nEu posso",
+            "c": "#ffff00"
+          },
+          {
+            "t": "timo\nchakra do coração\neu amo o que sou\nEu amo",
+            "c": "#00ff40"
+          },
+          {
+            "t": "tireoide\nparatireóide\nchakra da garganta\neu digo o que\nEu sou\nEu expresso-me",
+            "c": "#80ffff"
+          },
+          {
+            "t": "pituitária\nhipófise\nchacra do terceiro olho\neu vejo o que\nEu sou\nEu vejo",
+            "c": "#8080ff"
+          },
+          {
+            "t": "pineal\nepífise\nchacra coronário\nEu sou o que\nEu sou",
+            "c": "#8000ff"
+          }
+        ]
+      },
+      {
+        "r0": 210,
+        "r1": 318,
+        "alinhar": "meio",
+        "quebrarEm": "auto",
+        "tamanhoMaximo": 13,
+        "corTexto": "#333333",
+        "setores": [
+          {
+            "t": "ossos, dentes\npernas\nânus, reto\ncoluna\nvertebral\nunhas\npróstata\nintestino grosso\nsangue\nestrutura\ncelular"
+          },
+          {
+            "t": "distúrbios sexuais\nFertilidade,\na infertilidade,\nfrigidez,\nproblemas\nmenstruais\ncelulite, obesidade\ndistúrbios ósseos\nRetenção de água\ndiarreia,\nprisão de ventre\nfadiga crônica."
+          },
+          {
+            "t": "hipoglicemia,\ndiabetes\nproblemas de\nestômago\ncálculos biliares,\nnáuseas,\ndistúrbios hepáticos\ndesequilíbrios\nfísico e\npsíquico\nenxaqueca,\ndor lombar."
+          },
+          {
+            "t": "Problema cardíaco\ntaquicardia\ntensão arterial\narritmia,\nataque cardíaco\nasma\nenfisema\nangina de\npeito\nbronco-\npneumonia"
+          },
+          {
+            "t": "afonia,\nengasgar,\ndor de garganta,\ntosse nervosa,\nhipo / hiper tiroide\ndoenças do\npescoço\ndor no ombro.\ndor de ouvido\nMagreza ou\nobesidade"
+          },
+          {
+            "t": "dor de cabeça,\nenxaqueca,\nsinusite,\ndistúrbios visuais,\nDores de dentes,\nNevralgia,\nproblemas\nequilíbrio,\ne/ou auditivo,\nUm crescimento\nlento"
+          },
+          {
+            "t": "excitação\nagitação\ninsônia\ndor de cabeça\ndores nos olhos\ntonturas."
+          }
+        ]
+      },
+      {
+        "r0": 318,
+        "r1": 476,
+        "alinhar": "meio",
+        "quebrarEm": "auto",
+        "tamanhoMaximo": 17,
+        "corTexto": "#1a1a1a",
+        "setores": [
+          {
+            "t": "o medo\nperder o equilíbrio,\ntontura,\ninstabilidade\ninsegurança\nmaterial\npreocupação\na dúvida\na cólera\no ódio\na raiva\no abandono",
+            "c": "#e40000"
+          },
+          {
+            "t": "medo da ação:\nrigidez\ncontrole do desejo\npoder dominante\nfalta\nde confiança\nfrustração\nbloqueio mental\ninsegurança\nrepressão\nautoritarismo\nobsessão sexual\nclaustrofobia\nagorafobia.",
+            "c": "#ff8000"
+          },
+          {
+            "t": "desequilíbrio psicológico\nemoções bloqueadas\nfalta de\nsegurança e\nespontaneidade\negoísmo\nreflexos lentos\ninsatisfação\nderrotismo\nangústia\nansiedade\nrepressão de\nraiva.\nMau humor\nfazer + para\nser amado.",
+            "c": "#ffff00"
+          },
+          {
+            "t": "depressão\nexcitação\npessimismo\nsuicida\nhiperemotividade\nnarcisismo,\nparanóia,\nincapacidade\namar\nmedo de rejeição e\nde fracasso\nindiferença\negoísmo\nfecho sobre si próprio\nsentimento\nda solidão.",
+            "c": "#00ff40"
+          },
+          {
+            "t": "falta de\nabertura\npara fora,\norgulho,\nvolubilidade,\nfalta de\nflexibilidade,\ncrítica fácil\nnão objetiva,\nna sua mente\nnão sabe ouvir,\ndificuldade\nde expressão.\nfalta de\nauto confiança\nnão mostra\nquem é ele.",
+            "c": "#80ffff"
+          },
+          {
+            "t": "confusão mental\npensamentos confusos\nconcentração e\nmemória insuficiente.\nfalta de fé\ninfluenciável,\nhesitante, perturbado\ndesilusão\nPensamentos negativos\nfotos destrutivas\nexcesso\nvive fora das\nrealidades diárias\nfanático\nciumento,\narrogante\ndesdenhoso",
+            "c": "#8080ff"
+          },
+          {
+            "t": "estado deprimido\nomissões frequentes\nconfusão mental,\na impressão de\nnão ser amado,\nperseguição\nperda de memória\nalucinações\nFalta de concentração\ncontador de histórias,\nsó acredita no que ele vê\nesquizofrênico,\nrecusa em evoluir,\nrejeição do silêncio,\ne meditação\nincapaz de acreditar em\nsi.",
+            "c": "#8000ff"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "codigos-grabovoi",
+    "titulo": "Códigos Grabovoi",
+    "borda": {
+      "r": 474,
+      "largura": 8
+    },
+    "aneis": [
+      {
+        "r0": 50,
+        "r1": 430,
+        "inicio": -6.206896551724138,
+        "fim": 353.7931034482759,
+        "tamanho": 21,
+        "setores": [
+          {
+            "t": "consciência elevada\n519 377898 997"
+          },
+          {
+            "t": "rejuvenecer\n2145432"
+          },
+          {
+            "t": "amenizar vício em nicotina\n1414551"
+          },
+          {
+            "t": "proteção\n9187756981818"
+          },
+          {
+            "t": "relacionamento\n528147 81814181"
+          },
+          {
+            "t": "proteção divina\n888"
+          },
+          {
+            "t": "materialização dos objetivos\n889"
+          },
+          {
+            "t": "sorte no jogo\n817219738"
+          },
+          {
+            "t": "livre-se da inveja\n398"
+          },
+          {
+            "t": "milagres acontecem\n777"
+          },
+          {
+            "t": "saúde plena\n1814321"
+          },
+          {
+            "t": "desenvolvimento pessoal\n138"
+          },
+          {
+            "t": "abundância financeira\n318798"
+          },
+          {
+            "t": "tudo ficará 100%\n9181785"
+          },
+          {},
+          {
+            "t": "autocura do corpo\n9187948181"
+          },
+          {
+            "t": "amor\n888 412 1289018"
+          },
+          {
+            "t": "saúde\n1891014"
+          },
+          {
+            "t": "ganho de dinheiro inesperado\n520"
+          },
+          {
+            "t": "combate ao alcoolismo\n14843292"
+          },
+          {
+            "t": "harmonizar o presente\n71042"
+          },
+          {
+            "t": "paz\n1001105010"
+          },
+          {
+            "t": "tudo é possível\n519 7148"
+          },
+          {
+            "t": "emagrecer\n4812412"
+          },
+          {
+            "t": "combater depressão\n519514 319891"
+          },
+          {
+            "t": "autoestima\n4818951749814"
+          },
+          {
+            "t": "solução imediata\n741"
+          },
+          {
+            "t": "emprego\n318514517618"
+          },
+          {
+            "t": "prosperidade\n71427321893"
+          }
+        ]
+      },
+      {
+        "r0": 430,
+        "r1": 470,
+        "cor": "#33dcc4",
+        "semDivisorias": true,
+        "setores": [
+          {}
+        ],
+        "textosCurvos": [
+          {
+            "t": "Códigos Grabovoï",
+            "g": 0,
+            "tamanho": 24,
+            "cor": "#000000"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "missao-de-vida",
+    "titulo": "Missão de vida",
+    "inicio": 225,
+    "fim": 495,
+    "linha": "#b8b8b8",
+    "aneis": [
+      {
+        "r0": 50,
+        "r1": 398,
+        "tamanho": 12,
+        "setores": [
+          {
+            "t": "O que eu gosto de fazer?",
+            "c": "#ffebeb"
+          },
+          {
+            "t": "Quais minhas habilidades?",
+            "c": "#ffebeb"
+          },
+          {
+            "t": "Quais minhas qualidades?",
+            "c": "#ffebeb"
+          },
+          {
+            "t": "O que valorizo num trabalho?",
+            "c": "#ffebeb"
+          },
+          {
+            "t": "Quais áreas me interessam?",
+            "c": "#ffebeb"
+          },
+          {
+            "t": "Que matérias mais gosto?",
+            "c": "#ffebeb"
+          },
+          {
+            "t": "Que disciplinas tenho mais facilidade?",
+            "c": "#ffebeb"
+          },
+          {
+            "t": "Que profissões combinam comigo?",
+            "c": "#ffebeb"
+          },
+          {
+            "t": "Que profissão faz feliz?",
+            "c": "#ffebeb"
+          },
+          {
+            "t": "O que faço e/ou aprendo com facilidade?",
+            "c": "#fff0fc"
+          },
+          {
+            "t": "Em que disciplinas era melhor na escola?",
+            "c": "#fff0fc"
+          },
+          {
+            "t": "Em que esporte me destaco?",
+            "c": "#fff0fc"
+          },
+          {
+            "t": "Toco instrumentos musicais com facilidade?",
+            "c": "#fff0fc"
+          },
+          {
+            "t": "Escrevo poesia, contos?",
+            "c": "#fff0fc"
+          },
+          {
+            "t": "Pinto com aquarela?",
+            "c": "#fff0fc"
+          },
+          {
+            "t": "Falo bem em público?",
+            "c": "#fff0fc"
+          },
+          {
+            "t": "Do que eu gosto?",
+            "c": "#fff0fc"
+          },
+          {
+            "t": "O que os outros valorizam em mim?",
+            "c": "#fff0fc"
+          },
+          {
+            "t": "Quais são os meus dons?",
+            "c": "#fff0fc"
+          },
+          {
+            "t": "Que causas me interessam?",
+            "c": "#f4effd"
+          },
+          {
+            "t": "O que me motivaria ao trabalho voluntário?",
+            "c": "#f4effd"
+          },
+          {
+            "t": "Com qual caridade ou causa, trabalharia?",
+            "c": "#f4effd"
+          },
+          {
+            "t": "Como posso impactar a vida das pessoas?",
+            "c": "#f4effd"
+          },
+          {
+            "t": "Me conecto com idosos/\ncrianças/moradores de rua?",
+            "c": "#f4effd"
+          },
+          {
+            "t": "O que eu faria de graça e com todo amor?",
+            "c": "#f4effd"
+          },
+          {
+            "t": "Gosto de me envolver em campanhas de doações?",
+            "c": "#f4effd"
+          },
+          {
+            "t": "Como posso melhorar o mundo em que vivo?",
+            "c": "#f4effd"
+          },
+          {
+            "t": "Como gosto de ajudar outras pessoas?",
+            "c": "#f4effd"
+          },
+          {
+            "t": "Se pudesse mudar o mundo, o que faria?",
+            "c": "#f4effd"
+          },
+          {
+            "t": "Me interesso por assuntos holísticos?",
+            "c": "#eef1fe"
+          },
+          {
+            "t": "Tenho intuição?",
+            "c": "#eef1fe"
+          },
+          {
+            "t": "Gosto de me conectar com a natureza?",
+            "c": "#eef1fe"
+          },
+          {
+            "t": "Gosto de me energizar com cristais?",
+            "c": "#eef1fe"
+          },
+          {
+            "t": "Gosto de usar a energia universal como cura?",
+            "c": "#eef1fe"
+          },
+          {
+            "t": "Gosto de usar cores ou aromas para me\nequilibrar?",
+            "c": "#eef1fe"
+          },
+          {
+            "t": "Gosto de fazer massagens relaxantes nas pessoas?",
+            "c": "#eef1fe"
+          },
+          {
+            "t": "Tenho afinidade com oráculos e jogos de cartas?",
+            "c": "#eef1fe"
+          },
+          {
+            "t": "Me sinto atraída por pêndulos e gráficos?",
+            "c": "#eef1fe"
+          },
+          {
+            "t": "Gosto usar yoga e meditação para me equilibrar?",
+            "c": "#eef1fe"
+          },
+          {
+            "t": "Busco curas alternativas para mim e para os outros?",
+            "c": "#eef1fe"
+          },
+          {
+            "t": "Há algum lado espiritual em mim?",
+            "c": "#e8f4fb"
+          },
+          {
+            "t": "O que faço que me dá a sensação de ser especial?",
+            "c": "#e8f4fb"
+          },
+          {
+            "t": "Possuo algum dom mediúnico?",
+            "c": "#e8f4fb"
+          },
+          {
+            "t": "Sou conectada ao plano superior?",
+            "c": "#e8f4fb"
+          },
+          {
+            "t": "Sinto que preciso estar mais conectada com minha fé?",
+            "c": "#e8f4fb"
+          },
+          {
+            "t": "Como posso ser útil à minha fé?",
+            "c": "#e8f4fb"
+          },
+          {
+            "t": "Intuo soluções para problemas geralmente estou certa?",
+            "c": "#e8f4fb"
+          },
+          {
+            "t": "Tenho sonhos premonitórios?",
+            "c": "#e8f4fb"
+          },
+          {
+            "t": "Sinto meus guias espirituais próximos a mim?",
+            "c": "#e8f4fb"
+          },
+          {
+            "t": "Quais foram os meus momentos mais felizes?",
+            "c": "#e8ffe9"
+          },
+          {
+            "t": "O que é que eu mais amo fazer?",
+            "c": "#e8ffe9"
+          },
+          {
+            "t": "O que eu ainda quero aprender?",
+            "c": "#e8ffe9"
+          },
+          {
+            "t": "O que é mais importante na minha vida?",
+            "c": "#e8ffe9"
+          },
+          {
+            "t": "O que admiro nas pessoas?",
+            "c": "#e8ffe9"
+          },
+          {
+            "t": "Do que tenho orgulho em mim?",
+            "c": "#e8ffe9"
+          },
+          {
+            "t": "O que me emociona?",
+            "c": "#e8ffe9"
+          },
+          {
+            "t": "O que faz as pessoas serem gratas a mim?",
+            "c": "#e8ffe9"
+          },
+          {
+            "t": "Qual minha seção favorita numa livraria?",
+            "c": "#e8ffe9"
+          },
+          {
+            "t": "O que desperta sua curiosidade?",
+            "c": "#e8ffe9"
+          }
+        ]
+      },
+      {
+        "r0": 398,
+        "r1": 420,
+        "cor": "#f3f3f3",
+        "semDivisorias": true,
+        "setores": [
+          {}
+        ],
+        "textosCurvos": [
+          {
+            "t": "Perguntas direcionadoras em busca da missão de vida:",
+            "g": 0,
+            "tamanho": 15
+          }
+        ]
+      },
+      {
+        "r0": 420,
+        "r1": 452,
+        "modo": "curvo",
+        "tamanho": 21,
+        "setores": [
+          {
+            "t": "Profissão",
+            "c": "#ffd0d0",
+            "p": 9
+          },
+          {
+            "t": "Talento",
+            "c": "#fee0f6",
+            "p": 10
+          },
+          {
+            "t": "Trabalho voluntário",
+            "c": "#e4d4fd",
+            "p": 10
+          },
+          {
+            "t": "Trabalho holístico",
+            "c": "#d0ddff",
+            "p": 11
+          },
+          {
+            "t": "Trabalho espiritual",
+            "c": "#d2eefd",
+            "p": 9
+          },
+          {
+            "t": "Outras buscas",
+            "c": "#d4fdd6",
+            "p": 10
+          }
+        ]
+      },
+      {
+        "r0": 452,
+        "r1": 478,
+        "cor": "#e6e6e6",
+        "semDivisorias": true,
+        "setores": [
+          {}
+        ],
+        "textosCurvos": [
+          {
+            "t": "Em que área posso me conectar à minha missão de vida?",
+            "g": 0,
+            "tamanho": 19
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cristais",
+    "titulo": "Cristais",
+    "inicio": 185,
+    "fim": 535,
+    "linha": "#000080",
+    "borda": {
+      "r": 474,
+      "largura": 8,
+      "cor": "#000080"
+    },
+    "aneis": [
+      {
+        "r0": 50,
+        "r1": 170,
+        "tamanho": 19,
+        "alinhar": "meio",
+        "setores": [
+          {
+            "t": "Pontas"
+          },
+          {
+            "t": "Drusas"
+          },
+          {
+            "t": "Roladas"
+          },
+          {
+            "t": "Brutas"
+          },
+          {
+            "t": "Amuleto\nPingente"
+          },
+          {
+            "t": "Esferas"
+          },
+          {
+            "t": "Orgonite"
+          },
+          {
+            "t": "Joias"
+          }
+        ]
+      },
+      {
+        "r0": 170,
+        "r1": 432,
+        "tamanho": 20,
+        "setores": [
+          {
+            "t": "Turmalina Negra"
+          },
+          {
+            "t": "Turmalina Rosa"
+          },
+          {
+            "t": "Ametista"
+          },
+          {
+            "t": "Citrino"
+          },
+          {
+            "t": "Pirita"
+          },
+          {
+            "t": "Quartzo de\nCristal/Transparente"
+          },
+          {
+            "t": "Quartzo Branco\nLeitoso"
+          },
+          {
+            "t": "Quartzo Rosa"
+          },
+          {
+            "t": "Quartzo Verde"
+          },
+          {
+            "t": "Quartzo Azul"
+          },
+          {
+            "t": "Quartzo Fumê"
+          },
+          {
+            "t": "Pedra da Lua"
+          },
+          {
+            "t": "Pedra do Sol"
+          },
+          {
+            "t": "Obsidiana"
+          },
+          {
+            "t": "Ônix"
+          },
+          {
+            "t": "Opala"
+          },
+          {
+            "t": "Olho de Tigre"
+          },
+          {
+            "t": "Amazonita"
+          },
+          {
+            "t": "Água Marinha"
+          },
+          {
+            "t": "Cianita Azul"
+          },
+          {
+            "t": "Fluorita"
+          },
+          {
+            "t": "Lápis Lazúli"
+          },
+          {
+            "t": "Malaquita"
+          },
+          {
+            "t": "Moldavita"
+          },
+          {
+            "t": "Ágata"
+          },
+          {
+            "t": "Calcita Amarela"
+          },
+          {
+            "t": "Calcita Laranja"
+          },
+          {
+            "t": "Calcita Verde"
+          },
+          {
+            "t": "Hematita"
+          },
+          {
+            "t": "Jaspe"
+          },
+          {
+            "t": "Jaspe Vermelho"
+          },
+          {
+            "t": "Selenita"
+          },
+          {
+            "t": "Kit dos 7 chakras"
+          },
+          {
+            "t": "Rubi"
+          },
+          {
+            "t": "Esmeralda"
+          },
+          {
+            "t": "Sodalita"
+          },
+          {
+            "t": "Granada"
+          },
+          {
+            "t": "Outros"
+          }
+        ]
+      },
+      {
+        "r0": 432,
+        "r1": 470,
+        "cor": "#ececff",
+        "semDivisorias": true,
+        "setores": [
+          {}
+        ],
+        "textosCurvos": [
+          {
+            "t": "-- -- -- CRISTAIS -- -- --",
+            "g": 0,
+            "tamanho": 21,
+            "cor": "#000080"
+          },
+          {
+            "t": "O consultado necessita fazer uso de algum cristal dentro ou fora da terapia?",
+            "g": 102,
+            "tamanho": 21,
+            "cor": "#000080"
+          },
+          {
+            "t": "Se sim, qual e de que forma...",
+            "g": 238,
+            "tamanho": 21,
+            "cor": "#000080"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "localizacao",
+    "titulo": "Localização",
+    "linha": "#c8c8c8",
+    "miolo": 46,
+    "aneis": [
+      {
+        "r0": 46,
+        "r1": 100,
+        "modo": "tangencial",
+        "tamanho": 17,
+        "setores": [
+          {
+            "t": "Direita"
+          },
+          {
+            "t": "Baixo"
+          },
+          {
+            "t": "Esquerda"
+          },
+          {
+            "t": "Cima"
+          }
+        ]
+      },
+      {
+        "r0": 100,
+        "r1": 128,
+        "cor": "#ffffa8",
+        "modo": "tangencial",
+        "tamanho": 17,
+        "setores": [
+          {
+            "t": "Alto"
+          },
+          {
+            "t": "Urgente"
+          },
+          {
+            "t": "Baixo"
+          },
+          {
+            "t": "Médio"
+          }
+        ]
+      },
+      {
+        "r0": 128,
+        "r1": 236,
+        "inicio": -25.71,
+        "fim": 334.29,
+        "alinhar": "meio",
+        "tamanho": 19,
+        "setores": [
+          {
+            "t": "Morto"
+          },
+          {
+            "t": "Furto"
+          },
+          {
+            "t": "Cárcere"
+          },
+          {
+            "t": "Estável"
+          },
+          {
+            "t": "Enfermo"
+          },
+          {
+            "t": "Preso"
+          },
+          {
+            "t": "Vivo"
+          }
+        ]
+      },
+      {
+        "r0": 236,
+        "r1": 358,
+        "cor": "#ffffa8",
+        "alinhar": "meio",
+        "tamanho": 19,
+        "setores": [
+          {
+            "t": "Confuso",
+            "p": 10
+          },
+          {
+            "t": "Estressado",
+            "p": 10
+          },
+          {
+            "t": "Ansioso",
+            "p": 10
+          },
+          {
+            "t": "Rejeitado",
+            "p": 10
+          },
+          {
+            "t": "Ameaçado",
+            "p": 10
+          },
+          {
+            "t": "Feliz",
+            "p": 10
+          },
+          {
+            "t": "Triste",
+            "p": 10
+          },
+          {
+            "t": "Raiva",
+            "p": 10
+          },
+          {
+            "t": "Medo",
+            "p": 10
+          },
+          {
+            "t": "Frustrado",
+            "p": 9
+          },
+          {
+            "t": "Magoado",
+            "p": 9
+          },
+          {
+            "t": "Desapontado",
+            "p": 9
+          },
+          {
+            "t": "Culpado",
+            "p": 9
+          },
+          {
+            "t": "Solitário",
+            "p": 9
+          },
+          {
+            "t": "Vulnerável",
+            "p": 9
+          },
+          {
+            "t": "Otimista",
+            "p": 9
+          },
+          {
+            "t": "Paz",
+            "p": 9
+          },
+          {
+            "t": "Satisfeito",
+            "p": 9
+          },
+          {
+            "t": "Diversão",
+            "p": 9
+          }
+        ]
+      },
+      {
+        "r0": 358,
+        "r1": 388,
+        "modo": "tangencial",
+        "tamanho": 17,
+        "setores": [
+          {
+            "t": "Casa"
+          },
+          {
+            "t": "Conhecido"
+          },
+          {
+            "t": "Cemitério"
+          },
+          {
+            "t": "Polícia"
+          },
+          {
+            "t": "Bar"
+          },
+          {
+            "t": "Rua"
+          },
+          {
+            "t": "Praça"
+          },
+          {
+            "t": "Abrigo"
+          },
+          {
+            "t": "Igreja"
+          },
+          {
+            "t": "Hospital"
+          }
+        ]
+      },
+      {
+        "r0": 388,
+        "r1": 418,
+        "cor": "#ffffa8",
+        "modo": "tangencial",
+        "tamanho": 18,
+        "setores": [
+          {
+            "t": "60"
+          },
+          {
+            "t": "70"
+          },
+          {
+            "t": "80"
+          },
+          {
+            "t": "90"
+          },
+          {
+            "t": "100"
+          },
+          {
+            "t": "10"
+          },
+          {
+            "t": "20"
+          },
+          {
+            "t": "30"
+          },
+          {
+            "t": "40"
+          },
+          {
+            "t": "50"
+          }
+        ]
+      },
+      {
+        "r0": 418,
+        "r1": 446,
+        "inicio": -20,
+        "fim": 340,
+        "modo": "tangencial",
+        "tamanho": 17,
+        "setores": [
+          {
+            "t": "7 - 10 Km"
+          },
+          {
+            "t": "O. Cidade"
+          },
+          {
+            "t": "O. Bairro"
+          },
+          {
+            "t": "O. Estado"
+          },
+          {
+            "t": "O. País"
+          },
+          {
+            "t": "Próximo"
+          },
+          {
+            "t": "1 Km"
+          },
+          {
+            "t": "2 - 3 Km"
+          },
+          {
+            "t": "4 - 6 Km"
+          }
+        ]
+      },
+      {
+        "r0": 446,
+        "r1": 476,
+        "cor": "#ffffa8",
+        "modo": "tangencial",
+        "tamanho": 18,
+        "setores": [
+          {
+            "t": "NORTE"
+          },
+          {
+            "t": "NORDESTE"
+          },
+          {
+            "t": "LESTE"
+          },
+          {
+            "t": "SUDESTE"
+          },
+          {
+            "t": "SUL"
+          },
+          {
+            "t": "SUDOESTE"
+          },
+          {
+            "t": "OESTE"
+          },
+          {
+            "t": "NOROESTE"
+          }
+        ]
+      }
+    ],
+    "extra": "<path d=\"M500 456 A44 44 0 0 0 500 544\" fill=\"none\" stroke=\"#1db31d\" stroke-width=\"5\"/><path d=\"M500 456 A44 44 0 0 1 500 544\" fill=\"none\" stroke=\"#e01b1b\" stroke-width=\"5\"/><text x=\"500\" y=\"507\" text-anchor=\"middle\" font-size=\"19\">Sim Não</text>"
+  },
+  {
+    "id": "graficos-radionicos",
+    "titulo": "Gráficos radiônicos",
+    "borda": {
+      "r": 474,
+      "largura": 8
+    },
+    "aneis": [
+      {
+        "r0": 50,
+        "r1": 470,
+        "cor": "#d7efdf",
+        "tamanho": 19.5,
+        "setores": [
+          {
+            "t": "labi. chartres"
+          },
+          {
+            "t": "lab. amiens"
+          },
+          {
+            "t": "losango solar"
+          },
+          {
+            "t": "luxor"
+          },
+          {
+            "t": "espiral cósmica"
+          },
+          {
+            "t": "magnetismo vital e cura"
+          },
+          {
+            "t": "magnetron"
+          },
+          {
+            "t": "ômega alfa"
+          },
+          {
+            "t": "peggoty board"
+          },
+          {
+            "t": "pirâmide plana"
+          },
+          {
+            "t": "pirâmide tao"
+          },
+          {
+            "t": "quadrata"
+          },
+          {
+            "t": "relax sono"
+          },
+          {
+            "t": "SCAP"
+          },
+          {
+            "t": "sorte e sucesso"
+          },
+          {
+            "t": "tetragramaton"
+          },
+          {
+            "t": "tri círculo"
+          },
+          {
+            "t": "trígono"
+          },
+          {
+            "t": "triturador"
+          },
+          {
+            "t": "turbilhão"
+          },
+          {
+            "t": "tur. júpiter"
+          },
+          {
+            "t": "tur. mercúrio"
+          },
+          {
+            "t": "tur. sol"
+          },
+          {
+            "t": "tur. vênus"
+          },
+          {
+            "t": "tur. saturno"
+          },
+          {
+            "t": "tur. prosperador"
+          },
+          {
+            "t": "vesica piscis"
+          },
+          {
+            "t": "yoshua"
+          },
+          {
+            "t": "SOS saúde"
+          },
+          {
+            "t": "devadatta"
+          },
+          {
+            "t": "energizador G"
+          },
+          {
+            "t": "shin"
+          },
+          {
+            "t": "quadrado mágico"
+          },
+          {
+            "t": "fiat lux"
+          },
+          {
+            "t": "ativação de força"
+          },
+          {
+            "t": "7 círculos"
+          },
+          {
+            "t": "9 círculos"
+          },
+          {
+            "t": "alta vitalidade"
+          },
+          {
+            "t": "amplificador"
+          },
+          {
+            "t": "antahkarana"
+          },
+          {
+            "t": "anti depressão"
+          },
+          {
+            "t": "anti dor"
+          },
+          {
+            "t": "anti magia"
+          },
+          {
+            "t": "bagua"
+          },
+          {
+            "t": "compensador midtron"
+          },
+          {
+            "t": "cosmos 2000"
+          },
+          {
+            "t": "cruz ansata"
+          },
+          {
+            "t": "cruz atlante"
+          },
+          {
+            "t": "cruz cósmica"
+          },
+          {
+            "t": "cruz São Mauro"
+          },
+          {
+            "t": "cura por frutas"
+          },
+          {
+            "t": "decágono"
+          },
+          {
+            "t": "decágono duplo"
+          },
+          {
+            "t": "desembaraçador"
+          },
+          {
+            "t": "des. relacionamento"
+          },
+          {
+            "t": "des. material"
+          },
+          {
+            "t": "desimpregnador"
+          },
+          {
+            "t": "diafragma"
+          },
+          {
+            "t": "energia divina"
+          },
+          {
+            "t": "figura humana"
+          },
+          {
+            "t": "harmonia"
+          },
+          {
+            "t": "hexágono"
+          },
+          {
+            "t": "hexagrama"
+          },
+          {
+            "t": "hrim"
+          },
+          {
+            "t": "justiça divina"
+          },
+          {
+            "t": "IAVÊ"
+          },
+          {
+            "t": "keiti"
+          },
+          {
+            "t": "klim"
+          },
+          {
+            "t": "krim"
+          }
+        ]
+      }
+    ]
+  }
+]

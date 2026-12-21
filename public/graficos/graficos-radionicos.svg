@@ -1,0 +1,150 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="12 12 976 976" width="976" height="976" font-family="Arial, Helvetica, sans-serif">
+<title>Gráficos radiônicos</title>
+<desc>Centro do gráfico em (500, 500). Ângulos no sentido horário a partir do topo: de 0 a 360 graus.</desc>
+<rect x="12" y="12" width="976" height="976" fill="#ffffff"/>
+<g id="fundos" fill-rule="evenodd"><path d="M500 30 A470 470 0 0 1 907.03 735 A470 470 0 0 1 92.97 735 A470 470 0 0 1 500 30 Z M500 450 A50 50 0 0 1 543.3 525 A50 50 0 0 1 456.7 525 A50 50 0 0 1 500 450 Z" fill="#d7efdf"/></g>
+<g id="linhas" fill="none" stroke="#000000" stroke-width="1.2"><path d="M500 450 L500 30"/>
+<path d="M504.55 450.21 L542.74 31.95"/>
+<path d="M509.06 450.83 L585.12 37.77"/>
+<path d="M513.49 451.85 L626.8 47.43"/>
+<path d="M517.81 453.28 L667.43 60.83"/>
+<path d="M521.99 455.09 L706.68 77.88"/>
+<path d="M525.98 457.28 L744.2 98.42"/>
+<path d="M529.76 459.82 L779.71 122.29"/>
+<path d="M533.29 462.69 L812.9 149.29"/>
+<path d="M536.54 465.87 L843.49 179.2"/>
+<path d="M539.49 469.34 L871.24 211.76"/>
+<path d="M542.12 473.06 L895.91 246.72"/>
+<path d="M544.39 477 L917.31 283.77"/>
+<path d="M546.3 481.13 L935.24 322.61"/>
+<path d="M547.83 485.42 L949.57 362.93"/>
+<path d="M548.95 489.83 L960.17 404.38"/>
+<path d="M549.68 494.32 L966.96 446.62"/>
+<path d="M549.99 498.86 L969.88 489.3"/>
+<path d="M549.88 503.41 L968.9 532.07"/>
+<path d="M549.37 507.93 L964.04 574.58"/>
+<path d="M548.44 512.39 L955.34 616.47"/>
+<path d="M547.11 516.74 L942.86 657.39"/>
+<path d="M545.4 520.96 L926.72 697.01"/>
+<path d="M543.3 525 L907.03 735"/>
+<path d="M540.85 528.83 L883.98 771.04"/>
+<path d="M538.06 532.43 L857.74 804.83"/>
+<path d="M534.95 535.76 L828.54 836.1"/>
+<path d="M531.55 538.79 L796.61 864.58"/>
+<path d="M527.9 541.49 L762.23 890.05"/>
+<path d="M524.01 543.86 L725.67 912.28"/>
+<path d="M519.92 545.86 L687.25 931.09"/>
+<path d="M515.67 547.48 L647.27 946.33"/>
+<path d="M511.28 548.71 L606.07 957.87"/>
+<path d="M506.81 549.53 L564 965.62"/>
+<path d="M502.28 549.95 L521.39 969.51"/>
+<path d="M497.72 549.95 L478.61 969.51"/>
+<path d="M493.19 549.53 L436 965.62"/>
+<path d="M488.72 548.71 L393.93 957.87"/>
+<path d="M484.33 547.48 L352.73 946.33"/>
+<path d="M480.08 545.86 L312.75 931.09"/>
+<path d="M475.99 543.86 L274.33 912.28"/>
+<path d="M472.1 541.49 L237.77 890.05"/>
+<path d="M468.45 538.79 L203.39 864.58"/>
+<path d="M465.05 535.76 L171.46 836.1"/>
+<path d="M461.94 532.43 L142.26 804.83"/>
+<path d="M459.15 528.83 L116.02 771.04"/>
+<path d="M456.7 525 L92.97 735"/>
+<path d="M454.6 520.96 L73.28 697.01"/>
+<path d="M452.89 516.74 L57.14 657.39"/>
+<path d="M451.56 512.39 L44.66 616.47"/>
+<path d="M450.63 507.93 L35.96 574.58"/>
+<path d="M450.12 503.41 L31.1 532.07"/>
+<path d="M450.01 498.86 L30.12 489.3"/>
+<path d="M450.32 494.32 L33.04 446.62"/>
+<path d="M451.05 489.83 L39.83 404.38"/>
+<path d="M452.17 485.42 L50.43 362.93"/>
+<path d="M453.7 481.13 L64.76 322.61"/>
+<path d="M455.61 477 L82.69 283.77"/>
+<path d="M457.88 473.06 L104.09 246.72"/>
+<path d="M460.51 469.34 L128.76 211.76"/>
+<path d="M463.46 465.87 L156.51 179.2"/>
+<path d="M466.71 462.69 L187.1 149.29"/>
+<path d="M470.24 459.82 L220.29 122.29"/>
+<path d="M474.02 457.28 L255.8 98.42"/>
+<path d="M478.01 455.09 L293.32 77.88"/>
+<path d="M482.19 453.28 L332.57 60.83"/>
+<path d="M486.51 451.85 L373.2 47.43"/>
+<path d="M490.94 450.83 L414.88 37.77"/>
+<path d="M495.45 450.21 L457.26 31.95"/>
+<path d="M500 30 A470 470 0 0 1 907.03 735 A470 470 0 0 1 92.97 735 A470 470 0 0 1 500 30"/>
+<path d="M500 450 A50 50 0 0 1 543.3 525 A50 50 0 0 1 456.7 525 A50 50 0 0 1 500 450"/></g>
+<g id="textos"><text x="527.57" y="44.78" transform="rotate(-87.39 527.57 44.78)" text-anchor="end" font-size="19.5" fill="#000000">labi. chartres</text>
+<text x="568.85" y="49.18" transform="rotate(-82.17 568.85 49.18)" text-anchor="end" font-size="19.5" fill="#000000">lab. amiens</text>
+<text x="609.56" y="57.31" transform="rotate(-76.96 609.56 57.31)" text-anchor="end" font-size="19.5" fill="#000000">losango solar</text>
+<text x="649.37" y="69.1" transform="rotate(-71.74 649.37 69.1)" text-anchor="end" font-size="19.5" fill="#000000">luxor</text>
+<text x="687.93" y="84.47" transform="rotate(-66.52 687.93 84.47)" text-anchor="end" font-size="19.5" fill="#000000">espiral cósmica</text>
+<text x="724.94" y="103.28" transform="rotate(-61.3 724.94 103.28)" text-anchor="end" font-size="19.5" fill="#000000">magnetismo vital e cura</text>
+<text x="760.08" y="125.38" transform="rotate(-56.09 760.08 125.38)" text-anchor="end" font-size="19.5" fill="#000000">magnetron</text>
+<text x="793.07" y="150.58" transform="rotate(-50.87 793.07 150.58)" text-anchor="end" font-size="19.5" fill="#000000">ômega alfa</text>
+<text x="823.63" y="178.68" transform="rotate(-45.65 823.63 178.68)" text-anchor="end" font-size="19.5" fill="#000000">peggoty board</text>
+<text x="851.51" y="209.44" transform="rotate(-40.43 851.51 209.44)" text-anchor="end" font-size="19.5" fill="#000000">pirâmide plana</text>
+<text x="876.47" y="242.61" transform="rotate(-35.22 876.47 242.61)" text-anchor="end" font-size="19.5" fill="#000000">pirâmide tao</text>
+<text x="898.32" y="277.91" transform="rotate(-30 898.32 277.91)" text-anchor="end" font-size="19.5" fill="#000000">quadrata</text>
+<text x="916.87" y="315.05" transform="rotate(-24.78 916.87 315.05)" text-anchor="end" font-size="19.5" fill="#000000">relax sono</text>
+<text x="931.96" y="353.73" transform="rotate(-19.57 931.96 353.73)" text-anchor="end" font-size="19.5" fill="#000000">SCAP</text>
+<text x="943.47" y="393.61" transform="rotate(-14.35 943.47 393.61)" text-anchor="end" font-size="19.5" fill="#000000">sorte e sucesso</text>
+<text x="951.31" y="434.38" transform="rotate(-9.13 951.31 434.38)" text-anchor="end" font-size="19.5" fill="#000000">tetragramaton</text>
+<text x="955.4" y="475.69" transform="rotate(-3.91 955.4 475.69)" text-anchor="end" font-size="19.5" fill="#000000">tri círculo</text>
+<text x="955.73" y="517.2" transform="rotate(1.3 955.73 517.2)" text-anchor="end" font-size="19.5" fill="#000000">trígono</text>
+<text x="952.27" y="558.57" transform="rotate(6.52 952.27 558.57)" text-anchor="end" font-size="19.5" fill="#000000">triturador</text>
+<text x="945.07" y="599.46" transform="rotate(11.74 945.07 599.46)" text-anchor="end" font-size="19.5" fill="#000000">turbilhão</text>
+<text x="934.19" y="639.52" transform="rotate(16.96 934.19 639.52)" text-anchor="end" font-size="19.5" fill="#000000">tur. júpiter</text>
+<text x="919.7" y="678.42" transform="rotate(22.17 919.7 678.42)" text-anchor="end" font-size="19.5" fill="#000000">tur. mercúrio</text>
+<text x="901.74" y="715.85" transform="rotate(27.39 901.74 715.85)" text-anchor="end" font-size="19.5" fill="#000000">tur. sol</text>
+<text x="880.44" y="751.49" transform="rotate(32.61 880.44 751.49)" text-anchor="end" font-size="19.5" fill="#000000">tur. vênus</text>
+<text x="856" y="785.04" transform="rotate(37.83 856 785.04)" text-anchor="end" font-size="19.5" fill="#000000">tur. saturno</text>
+<text x="828.6" y="816.23" transform="rotate(43.04 828.6 816.23)" text-anchor="end" font-size="19.5" fill="#000000">tur. prosperador</text>
+<text x="798.48" y="844.8" transform="rotate(48.26 798.48 844.8)" text-anchor="end" font-size="19.5" fill="#000000">vesica piscis</text>
+<text x="765.89" y="870.52" transform="rotate(53.48 765.89 870.52)" text-anchor="end" font-size="19.5" fill="#000000">yoshua</text>
+<text x="731.1" y="893.16" transform="rotate(58.7 731.1 893.16)" text-anchor="end" font-size="19.5" fill="#000000">SOS saúde</text>
+<text x="694.39" y="912.55" transform="rotate(63.91 694.39 912.55)" text-anchor="end" font-size="19.5" fill="#000000">devadatta</text>
+<text x="656.07" y="928.51" transform="rotate(69.13 656.07 928.51)" text-anchor="end" font-size="19.5" fill="#000000">energizador G</text>
+<text x="616.46" y="940.93" transform="rotate(74.35 616.46 940.93)" text-anchor="end" font-size="19.5" fill="#000000">shin</text>
+<text x="575.88" y="949.69" transform="rotate(79.57 575.88 949.69)" text-anchor="end" font-size="19.5" fill="#000000">quadrado mágico</text>
+<text x="534.67" y="954.73" transform="rotate(84.78 534.67 954.73)" text-anchor="end" font-size="19.5" fill="#000000">fiat lux</text>
+<text x="493.18" y="956" transform="rotate(90 493.18 956)" text-anchor="end" font-size="19.5" fill="#000000">ativação de força</text>
+<text x="465.33" y="954.73" transform="rotate(275.22 465.33 954.73)" text-anchor="start" font-size="19.5" fill="#000000">7 círculos</text>
+<text x="424.12" y="949.69" transform="rotate(280.43 424.12 949.69)" text-anchor="start" font-size="19.5" fill="#000000">9 círculos</text>
+<text x="383.54" y="940.93" transform="rotate(285.65 383.54 940.93)" text-anchor="start" font-size="19.5" fill="#000000">alta vitalidade</text>
+<text x="343.93" y="928.51" transform="rotate(290.87 343.93 928.51)" text-anchor="start" font-size="19.5" fill="#000000">amplificador</text>
+<text x="305.61" y="912.55" transform="rotate(296.09 305.61 912.55)" text-anchor="start" font-size="19.5" fill="#000000">antahkarana</text>
+<text x="268.9" y="893.16" transform="rotate(301.3 268.9 893.16)" text-anchor="start" font-size="19.5" fill="#000000">anti depressão</text>
+<text x="234.11" y="870.52" transform="rotate(306.52 234.11 870.52)" text-anchor="start" font-size="19.5" fill="#000000">anti dor</text>
+<text x="201.52" y="844.8" transform="rotate(311.74 201.52 844.8)" text-anchor="start" font-size="19.5" fill="#000000">anti magia</text>
+<text x="171.4" y="816.23" transform="rotate(316.96 171.4 816.23)" text-anchor="start" font-size="19.5" fill="#000000">bagua</text>
+<text x="144" y="785.04" transform="rotate(322.17 144 785.04)" text-anchor="start" font-size="19.5" fill="#000000">compensador midtron</text>
+<text x="119.56" y="751.49" transform="rotate(327.39 119.56 751.49)" text-anchor="start" font-size="19.5" fill="#000000">cosmos 2000</text>
+<text x="98.26" y="715.85" transform="rotate(332.61 98.26 715.85)" text-anchor="start" font-size="19.5" fill="#000000">cruz ansata</text>
+<text x="80.3" y="678.42" transform="rotate(337.83 80.3 678.42)" text-anchor="start" font-size="19.5" fill="#000000">cruz atlante</text>
+<text x="65.81" y="639.52" transform="rotate(343.04 65.81 639.52)" text-anchor="start" font-size="19.5" fill="#000000">cruz cósmica</text>
+<text x="54.93" y="599.46" transform="rotate(348.26 54.93 599.46)" text-anchor="start" font-size="19.5" fill="#000000">cruz São Mauro</text>
+<text x="47.73" y="558.57" transform="rotate(353.48 47.73 558.57)" text-anchor="start" font-size="19.5" fill="#000000">cura por frutas</text>
+<text x="44.27" y="517.2" transform="rotate(358.7 44.27 517.2)" text-anchor="start" font-size="19.5" fill="#000000">decágono</text>
+<text x="44.6" y="475.69" transform="rotate(363.91 44.6 475.69)" text-anchor="start" font-size="19.5" fill="#000000">decágono duplo</text>
+<text x="48.69" y="434.38" transform="rotate(369.13 48.69 434.38)" text-anchor="start" font-size="19.5" fill="#000000">desembaraçador</text>
+<text x="56.53" y="393.61" transform="rotate(374.35 56.53 393.61)" text-anchor="start" font-size="19.5" fill="#000000">des. relacionamento</text>
+<text x="68.04" y="353.73" transform="rotate(379.57 68.04 353.73)" text-anchor="start" font-size="19.5" fill="#000000">des. material</text>
+<text x="83.13" y="315.05" transform="rotate(384.78 83.13 315.05)" text-anchor="start" font-size="19.5" fill="#000000">desimpregnador</text>
+<text x="101.68" y="277.91" transform="rotate(390 101.68 277.91)" text-anchor="start" font-size="19.5" fill="#000000">diafragma</text>
+<text x="123.53" y="242.61" transform="rotate(395.22 123.53 242.61)" text-anchor="start" font-size="19.5" fill="#000000">energia divina</text>
+<text x="148.49" y="209.44" transform="rotate(400.43 148.49 209.44)" text-anchor="start" font-size="19.5" fill="#000000">figura humana</text>
+<text x="176.37" y="178.68" transform="rotate(405.65 176.37 178.68)" text-anchor="start" font-size="19.5" fill="#000000">harmonia</text>
+<text x="206.93" y="150.58" transform="rotate(410.87 206.93 150.58)" text-anchor="start" font-size="19.5" fill="#000000">hexágono</text>
+<text x="239.92" y="125.38" transform="rotate(416.09 239.92 125.38)" text-anchor="start" font-size="19.5" fill="#000000">hexagrama</text>
+<text x="275.06" y="103.28" transform="rotate(421.3 275.06 103.28)" text-anchor="start" font-size="19.5" fill="#000000">hrim</text>
+<text x="312.07" y="84.47" transform="rotate(426.52 312.07 84.47)" text-anchor="start" font-size="19.5" fill="#000000">justiça divina</text>
+<text x="350.63" y="69.1" transform="rotate(431.74 350.63 69.1)" text-anchor="start" font-size="19.5" fill="#000000">IAVÊ</text>
+<text x="390.44" y="57.31" transform="rotate(436.96 390.44 57.31)" text-anchor="start" font-size="19.5" fill="#000000">keiti</text>
+<text x="431.15" y="49.18" transform="rotate(442.17 431.15 49.18)" text-anchor="start" font-size="19.5" fill="#000000">klim</text>
+<text x="472.43" y="44.78" transform="rotate(447.39 472.43 44.78)" text-anchor="start" font-size="19.5" fill="#000000">krim</text></g>
+<path d="M500 26 A474 474 0 0 1 910.5 737 A474 474 0 0 1 89.5 737 A474 474 0 0 1 500 26" fill="none" stroke="#000000" stroke-width="8"/>
+<circle cx="500" cy="500" r="50" fill="#ffffff" stroke="#000000" stroke-width="1.2"/>
+
+</svg>
