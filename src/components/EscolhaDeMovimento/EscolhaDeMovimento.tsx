@@ -1,5 +1,6 @@
 import { useId } from 'react'
-import { nomesDosMovimentos, type Movimento } from '../../lib/instrumentos'
+import { useTextos } from '../../content/interface'
+import type { Movimento } from '../../lib/instrumentos'
 
 function Icone({ movimento }: { movimento: Movimento }) {
   const seta = useId()
@@ -41,8 +42,9 @@ type Props = {
 }
 
 export default function EscolhaDeMovimento({ movimentos, aoEscolher, indisponivel }: Props) {
+  const t = useTextos()
   return (
-    <div className="movimentos" role="group" aria-label="Movimento">
+    <div className="movimentos" role="group" aria-label={t.movimento}>
       {movimentos.map((m) => (
         <button
           key={m}
@@ -52,7 +54,7 @@ export default function EscolhaDeMovimento({ movimentos, aoEscolher, indisponive
           disabled={m === indisponivel}
         >
           <Icone movimento={m} />
-          {nomesDosMovimentos[m]}
+          {t.movimentos[m]}
         </button>
       ))}
     </div>

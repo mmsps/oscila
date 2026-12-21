@@ -1,5 +1,6 @@
 import { useId } from 'react'
-import { nomesDosMovimentos, type Movimento } from '../../lib/instrumentos'
+import { useTextos } from '../../content/interface'
+import type { Movimento } from '../../lib/instrumentos'
 
 // Diagrama grande do movimento que o pêndulo deve reproduzir, seguindo a seta.
 // Vertical: entre dois objetos iguais. Horizontal: entre dois objetos diferentes.
@@ -12,11 +13,12 @@ const CX = 120
 const CY = 100
 
 export default function DiagramaDeMovimento({ movimento }: { movimento: MovimentoDoDiagrama }) {
+  const t = useTextos()
   const seta = useId()
   const pontas = { markerStart: `url(#${seta})`, markerEnd: `url(#${seta})` }
 
   return (
-    <svg className="diagrama" viewBox="0 0 240 200" role="img" aria-label={`Movimento ${nomesDosMovimentos[movimento].toLowerCase()}`}>
+    <svg className="diagrama" viewBox="0 0 240 200" role="img" aria-label={t.movimentoDoDiagrama(t.movimentos[movimento].toLowerCase())}>
       <defs>
         <marker
           id={seta}

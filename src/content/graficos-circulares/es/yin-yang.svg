@@ -1,0 +1,142 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" class="grafico" viewBox="13 13 974 974" width="974" height="974" font-family="Arial, Helvetica, sans-serif">
+<title>Yin y yang</title>
+<desc>Centro do gráfico em (500, 500). Ângulos no sentido horário a partir do topo: de 0 a 360 graus.</desc>
+<circle cx="500" cy="500" r="477" fill="#ffffff"/>
+<g fill-rule="evenodd"><path d="M500 668 A168 168 0 0 1 332 500 A168 168 0 0 1 500 332 L500 395 A105 105 0 0 0 395 500 A105 105 0 0 0 500 605 Z" fill="#000000"/>
+<path d="M953.98 370.83 A472 472 0 0 1 969.99 456.45 L743.95 477.39 A245 245 0 0 0 735.65 432.95 Z" fill="#336fb0"/>
+<path d="M969.99 456.45 A472 472 0 0 1 969.99 543.55 L743.95 522.61 A245 245 0 0 0 743.95 477.39 Z" fill="#336fb0"/>
+<path d="M817.98 848.81 A472 472 0 0 1 748.48 901.3 L628.98 708.3 A245 245 0 0 0 665.06 681.06 Z" fill="#e33535"/>
+<path d="M748.48 901.3 A472 472 0 0 1 670.51 940.13 L588.5 728.46 A245 245 0 0 0 628.98 708.3 Z" fill="#f5ec66"/>
+<path d="M670.51 940.13 A472 472 0 0 1 586.73 963.96 L545.02 740.83 A245 245 0 0 0 588.5 728.46 Z" fill="#7abdf0"/>
+<path d="M586.73 963.96 A472 472 0 0 1 500 972 L500 745 A245 245 0 0 0 545.02 740.83 Z" fill="#5a7457"/>
+<path d="M500 972 A472 472 0 0 1 413.27 963.96 L454.98 740.83 A245 245 0 0 0 500 745 Z" fill="#336fb0"/>
+<path d="M182.02 151.19 A472 472 0 0 1 251.52 98.7 L371.02 291.7 A245 245 0 0 0 334.94 318.94 Z" fill="#336fb0"/></g>
+<g fill="none" stroke="#000000" stroke-width="1.2"><path d="M500 450 L500 395"/>
+<path d="M535.36 464.64 L574.25 425.75"/>
+<path d="M550 500 L605 500"/>
+<path d="M535.36 535.36 L574.25 574.25"/>
+<path d="M500 550 L500 605"/>
+<path d="M464.64 535.36 L425.75 574.25"/>
+<path d="M450 500 L395 500"/>
+<path d="M464.64 464.64 L425.75 425.75"/>
+<path d="M500 395 A105 105 0 0 1 590.93 552.5 A105 105 0 0 1 409.07 552.5 A105 105 0 0 1 500 395"/>
+<path d="M500 450 A50 50 0 0 1 543.3 525 A50 50 0 0 1 456.7 525 A50 50 0 0 1 500 450"/>
+<path d="M500 395 L500 332"/>
+<path d="M500 605 L500 668"/>
+<path d="M500 332 A168 168 0 0 1 645.49 584 A168 168 0 0 1 354.51 584 A168 168 0 0 1 500 332"/>
+<path d="M500 395 A105 105 0 0 1 590.93 552.5 A105 105 0 0 1 409.07 552.5 A105 105 0 0 1 500 395"/>
+<path d="M500 332 L500 255"/>
+<path d="M598.75 364.09 L644.01 301.79"/>
+<path d="M659.78 448.09 L733.01 424.29"/>
+<path d="M659.78 551.91 L733.01 575.71"/>
+<path d="M598.75 635.91 L644.01 698.21"/>
+<path d="M500 668 L500 745"/>
+<path d="M401.25 635.91 L355.99 698.21"/>
+<path d="M340.22 551.91 L266.99 575.71"/>
+<path d="M340.22 448.09 L266.99 424.29"/>
+<path d="M401.25 364.09 L355.99 301.79"/>
+<path d="M500 255 A245 245 0 0 1 712.18 622.5 A245 245 0 0 1 287.82 622.5 A245 245 0 0 1 500 255"/>
+<path d="M500 332 A168 168 0 0 1 645.49 584 A168 168 0 0 1 354.51 584 A168 168 0 0 1 500 332"/>
+<path d="M500 255 L500 28"/>
+<path d="M545.02 259.17 L586.73 36.04"/>
+<path d="M588.5 271.54 L670.51 59.87"/>
+<path d="M628.98 291.7 L748.48 98.7"/>
+<path d="M665.06 318.94 L817.98 151.19"/>
+<path d="M695.51 352.35 L876.66 215.56"/>
+<path d="M719.32 390.79 L922.52 289.61"/>
+<path d="M735.65 432.95 L953.98 370.83"/>
+<path d="M743.95 477.39 L969.99 456.45"/>
+<path d="M743.95 522.61 L969.99 543.55"/>
+<path d="M735.65 567.05 L953.98 629.17"/>
+<path d="M719.32 609.21 L922.52 710.39"/>
+<path d="M695.51 647.65 L876.66 784.44"/>
+<path d="M665.06 681.06 L817.98 848.81"/>
+<path d="M628.98 708.3 L748.48 901.3"/>
+<path d="M588.5 728.46 L670.51 940.13"/>
+<path d="M545.02 740.83 L586.73 963.96"/>
+<path d="M500 745 L500 972"/>
+<path d="M454.98 740.83 L413.27 963.96"/>
+<path d="M411.5 728.46 L329.49 940.13"/>
+<path d="M371.02 708.3 L251.52 901.3"/>
+<path d="M334.94 681.06 L182.02 848.81"/>
+<path d="M304.49 647.65 L123.34 784.44"/>
+<path d="M280.68 609.21 L77.48 710.39"/>
+<path d="M264.35 567.05 L46.02 629.17"/>
+<path d="M256.05 522.61 L30.01 543.55"/>
+<path d="M256.05 477.39 L30.01 456.45"/>
+<path d="M264.35 432.95 L46.02 370.83"/>
+<path d="M280.68 390.79 L77.48 289.61"/>
+<path d="M304.49 352.35 L123.34 215.56"/>
+<path d="M334.94 318.94 L182.02 151.19"/>
+<path d="M371.02 291.7 L251.52 98.7"/>
+<path d="M411.5 271.54 L329.49 59.87"/>
+<path d="M454.98 259.17 L413.27 36.04"/>
+<path d="M500 28 A472 472 0 0 1 908.76 736 A472 472 0 0 1 91.24 736 A472 472 0 0 1 500 28"/>
+<path d="M500 255 A245 245 0 0 1 712.18 622.5 A245 245 0 0 1 287.82 622.5 A245 245 0 0 1 500 255"/></g>
+<g><text x="526.98" y="434.87" transform="rotate(22.5 526.98 434.87)" text-anchor="middle" font-size="20" fill="#000000">25</text>
+<text x="565.13" y="473.02" transform="rotate(67.5 565.13 473.02)" text-anchor="middle" font-size="20" fill="#000000">50</text>
+<text x="565.13" y="526.98" transform="rotate(112.5 565.13 526.98)" text-anchor="middle" font-size="20" fill="#000000">75</text>
+<text x="526.98" y="565.13" transform="rotate(157.5 526.98 565.13)" text-anchor="middle" font-size="20" fill="#000000">100</text>
+<text x="473.02" y="565.13" transform="rotate(202.5 473.02 565.13)" text-anchor="middle" font-size="20" fill="#000000">100</text>
+<text x="434.87" y="526.98" transform="rotate(247.5 434.87 526.98)" text-anchor="middle" font-size="20" fill="#000000">75</text>
+<text x="434.87" y="473.02" transform="rotate(292.5 434.87 473.02)" text-anchor="middle" font-size="20" fill="#000000">50</text>
+<text x="473.02" y="434.87" transform="rotate(337.5 473.02 434.87)" text-anchor="middle" font-size="20" fill="#000000">25</text>
+<text x="628.8" y="500" transform="rotate(90 628.8 500)" text-anchor="middle" font-size="22" fill="#000000">YANG</text>
+<text x="371.2" y="500" transform="rotate(270 371.2 500)" text-anchor="middle" font-size="22" fill="#ffffff">YIN</text>
+<text x="570.47" y="305.77" transform="rotate(-72 570.47 305.77)" text-anchor="middle" font-size="20" fill="#000000">60%</text>
+<text x="671.18" y="384.29" transform="rotate(-36 671.18 384.29)" text-anchor="middle" font-size="20" fill="#000000">70%</text>
+<text x="706.5" y="507" transform="rotate(0 706.5 507)" text-anchor="middle" font-size="20" fill="#000000">80%</text>
+<text x="662.95" y="627.04" transform="rotate(36 662.95 627.04)" text-anchor="middle" font-size="20" fill="#000000">90%</text>
+<text x="557.15" y="698.56" transform="rotate(72 557.15 698.56)" text-anchor="middle" font-size="20" fill="#000000">100%</text>
+<text x="442.85" y="698.56" transform="rotate(288 442.85 698.56)" text-anchor="middle" font-size="20" fill="#000000">10%</text>
+<text x="337.05" y="627.04" transform="rotate(324 337.05 627.04)" text-anchor="middle" font-size="20" fill="#000000">20%</text>
+<text x="293.5" y="507" transform="rotate(360 293.5 507)" text-anchor="middle" font-size="20" fill="#000000">30%</text>
+<text x="328.82" y="384.29" transform="rotate(396 328.82 384.29)" text-anchor="middle" font-size="20" fill="#000000">40%</text>
+<text x="429.53" y="305.77" transform="rotate(432 429.53 305.77)" text-anchor="middle" font-size="20" fill="#000000">50%</text>
+<text x="549.23" y="44.6" transform="rotate(-84.71 549.23 44.6)" text-anchor="end" font-size="20" fill="#000000">Amor propio</text>
+<text x="621.01" y="58.25" transform="rotate(-74.12 621.01 58.25)" text-anchor="end" font-size="20" fill="#000000">Miedo e</text>
+<text x="643.13" y="64.55" transform="rotate(-74.12 643.13 64.55)" text-anchor="end" font-size="20" fill="#000000">Inseguridad</text>
+<text x="700.12" y="88.01" transform="rotate(-63.53 700.12 88.01)" text-anchor="end" font-size="20" fill="#000000">Sentimiento de</text>
+<text x="720.71" y="98.26" transform="rotate(-63.53 720.71 98.26)" text-anchor="end" font-size="20" fill="#000000">Culpa</text>
+<text x="781.59" y="138.73" transform="rotate(-52.94 781.59 138.73)" text-anchor="end" font-size="20" fill="#000000">Violencia</text>
+<text x="835.43" y="188.12" transform="rotate(-42.35 835.43 188.12)" text-anchor="end" font-size="20" fill="#000000">Presencia de</text>
+<text x="850.93" y="205.12" transform="rotate(-42.35 850.93 205.12)" text-anchor="end" font-size="20" fill="#000000">Vidas Pasadas</text>
+<text x="893.08" y="264.85" transform="rotate(-31.76 893.08 264.85)" text-anchor="end" font-size="20" fill="#000000">Ideas Rígidas</text>
+<text x="925.45" y="330.36" transform="rotate(-21.18 925.45 330.36)" text-anchor="end" font-size="20" fill="#000000">Recuerdo del</text>
+<text x="933.76" y="351.8" transform="rotate(-21.18 933.76 351.8)" text-anchor="end" font-size="20" fill="#000000">Pasado</text>
+<text x="951.49" y="422.72" transform="rotate(-10.59 951.49 422.72)" text-anchor="end" font-size="20" fill="#ffffff">Chakras</text>
+<text x="958" y="507" transform="rotate(0 958 507)" text-anchor="end" font-size="20" fill="#ffffff">Triángulo Pránico</text>
+<text x="948.92" y="591.04" transform="rotate(10.59 948.92 591.04)" text-anchor="end" font-size="20" fill="#000000">Ciclos</text>
+<text x="924.54" y="671.98" transform="rotate(21.18 924.54 671.98)" text-anchor="end" font-size="20" fill="#000000">Sistemas</text>
+<text x="885.71" y="747.06" transform="rotate(31.76 885.71 747.06)" text-anchor="end" font-size="20" fill="#000000">Glándulas</text>
+<text x="833.75" y="813.73" transform="rotate(42.35 833.75 813.73)" text-anchor="end" font-size="20" fill="#000000">Órganos</text>
+<text x="770.42" y="869.71" transform="rotate(52.94 770.42 869.71)" text-anchor="end" font-size="20" fill="#000000">Espiritual/ Fuego</text>
+<text x="697.88" y="913.1" transform="rotate(63.53 697.88 913.1)" text-anchor="end" font-size="20" fill="#000000">Mental/ Aire</text>
+<text x="618.6" y="942.43" transform="rotate(74.12 618.6 942.43)" text-anchor="end" font-size="20" fill="#000000">Emocional/ Agua</text>
+<text x="535.29" y="956.69" transform="rotate(84.71 535.29 956.69)" text-anchor="end" font-size="20" fill="#ffffff">Físico/ Tierra</text>
+<text x="453.26" y="955.63" transform="rotate(275.29 453.26 955.63)" text-anchor="start" font-size="20" fill="#ffffff">INFLUENCIA</text>
+<text x="476.16" y="957.75" transform="rotate(275.29 476.16 957.75)" text-anchor="start" font-size="20" fill="#ffffff">EXTERNA</text>
+<text x="381.4" y="942.43" transform="rotate(285.88 381.4 942.43)" text-anchor="start" font-size="20" fill="#000000">Algún Lugar</text>
+<text x="302.12" y="913.1" transform="rotate(296.47 302.12 913.1)" text-anchor="start" font-size="20" fill="#000000">Energía Telúrica</text>
+<text x="229.58" y="869.71" transform="rotate(307.06 229.58 869.71)" text-anchor="start" font-size="20" fill="#000000">Energía de Forma</text>
+<text x="158.5" y="805.23" transform="rotate(317.65 158.5 805.23)" text-anchor="start" font-size="20" fill="#000000">Desequilibrio de</text>
+<text x="174" y="822.22" transform="rotate(317.65 174 822.22)" text-anchor="start" font-size="20" fill="#000000">Iones</text>
+<text x="114.29" y="747.06" transform="rotate(328.24 114.29 747.06)" text-anchor="start" font-size="20" fill="#000000">Energía Provocada</text>
+<text x="75.46" y="671.98" transform="rotate(338.82 75.46 671.98)" text-anchor="start" font-size="20" fill="#000000">Ambiente Familiar</text>
+<text x="48.97" y="579.73" transform="rotate(349.41 48.97 579.73)" text-anchor="start" font-size="20" fill="#000000">Ambiente</text>
+<text x="53.2" y="602.34" transform="rotate(349.41 53.2 602.34)" text-anchor="start" font-size="20" fill="#000000">Laboral</text>
+<text x="42" y="507" transform="rotate(360 42 507)" text-anchor="start" font-size="20" fill="#000000">Influencia de S.F.F.</text>
+<text x="48.51" y="422.72" transform="rotate(370.59 48.51 422.72)" text-anchor="start" font-size="20" fill="#000000">Relaciones</text>
+<text x="70.4" y="341.08" transform="rotate(381.18 70.4 341.08)" text-anchor="start" font-size="20" fill="#000000">Energía de Personas</text>
+<text x="106.92" y="264.85" transform="rotate(391.76 106.92 264.85)" text-anchor="start" font-size="20" fill="#000000">Falla Geológica</text>
+<text x="156.82" y="196.62" transform="rotate(402.35 156.82 196.62)" text-anchor="start" font-size="20" fill="#000000">Presencia de Agua</text>
+<text x="227.58" y="131.8" transform="rotate(412.94 227.58 131.8)" text-anchor="start" font-size="20" fill="#ffffff">INFLUENCIA</text>
+<text x="209.23" y="145.66" transform="rotate(412.94 209.23 145.66)" text-anchor="start" font-size="20" fill="#ffffff">INTERNA</text>
+<text x="289.59" y="93.14" transform="rotate(423.53 289.59 93.14)" text-anchor="start" font-size="20" fill="#000000">Forma Pensamiento</text>
+<text x="367.93" y="61.4" transform="rotate(434.12 367.93 61.4)" text-anchor="start" font-size="20" fill="#000000">Programa de Vida</text>
+<text x="450.77" y="44.6" transform="rotate(444.71 450.77 44.6)" text-anchor="start" font-size="20" fill="#000000">Realización</text></g>
+<path d="M500 26 A474 474 0 0 1 910.5 737 A474 474 0 0 1 89.5 737 A474 474 0 0 1 500 26" fill="none" stroke="#000000" stroke-width="6"/>
+<circle cx="500" cy="500" r="50" fill="#ffffff" stroke="#000000" stroke-width="1.2"/>
+
+</svg>

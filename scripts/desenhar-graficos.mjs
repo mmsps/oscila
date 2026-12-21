@@ -1,4 +1,5 @@
-// Desenha os gráficos circulares de src/content/graficos-circulares.json como SVG em src/content/graficos-circulares/.
+// Desenha os gráficos circulares de src/content/graficos-circulares.json como SVG em src/content/graficos-circulares/,
+// em português, inglês e espanhol.
 // Uso: node scripts/desenhar-graficos.mjs
 //
 // Ângulos em graus, no sentido horário, a partir do topo (0 = 12 horas, 90 = 3 horas).
@@ -279,10 +280,46 @@ function desenhar(grafico) {
   ].join('\n')
 }
 
+// Cada gráfico é desenhado em português e, com os dicionários de src/content/traducoes, em inglês e espanhol.
+// Português fica em src/content/graficos-circulares/; os outros idiomas, numa pasta com o código do idioma.
+const IDIOMAS = ['pt', 'en', 'es']
+
+function lerDicionario(idioma) {
+  if (idioma === 'pt') return {}
+  return JSON.parse(readFileSync(join(raiz, `src/content/traducoes/graficos.${idioma}.json`), 'utf8'))
+}
+
+function traduzirGrafico(grafico, dicionario, faltando) {
+  const t = (texto) => {
+    if (texto === undefined || dicionario === null) return texto
+    if (dicionario[texto] !== undefined) return dicionario[texto]
+    if (/[A-Za-zÀ-ÿ]/.test(texto) && !/^[\d\s+-]+(cm|Hz|km)\s*\+?$/.test(texto)) faltando.add(texto)
+    return texto
+  }
+  return {
+    ...grafico,
+    titulo: t(grafico.titulo),
+    aneis: grafico.aneis.map((anel) => ({
+      ...anel,
+      titulo: anel.titulo && { ...anel.titulo, t: t(anel.titulo.t) },
+      setores: anel.setores?.map((s) => ({ ...s, t: t(s.t) })),
+      textosCurvos: anel.textosCurvos?.map((x) => ({ ...x, t: t(x.t) })),
+    })),
+    // O texto "Sim Não" do miolo do yin e yang.
+    extra: grafico.extra?.replace(/>Sim Não</, () => `>${t('Sim')} ${t('Não')}<`),
+  }
+}
+
 const dados = JSON.parse(readFileSync(join(raiz, 'src/content/graficos-circulares.json'), 'utf8'))
-const destino = join(raiz, 'src/content/graficos-circulares')
-mkdirSync(destino, { recursive: true })
-for (const grafico of dados) {
-  writeFileSync(join(destino, `${grafico.id}.svg`), desenhar(grafico) + '\n')
-  console.log(`src/content/graficos-circulares/${grafico.id}.svg`)
+for (const idioma of IDIOMAS) {
+  const pasta = idioma === 'pt' ? 'src/content/graficos-circulares' : `src/content/graficos-circulares/${idioma}`
+  mkdirSync(join(raiz, pasta), { recursive: true })
+  const dicionario = idioma === 'pt' ? null : lerDicionario(idioma)
+  const faltando = new Set()
+  for (const grafico of dados) {
+    const traduzido = traduzirGrafico(grafico, dicionario, faltando)
+    writeFileSync(join(raiz, pasta, `${grafico.id}.svg`), desenhar(traduzido) + '\n')
+    console.log(`${pasta}/${grafico.id}.svg`)
+  }
+  for (const texto of faltando) console.warn(`Sem tradução para ${idioma}: ${JSON.stringify(texto)}`)
 }

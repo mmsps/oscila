@@ -16,11 +16,13 @@ App para ensinar radiestesia com pêndulo a iniciantes: consagrar o pêndulo, tr
 ## Estrutura
 - src/pages: uma pasta por tela
 - src/components: componentes reutilizáveis
-- src/content: textos e gráficos em JSON (consagracao.json, treino.json, graficos.json)
+- src/content: textos e gráficos em JSON (consagracao.json, treino.json, graficos.json), com as traduções ao lado
 - src/lib: regras e armazenamento
 
 ## Regras
-- Interface em português do Brasil, tom calmo e respeitoso.
+- Interface em português do Brasil, inglês e espanhol, tom calmo e respeitoso. O português é o original; os outros idiomas são traduções dele.
+- Idiomas: textos da interface em src/content/interface.ts; consagração e treino em consagracao.<idioma>.json e treino.<idioma>.json; textos dos gráficos nos dicionários src/content/traducoes/graficos.<idioma>.json. Ao mudar um texto em português, atualize as traduções.
+- Depois de mudar graficos-circulares.json ou os dicionários, rode node scripts/desenhar-graficos.mjs para desenhar de novo os gráficos nos três idiomas.
 - Pensado primeiro para celular. Gráficos em tela cheia, na horizontal.
 - Hoje o instrumento é o pêndulo, mas as varinhas virão depois. Não amarre telas e dados só ao pêndulo: calibração e histórico guardam o instrumento.
 - Os textos de consagração e treino vêm de src/content. Não invente nem mude esses textos.

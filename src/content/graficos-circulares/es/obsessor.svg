@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" class="grafico" viewBox="15 15 971 960" width="971" height="960" font-family="Arial, Helvetica, sans-serif">
+<title>Tipo de obsesor, espíritu o entidad no corpórea</title>
+<desc>Centro do gráfico em (500, 500). Ângulos no sentido horário a partir do topo: de 192 a 528 graus.</desc>
+<path d="M500 500 L401.14 965.11 A475.5 475.5 0 0 1 500 24.5 A475.5 475.5 0 0 1 598.86 965.11 Z" fill="#ffffff"/>
+<g fill-rule="evenodd"><path d="M467.15 654.55 A158 158 0 0 1 500 342 A158 158 0 0 1 532.85 654.55 L510.4 548.91 A50 50 0 0 0 500 450 A50 50 0 0 0 489.6 548.91 Z" fill="#d3d3d3"/>
+<path d="M433.88 811.05 A318 318 0 0 1 500 182 A318 318 0 0 1 566.12 811.05 L548.24 726.93 A232 232 0 0 0 500 268 A232 232 0 0 0 451.76 726.93 Z" fill="#d3d3d3"/></g>
+<g fill="none" stroke="#000000" stroke-width="1.2"><path d="M450.27 494.77 L368.72 486.2"/>
+<path d="M500 450 L500 368"/>
+<path d="M549.73 494.77 L631.28 486.2"/>
+<path d="M467.15 654.55 A158 158 0 0 1 500 342 A158 158 0 0 1 532.85 654.55 L510.4 548.91 A50 50 0 0 0 500 450 A50 50 0 0 0 489.6 548.91 Z"/>
+<path d="M393.16 616.41 L359.36 653.24"/>
+<path d="M348.83 545.95 L300.99 560.5"/>
+<path d="M346.45 462.75 L297.86 450.96"/>
+<path d="M386.69 389.88 L350.84 355.04"/>
+<path d="M458.38 347.58 L445.21 299.35"/>
+<path d="M541.62 347.58 L554.79 299.35"/>
+<path d="M613.31 389.88 L649.16 355.04"/>
+<path d="M653.55 462.75 L702.14 450.96"/>
+<path d="M651.17 545.95 L699.01 560.5"/>
+<path d="M606.84 616.41 L640.64 653.24"/>
+<path d="M451.76 726.93 A232 232 0 0 1 500 268 A232 232 0 0 1 548.24 726.93 L532.85 654.55 A158 158 0 0 0 500 342 A158 158 0 0 0 467.15 654.55 Z"/>
+<path d="M269.27 475.75 L209.6 469.48"/>
+<path d="M500 268 L500 208"/>
+<path d="M730.73 475.75 L790.4 469.48"/>
+<path d="M433.88 811.05 A318 318 0 0 1 500 182 A318 318 0 0 1 566.12 811.05 L548.24 726.93 A232 232 0 0 0 500 268 A232 232 0 0 0 451.76 726.93 Z"/>
+<path d="M295.59 743.6 L215.89 838.59"/>
+<path d="M205.16 619.12 L90.18 665.58"/>
+<path d="M183.74 466.76 L60.42 453.8"/>
+<path d="M236.37 322.18 L133.57 252.84"/>
+<path d="M350.71 219.22 L292.49 109.74"/>
+<path d="M500 182 L500 58"/>
+<path d="M649.29 219.22 L707.51 109.74"/>
+<path d="M763.63 322.18 L866.43 252.84"/>
+<path d="M816.26 466.76 L939.58 453.8"/>
+<path d="M794.84 619.12 L909.82 665.58"/>
+<path d="M704.41 743.6 L784.11 838.59"/>
+<path d="M401.87 961.69 A472 472 0 0 1 500 28 A472 472 0 0 1 598.13 961.69 L566.12 811.05 A318 318 0 0 0 500 182 A318 318 0 0 0 433.88 811.05 Z"/></g>
+<g><text x="430.63" y="550.4" transform="rotate(234 430.63 550.4)" text-anchor="middle" font-size="15" fill="#000000">Neutras</text>
+<text x="442.62" y="436.28" transform="rotate(318 442.62 436.28)" text-anchor="middle" font-size="15" fill="#000000">Buenas</text>
+<text x="563.15" y="429.87" transform="rotate(402 563.15 429.87)" text-anchor="middle" font-size="15" fill="#000000">Perturbar</text>
+<text x="551.61" y="442.68" transform="rotate(402 551.61 442.68)" text-anchor="middle" font-size="15" fill="#000000">Estorbar</text>
+<text x="569.37" y="550.4" transform="rotate(486 569.37 550.4)" text-anchor="middle" font-size="15" fill="#000000">Peligrosas</text>
+<path id="obsessor-curva1" d="M500 639.75 A139.75 139.75 0 0 1 378.97 430.13 A139.75 139.75 0 0 1 621.03 430.13 A139.75 139.75 0 0 1 500 639.75" fill="none"/><text font-size="15" fill="#000000"><textPath href="#obsessor-curva1" startOffset="50%" text-anchor="middle">INTENCIONES</textPath></text>
+<text x="418.55" y="657.99" transform="rotate(207.27 418.55 657.99)" text-anchor="middle" font-size="15" fill="#000000">1</text>
+<text x="349.56" y="594.67" transform="rotate(237.82 349.56 594.67)" text-anchor="middle" font-size="15" fill="#000000">2</text>
+<text x="322.32" y="505.08" transform="rotate(268.36 322.32 505.08)" text-anchor="middle" font-size="15" fill="#000000">3</text>
+<text x="344.4" y="414.07" transform="rotate(298.91 344.4 414.07)" text-anchor="middle" font-size="15" fill="#000000">4</text>
+<text x="409.66" y="346.92" transform="rotate(329.45 409.66 346.92)" text-anchor="middle" font-size="15" fill="#000000">5</text>
+<text x="500" y="322.25" transform="rotate(360 500 322.25)" text-anchor="middle" font-size="15" fill="#000000">6</text>
+<text x="590.34" y="346.92" transform="rotate(390.55 590.34 346.92)" text-anchor="middle" font-size="15" fill="#000000">7</text>
+<text x="655.6" y="414.07" transform="rotate(421.09 655.6 414.07)" text-anchor="middle" font-size="15" fill="#000000">8</text>
+<text x="677.68" y="505.08" transform="rotate(451.64 677.68 505.08)" text-anchor="middle" font-size="15" fill="#000000">9</text>
+<text x="650.44" y="594.67" transform="rotate(482.18 650.44 594.67)" text-anchor="middle" font-size="15" fill="#000000">10</text>
+<text x="581.45" y="657.99" transform="rotate(512.73 581.45 657.99)" text-anchor="middle" font-size="15" fill="#000000">&gt;10</text>
+<path id="obsessor-curva2" d="M500 714.75 A214.75 214.75 0 0 1 314.02 392.63 A214.75 214.75 0 0 1 685.98 392.63 A214.75 214.75 0 0 1 500 714.75" fill="none"/><text font-size="15" fill="#000000"><textPath href="#obsessor-curva2" startOffset="50%" text-anchor="middle">RELACIÓN HACE CUÁNTAS ENCARNACIONES</textPath></text>
+<text x="284.94" y="656.25" transform="rotate(234 284.94 656.25)" text-anchor="middle" font-size="17" fill="#000000">Ninguna en esta</text>
+<text x="300.76" y="644.76" transform="rotate(234 300.76 644.76)" text-anchor="middle" font-size="17" fill="#000000">encarnación</text>
+<text x="322.13" y="302.45" transform="rotate(318 322.13 302.45)" text-anchor="middle" font-size="17" fill="#000000">Ver el biómetro de los</text>
+<text x="335.21" y="316.98" transform="rotate(318 335.21 316.98)" text-anchor="middle" font-size="17" fill="#000000">&quot;Agentes Encarnados&quot;</text>
+<text x="677.87" y="302.45" transform="rotate(402 677.87 302.45)" text-anchor="middle" font-size="17" fill="#000000">Ninguna en las últimas</text>
+<text x="664.79" y="316.98" transform="rotate(402 664.79 316.98)" text-anchor="middle" font-size="17" fill="#000000">&quot;X&quot; encarnaciones</text>
+<text x="715.06" y="656.25" transform="rotate(486 715.06 656.25)" text-anchor="middle" font-size="17" fill="#000000">Ninguna relación</text>
+<text x="699.24" y="644.76" transform="rotate(486 699.24 644.76)" text-anchor="middle" font-size="17" fill="#000000">en ningún tiempo</text>
+<path id="obsessor-curva3" d="M500 799.75 A299.75 299.75 0 0 1 240.41 350.13 A299.75 299.75 0 0 1 759.59 350.13 A299.75 299.75 0 0 1 500 799.75" fill="none"/><text font-size="15" fill="#000000"><textPath href="#obsessor-curva3" startOffset="50%" text-anchor="middle">GRADO DE RELACIÓN DEL OBSESOR CON LAS PERSONAS Y/O EL LUGAR</textPath></text>
+<text x="328.33" y="851.97" transform="rotate(206 328.33 851.97)" text-anchor="middle" font-size="14.5" fill="#000000">Rival o enemigo</text>
+<text x="335.64" y="836.98" transform="rotate(206 335.64 836.98)" text-anchor="middle" font-size="14.5" fill="#000000">en busca de</text>
+<text x="342.95" y="821.99" transform="rotate(206 342.95 821.99)" text-anchor="middle" font-size="14.5" fill="#000000">venganza</text>
+<text x="196.68" y="720.38" transform="rotate(234 196.68 720.38)" text-anchor="middle" font-size="14.5" fill="#000000">Antiguo habitante</text>
+<text x="103.95" y="555.66" transform="rotate(262 103.95 555.66)" text-anchor="middle" font-size="14.5" fill="#000000">Errante</text>
+<text x="120.47" y="553.34" transform="rotate(262 120.47 553.34)" text-anchor="middle" font-size="14.5" fill="#000000">atraído sin</text>
+<text x="136.98" y="551.02" transform="rotate(262 136.98 551.02)" text-anchor="middle" font-size="14.5" fill="#000000">querer por</text>
+<text x="153.49" y="548.7" transform="rotate(262 153.49 548.7)" text-anchor="middle" font-size="14.5" fill="#000000">alguien del lugar</text>
+<text x="124.18" y="363.21" transform="rotate(290 124.18 363.21)" text-anchor="middle" font-size="14.5" fill="#000000">Errante</text>
+<text x="139.85" y="368.92" transform="rotate(290 139.85 368.92)" text-anchor="middle" font-size="14.5" fill="#000000">atraído sin</text>
+<text x="155.52" y="374.62" transform="rotate(290 155.52 374.62)" text-anchor="middle" font-size="14.5" fill="#000000">querer por varias</text>
+<text x="171.19" y="380.32" transform="rotate(290 171.19 380.32)" text-anchor="middle" font-size="14.5" fill="#000000">personas del lugar</text>
+<text x="232.39" y="202.79" transform="rotate(318 232.39 202.79)" text-anchor="middle" font-size="14.5" fill="#000000">Ser amado</text>
+<text x="243.55" y="215.18" transform="rotate(318 243.55 215.18)" text-anchor="middle" font-size="14.5" fill="#000000">que se niega a</text>
+<text x="254.71" y="227.57" transform="rotate(318 254.71 227.57)" text-anchor="middle" font-size="14.5" fill="#000000">dejar a su(s)</text>
+<text x="265.86" y="239.96" transform="rotate(318 265.86 239.96)" text-anchor="middle" font-size="14.5" fill="#000000">querido(s)</text>
+<text x="403.25" y="111.94" transform="rotate(346 403.25 111.94)" text-anchor="middle" font-size="14.5" fill="#000000">Ser amado</text>
+<text x="407.28" y="128.12" transform="rotate(346 407.28 128.12)" text-anchor="middle" font-size="14.5" fill="#000000">retenido por</text>
+<text x="411.31" y="144.3" transform="rotate(346 411.31 144.3)" text-anchor="middle" font-size="14.5" fill="#000000">sentimientos de</text>
+<text x="415.35" y="160.48" transform="rotate(346 415.35 160.48)" text-anchor="middle" font-size="14.5" fill="#000000">un encarnado</text>
+<text x="594.74" y="120.03" transform="rotate(374 594.74 120.03)" text-anchor="middle" font-size="14.5" fill="#000000">Ser querido muy</text>
+<text x="590.7" y="136.21" transform="rotate(374 590.7 136.21)" text-anchor="middle" font-size="14.5" fill="#000000">preocupado por los</text>
+<text x="586.67" y="152.39" transform="rotate(374 586.67 152.39)" text-anchor="middle" font-size="14.5" fill="#000000">que se quedaron</text>
+<text x="762.03" y="208.98" transform="rotate(402 762.03 208.98)" text-anchor="middle" font-size="14.5" fill="#000000">Obsesor esclavizado</text>
+<text x="750.87" y="221.38" transform="rotate(402 750.87 221.38)" text-anchor="middle" font-size="14.5" fill="#000000">y manipulado por</text>
+<text x="739.72" y="233.77" transform="rotate(402 739.72 233.77)" text-anchor="middle" font-size="14.5" fill="#000000">un encarnado</text>
+<text x="875.82" y="363.21" transform="rotate(430 875.82 363.21)" text-anchor="middle" font-size="14.5" fill="#000000">Obsesionado con los</text>
+<text x="860.15" y="368.92" transform="rotate(430 860.15 368.92)" text-anchor="middle" font-size="14.5" fill="#000000">placeres del mundo,</text>
+<text x="844.48" y="374.62" transform="rotate(430 844.48 374.62)" text-anchor="middle" font-size="14.5" fill="#000000">que usa encarnados</text>
+<text x="828.81" y="380.32" transform="rotate(430 828.81 380.32)" text-anchor="middle" font-size="14.5" fill="#000000">para satisfacerse</text>
+<text x="896.05" y="555.66" transform="rotate(458 896.05 555.66)" text-anchor="middle" font-size="14.5" fill="#000000">Soldado del mal.</text>
+<text x="879.53" y="553.34" transform="rotate(458 879.53 553.34)" text-anchor="middle" font-size="14.5" fill="#000000">Se dedica a atacar y</text>
+<text x="863.02" y="551.02" transform="rotate(458 863.02 551.02)" text-anchor="middle" font-size="14.5" fill="#000000">subvertir a personas</text>
+<text x="846.51" y="548.7" transform="rotate(458 846.51 548.7)" text-anchor="middle" font-size="14.5" fill="#000000">dedicadas al bien</text>
+<text x="810.07" y="725.28" transform="rotate(486 810.07 725.28)" text-anchor="middle" font-size="14.5" fill="#000000">Errante que cree</text>
+<text x="796.58" y="715.47" transform="rotate(486 796.58 715.47)" text-anchor="middle" font-size="14.5" fill="#000000">estar ahí para ayudar</text>
+<text x="671.67" y="851.97" transform="rotate(514 671.67 851.97)" text-anchor="middle" font-size="14.5" fill="#000000">Otro(s) tipo(s) de</text>
+<text x="664.36" y="836.98" transform="rotate(514 664.36 836.98)" text-anchor="middle" font-size="14.5" fill="#000000">entidad(es) no</text>
+<text x="657.05" y="821.99" transform="rotate(514 657.05 821.99)" text-anchor="middle" font-size="14.5" fill="#000000">corpórea(s)</text>
+<path id="obsessor-curva4" d="M500 950.7 A450.7 450.7 0 0 1 109.68 274.65 A450.7 450.7 0 0 1 890.32 274.65 A450.7 450.7 0 0 1 500 950.7" fill="none"/><text font-size="18" fill="#000000"><textPath href="#obsessor-curva4" startOffset="50%" text-anchor="middle">TIPO DE OBSESOR / ESPÍRITU / ENTIDAD NO CORPÓREA</textPath></text></g>
+<path d="M401.45 963.64 A474 474 0 0 1 500 26 A474 474 0 0 1 598.55 963.64" fill="none" stroke="#000000" stroke-width="3" stroke-linecap="butt"/>
+<path d="M500 500 L489.6 548.91 A50 50 0 0 1 500 450 A50 50 0 0 1 510.4 548.91 Z" fill="#ffffff" stroke="none"/><path d="M489.6 548.91 A50 50 0 0 1 500 450 A50 50 0 0 1 510.4 548.91" fill="none" stroke="#000000" stroke-width="1.2"/>
+
+</svg>

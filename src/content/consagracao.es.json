@@ -1,0 +1,134 @@
+{
+  "instrumento": "pendulo",
+  "titulo": "Consagrar el péndulo",
+  "passos": [
+    {
+      "titulo": "Consagración por los cuatro elementos",
+      "blocos": [
+        {
+          "tipo": "paragrafo",
+          "texto": "La consagración por los cuatro elementos de la naturaleza es la forma más completa, segura y tradicional de sintonizar un péndulo, porque equilibra las energías del objeto sin depender de una corriente religiosa específica."
+        }
+      ]
+    },
+    {
+      "titulo": "Limpieza energética",
+      "blocos": [
+        {
+          "tipo": "paragrafo",
+          "texto": "Antes de consagrar, haz la limpieza energética del instrumento (dejándolo en el humo de un incienso, sobre una placa de selenita o enterrado en sal gruesa seca durante algunas horas, si el material lo permite)."
+        }
+      ]
+    },
+    {
+      "titulo": "Ritual de los Cuatro Elementos",
+      "blocos": [
+        {
+          "tipo": "paragrafo",
+          "texto": "Este método utiliza la fuerza simbólica de la naturaleza para despertar el péndulo y alinearlo con tu intención."
+        }
+      ]
+    },
+    {
+      "titulo": "Tierra",
+      "subtitulo": "Arraigo y Firmeza",
+      "blocos": [
+        {
+          "tipo": "paragrafo",
+          "texto": "Coloca el péndulo sobre un puñado de tierra seca, una maceta con planta o sal gruesa durante unos minutos, pidiendo que traiga respuestas sólidas y verdaderas."
+        }
+      ]
+    },
+    {
+      "titulo": "Aire",
+      "subtitulo": "Claridad Mental",
+      "blocos": [
+        {
+          "tipo": "paragrafo",
+          "texto": "Pasa el péndulo por el humo de un incienso (como sándalo, romero o ruda) o sopla suavemente sobre él, visualizando la limpieza de interferencias y la claridad en las lecturas."
+        }
+      ]
+    },
+    {
+      "titulo": "Fuego",
+      "subtitulo": "Transmutación y Energía",
+      "blocos": [
+        {
+          "tipo": "paragrafo",
+          "texto": "Acerca el péndulo con cuidado al calor de una vela encendida (sin quemar el hilo ni el material), pidiendo que la energía del instrumento sea activada y protegida."
+        }
+      ]
+    },
+    {
+      "titulo": "Agua",
+      "subtitulo": "Intuición y Fluidez",
+      "blocos": [
+        {
+          "tipo": "paragrafo",
+          "texto": "Rocía algunas gotas de agua filtrada o agua de lluvia sobre él (si es de cristal o de un metal resistente a la oxidación; si es de madera, solo pasa la mano húmeda cerca), conectándolo con tu intuición."
+        }
+      ]
+    },
+    {
+      "titulo": "Sintonización y Comando Final",
+      "blocos": [
+        {
+          "tipo": "paragrafo",
+          "texto": "Después de pasar por los elementos, sostén el péndulo entre las manos cerradas, a la altura del corazón, respira hondo y di en voz alta o mentalmente:"
+        },
+        {
+          "tipo": "citacao",
+          "texto": "Consagro este péndulo como un instrumento de luz, verdad y autoconocimiento. Que responda solo a las energías elevadas y a mi intuición más pura, trayendo claridad para mi bien mayor y el bien de todos. Así es."
+        }
+      ]
+    },
+    {
+      "titulo": "Cuidados Importantes por Material",
+      "blocos": [
+        {
+          "tipo": "lista",
+          "itens": [
+            {
+              "rotulo": "Cristales (Cuarzo, Amatista, etc.)",
+              "texto": "Evita el agua y la sal gruesa en piedras porosas o sensibles (como selenita, malaquita o pirita); prefiere el incienso y la luz de la luna."
+            },
+            {
+              "rotulo": "Madera",
+              "texto": "Nunca la mojes ni la dejes en contacto directo con tierra húmeda para no estropear el acabado; usa solo el incienso, el calor suave de la vela y la imposición de manos."
+            },
+            {
+              "rotulo": "Metal (Latón, Cobre)",
+              "texto": "Sécalo bien después del contacto con el agua para evitar manchas u oxidación."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "Alternativas Rápidas",
+      "blocos": [
+        {
+          "tipo": "paragrafo",
+          "texto": "Si prefieres algo más directo o alineado con una práctica específica:"
+        },
+        {
+          "tipo": "lista",
+          "itens": [
+            {
+              "rotulo": "Consagración Mental (Radiestesia Técnica)",
+              "texto": "Simplemente sostén el péndulo, neutraliza la mente y prográmalo con comandos objetivos (definiendo qué es \"Sí\" y qué es \"No\"), sin rituales místicos."
+            },
+            {
+              "rotulo": "Luz de la Luna Llena",
+              "texto": "Deja el péndulo expuesto a la luz de la luna durante una noche para que absorba energía intuitiva y quede consagrado de forma natural."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "conclusao": {
+    "titulo": "Consagración completada",
+    "texto": "Tu péndulo está consagrado. Cuando quieras, sigue con la práctica del sí y del no."
+  }
+}

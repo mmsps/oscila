@@ -1,0 +1,212 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" class="grafico" viewBox="12 12 976 836" width="976" height="836" font-family="Arial, Helvetica, sans-serif">
+<title>Life mission</title>
+<desc>Centro do gráfico em (500, 500). Ângulos no sentido horário a partir do topo: de 225 a 495 graus.</desc>
+<path d="M500 500 L162 838 A478 478 0 0 1 500 22 A478 478 0 0 1 838 838 Z" fill="#ffffff"/>
+<g fill-rule="evenodd"><path d="M218.57 781.43 A398 398 0 0 1 197.01 758.08 L461.94 532.42 A50 50 0 0 0 464.64 535.36 Z" fill="#ffebeb"/>
+<path d="M197.01 758.08 A398 398 0 0 1 177.39 733.08 L459.47 529.28 A50 50 0 0 0 461.94 532.42 Z" fill="#ffebeb"/>
+<path d="M177.39 733.08 A398 398 0 0 1 159.82 706.6 L457.26 525.95 A50 50 0 0 0 459.47 529.28 Z" fill="#ffebeb"/>
+<path d="M159.82 706.6 A398 398 0 0 1 144.42 678.8 L455.33 522.46 A50 50 0 0 0 457.26 525.95 Z" fill="#ffebeb"/>
+<path d="M144.42 678.8 A398 398 0 0 1 131.29 649.86 L453.68 518.83 A50 50 0 0 0 455.33 522.46 Z" fill="#ffebeb"/>
+<path d="M131.29 649.86 A398 398 0 0 1 120.51 619.96 L452.33 515.07 A50 50 0 0 0 453.68 518.83 Z" fill="#ffebeb"/>
+<path d="M120.51 619.96 A398 398 0 0 1 112.15 589.3 L451.27 511.22 A50 50 0 0 0 452.33 515.07 Z" fill="#ffebeb"/>
+<path d="M112.15 589.3 A398 398 0 0 1 106.26 558.07 L450.54 507.3 A50 50 0 0 0 451.27 511.22 Z" fill="#ffebeb"/>
+<path d="M106.26 558.07 A398 398 0 0 1 102.88 526.47 L450.11 503.33 A50 50 0 0 0 450.54 507.3 Z" fill="#ffebeb"/>
+<path d="M102.88 526.47 A398 398 0 0 1 102.04 494.7 L450 499.33 A50 50 0 0 0 450.11 503.33 Z" fill="#fff0fc"/>
+<path d="M102.04 494.7 A398 398 0 0 1 103.73 462.97 L450.22 495.35 A50 50 0 0 0 450 499.33 Z" fill="#fff0fc"/>
+<path d="M103.73 462.97 A398 398 0 0 1 107.94 431.47 L450.75 491.39 A50 50 0 0 0 450.22 495.35 Z" fill="#fff0fc"/>
+<path d="M107.94 431.47 A398 398 0 0 1 114.66 400.41 L451.59 487.49 A50 50 0 0 0 450.75 491.39 Z" fill="#fff0fc"/>
+<path d="M114.66 400.41 A398 398 0 0 1 123.84 369.98 L452.74 483.67 A50 50 0 0 0 451.59 487.49 Z" fill="#fff0fc"/>
+<path d="M123.84 369.98 A398 398 0 0 1 135.41 340.38 L454.2 479.95 A50 50 0 0 0 452.74 483.67 Z" fill="#fff0fc"/>
+<path d="M135.41 340.38 A398 398 0 0 1 149.31 311.8 L455.94 476.36 A50 50 0 0 0 454.2 479.95 Z" fill="#fff0fc"/>
+<path d="M149.31 311.8 A398 398 0 0 1 165.44 284.42 L457.97 472.92 A50 50 0 0 0 455.94 476.36 Z" fill="#fff0fc"/>
+<path d="M165.44 284.42 A398 398 0 0 1 183.71 258.41 L460.26 469.65 A50 50 0 0 0 457.97 472.92 Z" fill="#fff0fc"/>
+<path d="M183.71 258.41 A398 398 0 0 1 203.99 233.95 L462.81 466.58 A50 50 0 0 0 460.26 469.65 Z" fill="#fff0fc"/>
+<path d="M203.99 233.95 A398 398 0 0 1 226.16 211.18 L465.6 463.72 A50 50 0 0 0 462.81 466.58 Z" fill="#f4effd"/>
+<path d="M226.16 211.18 A398 398 0 0 1 250.08 190.25 L468.6 461.09 A50 50 0 0 0 465.6 463.72 Z" fill="#f4effd"/>
+<path d="M250.08 190.25 A398 398 0 0 1 275.59 171.3 L471.81 458.71 A50 50 0 0 0 468.6 461.09 Z" fill="#f4effd"/>
+<path d="M275.59 171.3 A398 398 0 0 1 302.53 154.44 L475.19 456.59 A50 50 0 0 0 471.81 458.71 Z" fill="#f4effd"/>
+<path d="M302.53 154.44 A398 398 0 0 1 330.73 139.79 L478.74 454.75 A50 50 0 0 0 475.19 456.59 Z" fill="#f4effd"/>
+<path d="M330.73 139.79 A398 398 0 0 1 360.01 127.43 L482.41 453.19 A50 50 0 0 0 478.74 454.75 Z" fill="#f4effd"/>
+<path d="M360.01 127.43 A398 398 0 0 1 390.18 117.45 L486.2 451.94 A50 50 0 0 0 482.41 453.19 Z" fill="#f4effd"/>
+<path d="M390.18 117.45 A398 398 0 0 1 421.06 109.91 L490.08 450.99 A50 50 0 0 0 486.2 451.94 Z" fill="#f4effd"/>
+<path d="M421.06 109.91 A398 398 0 0 1 452.43 104.85 L494.02 450.36 A50 50 0 0 0 490.08 450.99 Z" fill="#f4effd"/>
+<path d="M452.43 104.85 A398 398 0 0 1 484.11 102.32 L498 450.04 A50 50 0 0 0 494.02 450.36 Z" fill="#f4effd"/>
+<path d="M484.11 102.32 A398 398 0 0 1 515.89 102.32 L502 450.04 A50 50 0 0 0 498 450.04 Z" fill="#eef1fe"/>
+<path d="M515.89 102.32 A398 398 0 0 1 547.57 104.85 L505.98 450.36 A50 50 0 0 0 502 450.04 Z" fill="#eef1fe"/>
+<path d="M547.57 104.85 A398 398 0 0 1 578.94 109.91 L509.92 450.99 A50 50 0 0 0 505.98 450.36 Z" fill="#eef1fe"/>
+<path d="M578.94 109.91 A398 398 0 0 1 609.82 117.45 L513.8 451.94 A50 50 0 0 0 509.92 450.99 Z" fill="#eef1fe"/>
+<path d="M609.82 117.45 A398 398 0 0 1 639.99 127.43 L517.59 453.19 A50 50 0 0 0 513.8 451.94 Z" fill="#eef1fe"/>
+<path d="M639.99 127.43 A398 398 0 0 1 669.27 139.79 L521.26 454.75 A50 50 0 0 0 517.59 453.19 Z" fill="#eef1fe"/>
+<path d="M669.27 139.79 A398 398 0 0 1 697.47 154.44 L524.81 456.59 A50 50 0 0 0 521.26 454.75 Z" fill="#eef1fe"/>
+<path d="M697.47 154.44 A398 398 0 0 1 724.41 171.3 L528.19 458.71 A50 50 0 0 0 524.81 456.59 Z" fill="#eef1fe"/>
+<path d="M724.41 171.3 A398 398 0 0 1 749.92 190.25 L531.4 461.09 A50 50 0 0 0 528.19 458.71 Z" fill="#eef1fe"/>
+<path d="M749.92 190.25 A398 398 0 0 1 773.84 211.18 L534.4 463.72 A50 50 0 0 0 531.4 461.09 Z" fill="#eef1fe"/>
+<path d="M773.84 211.18 A398 398 0 0 1 796.01 233.95 L537.19 466.58 A50 50 0 0 0 534.4 463.72 Z" fill="#eef1fe"/>
+<path d="M796.01 233.95 A398 398 0 0 1 816.29 258.41 L539.74 469.65 A50 50 0 0 0 537.19 466.58 Z" fill="#e8f4fb"/>
+<path d="M816.29 258.41 A398 398 0 0 1 834.56 284.42 L542.03 472.92 A50 50 0 0 0 539.74 469.65 Z" fill="#e8f4fb"/>
+<path d="M834.56 284.42 A398 398 0 0 1 850.69 311.8 L544.06 476.36 A50 50 0 0 0 542.03 472.92 Z" fill="#e8f4fb"/>
+<path d="M850.69 311.8 A398 398 0 0 1 864.59 340.38 L545.8 479.95 A50 50 0 0 0 544.06 476.36 Z" fill="#e8f4fb"/>
+<path d="M864.59 340.38 A398 398 0 0 1 876.16 369.98 L547.26 483.67 A50 50 0 0 0 545.8 479.95 Z" fill="#e8f4fb"/>
+<path d="M876.16 369.98 A398 398 0 0 1 885.34 400.41 L548.41 487.49 A50 50 0 0 0 547.26 483.67 Z" fill="#e8f4fb"/>
+<path d="M885.34 400.41 A398 398 0 0 1 892.06 431.47 L549.25 491.39 A50 50 0 0 0 548.41 487.49 Z" fill="#e8f4fb"/>
+<path d="M892.06 431.47 A398 398 0 0 1 896.27 462.97 L549.78 495.35 A50 50 0 0 0 549.25 491.39 Z" fill="#e8f4fb"/>
+<path d="M896.27 462.97 A398 398 0 0 1 897.96 494.7 L550 499.33 A50 50 0 0 0 549.78 495.35 Z" fill="#e8f4fb"/>
+<path d="M897.96 494.7 A398 398 0 0 1 897.12 526.47 L549.89 503.33 A50 50 0 0 0 550 499.33 Z" fill="#e8ffe9"/>
+<path d="M897.12 526.47 A398 398 0 0 1 893.74 558.07 L549.46 507.3 A50 50 0 0 0 549.89 503.33 Z" fill="#e8ffe9"/>
+<path d="M893.74 558.07 A398 398 0 0 1 887.85 589.3 L548.73 511.22 A50 50 0 0 0 549.46 507.3 Z" fill="#e8ffe9"/>
+<path d="M887.85 589.3 A398 398 0 0 1 879.49 619.96 L547.67 515.07 A50 50 0 0 0 548.73 511.22 Z" fill="#e8ffe9"/>
+<path d="M879.49 619.96 A398 398 0 0 1 868.71 649.86 L546.32 518.83 A50 50 0 0 0 547.67 515.07 Z" fill="#e8ffe9"/>
+<path d="M868.71 649.86 A398 398 0 0 1 855.58 678.8 L544.67 522.46 A50 50 0 0 0 546.32 518.83 Z" fill="#e8ffe9"/>
+<path d="M855.58 678.8 A398 398 0 0 1 840.18 706.6 L542.74 525.95 A50 50 0 0 0 544.67 522.46 Z" fill="#e8ffe9"/>
+<path d="M840.18 706.6 A398 398 0 0 1 822.61 733.08 L540.53 529.28 A50 50 0 0 0 542.74 525.95 Z" fill="#e8ffe9"/>
+<path d="M822.61 733.08 A398 398 0 0 1 802.99 758.08 L538.06 532.42 A50 50 0 0 0 540.53 529.28 Z" fill="#e8ffe9"/>
+<path d="M802.99 758.08 A398 398 0 0 1 781.43 781.43 L535.36 535.36 A50 50 0 0 0 538.06 532.42 Z" fill="#e8ffe9"/>
+<path d="M203.02 796.98 A420 420 0 0 1 500 80 A420 420 0 0 1 796.98 796.98 L781.43 781.43 A398 398 0 0 0 500 102 A398 398 0 0 0 218.57 781.43 Z" fill="#f3f3f3"/>
+<path d="M180.39 819.61 A452 452 0 0 1 49 530.06 L80.93 527.93 A420 420 0 0 0 203.02 796.98 Z" fill="#ffd0d0"/>
+<path d="M49 530.06 A452 452 0 0 1 163.83 197.85 L187.63 219.24 A420 420 0 0 0 80.93 527.93 Z" fill="#fee0f6"/>
+<path d="M163.83 197.85 A452 452 0 0 1 481.95 48.36 L483.23 80.33 A420 420 0 0 0 187.63 219.24 Z" fill="#e4d4fd"/>
+<path d="M481.95 48.36 A452 452 0 0 1 836.17 197.85 L812.37 219.24 A420 420 0 0 0 483.23 80.33 Z" fill="#d0ddff"/>
+<path d="M836.17 197.85 A452 452 0 0 1 951.96 493.98 L919.96 494.41 A420 420 0 0 0 812.37 219.24 Z" fill="#d2eefd"/>
+<path d="M951.96 493.98 A452 452 0 0 1 819.61 819.61 L796.98 796.98 A420 420 0 0 0 919.96 494.41 Z" fill="#d4fdd6"/>
+<path d="M162 838 A478 478 0 0 1 500 22 A478 478 0 0 1 838 838 L819.61 819.61 A452 452 0 0 0 500 48 A452 452 0 0 0 180.39 819.61 Z" fill="#e6e6e6"/></g>
+<g fill="none" stroke="#b8b8b8" stroke-width="1.2"><path d="M461.94 532.42 L197.01 758.08"/>
+<path d="M459.47 529.28 L177.39 733.08"/>
+<path d="M457.26 525.95 L159.82 706.6"/>
+<path d="M455.33 522.46 L144.42 678.8"/>
+<path d="M453.68 518.83 L131.29 649.86"/>
+<path d="M452.33 515.07 L120.51 619.96"/>
+<path d="M451.27 511.22 L112.15 589.3"/>
+<path d="M450.54 507.3 L106.26 558.07"/>
+<path d="M450.11 503.33 L102.88 526.47"/>
+<path d="M450 499.33 L102.04 494.7"/>
+<path d="M450.22 495.35 L103.73 462.97"/>
+<path d="M450.75 491.39 L107.94 431.47"/>
+<path d="M451.59 487.49 L114.66 400.41"/>
+<path d="M452.74 483.67 L123.84 369.98"/>
+<path d="M454.2 479.95 L135.41 340.38"/>
+<path d="M455.94 476.36 L149.31 311.8"/>
+<path d="M457.97 472.92 L165.44 284.42"/>
+<path d="M460.26 469.65 L183.71 258.41"/>
+<path d="M462.81 466.58 L203.99 233.95"/>
+<path d="M465.6 463.72 L226.16 211.18"/>
+<path d="M468.6 461.09 L250.08 190.25"/>
+<path d="M471.81 458.71 L275.59 171.3"/>
+<path d="M475.19 456.59 L302.53 154.44"/>
+<path d="M478.74 454.75 L330.73 139.79"/>
+<path d="M482.41 453.19 L360.01 127.43"/>
+<path d="M486.2 451.94 L390.18 117.45"/>
+<path d="M490.08 450.99 L421.06 109.91"/>
+<path d="M494.02 450.36 L452.43 104.85"/>
+<path d="M498 450.04 L484.11 102.32"/>
+<path d="M502 450.04 L515.89 102.32"/>
+<path d="M505.98 450.36 L547.57 104.85"/>
+<path d="M509.92 450.99 L578.94 109.91"/>
+<path d="M513.8 451.94 L609.82 117.45"/>
+<path d="M517.59 453.19 L639.99 127.43"/>
+<path d="M521.26 454.75 L669.27 139.79"/>
+<path d="M524.81 456.59 L697.47 154.44"/>
+<path d="M528.19 458.71 L724.41 171.3"/>
+<path d="M531.4 461.09 L749.92 190.25"/>
+<path d="M534.4 463.72 L773.84 211.18"/>
+<path d="M537.19 466.58 L796.01 233.95"/>
+<path d="M539.74 469.65 L816.29 258.41"/>
+<path d="M542.03 472.92 L834.56 284.42"/>
+<path d="M544.06 476.36 L850.69 311.8"/>
+<path d="M545.8 479.95 L864.59 340.38"/>
+<path d="M547.26 483.67 L876.16 369.98"/>
+<path d="M548.41 487.49 L885.34 400.41"/>
+<path d="M549.25 491.39 L892.06 431.47"/>
+<path d="M549.78 495.35 L896.27 462.97"/>
+<path d="M550 499.33 L897.96 494.7"/>
+<path d="M549.89 503.33 L897.12 526.47"/>
+<path d="M549.46 507.3 L893.74 558.07"/>
+<path d="M548.73 511.22 L887.85 589.3"/>
+<path d="M547.67 515.07 L879.49 619.96"/>
+<path d="M546.32 518.83 L868.71 649.86"/>
+<path d="M544.67 522.46 L855.58 678.8"/>
+<path d="M542.74 525.95 L840.18 706.6"/>
+<path d="M540.53 529.28 L822.61 733.08"/>
+<path d="M538.06 532.42 L802.99 758.08"/>
+<path d="M218.57 781.43 A398 398 0 0 1 500 102 A398 398 0 0 1 781.43 781.43 L535.36 535.36 A50 50 0 0 0 500 450 A50 50 0 0 0 464.64 535.36 Z"/>
+<path d="M203.02 796.98 A420 420 0 0 1 500 80 A420 420 0 0 1 796.98 796.98 L781.43 781.43 A398 398 0 0 0 500 102 A398 398 0 0 0 218.57 781.43 Z"/>
+<path d="M80.93 527.93 L49 530.06"/>
+<path d="M187.63 219.24 L163.83 197.85"/>
+<path d="M483.23 80.33 L481.95 48.36"/>
+<path d="M812.37 219.24 L836.17 197.85"/>
+<path d="M919.96 494.41 L951.96 493.98"/>
+<path d="M180.39 819.61 A452 452 0 0 1 500 48 A452 452 0 0 1 819.61 819.61 L796.98 796.98 A420 420 0 0 0 500 80 A420 420 0 0 0 203.02 796.98 Z"/>
+<path d="M162 838 A478 478 0 0 1 500 22 A478 478 0 0 1 838 838 L819.61 819.61 A452 452 0 0 0 500 48 A452 452 0 0 0 180.39 819.61 Z"/></g>
+<g><text x="220.7" y="763.56" transform="rotate(317.29 220.7 763.56)" text-anchor="start" font-size="12" fill="#000000">What do I like to do?</text>
+<text x="200.56" y="740.43" transform="rotate(321.86 200.56 740.43)" text-anchor="start" font-size="12" fill="#000000">What are my skills?</text>
+<text x="182.33" y="715.78" transform="rotate(326.44 182.33 715.78)" text-anchor="start" font-size="12" fill="#000000">What are my qualities?</text>
+<text x="166.13" y="689.74" transform="rotate(331.02 166.13 689.74)" text-anchor="start" font-size="12" fill="#000000">What do I value in a job?</text>
+<text x="152.05" y="662.5" transform="rotate(335.59 152.05 662.5)" text-anchor="start" font-size="12" fill="#000000">Which areas interest me?</text>
+<text x="140.2" y="634.22" transform="rotate(340.17 140.2 634.22)" text-anchor="start" font-size="12" fill="#000000">Which subjects do I like most?</text>
+<text x="130.63" y="605.08" transform="rotate(344.75 130.63 605.08)" text-anchor="start" font-size="12" fill="#000000">Which subjects come easiest to me?</text>
+<text x="123.43" y="575.28" transform="rotate(349.32 123.43 575.28)" text-anchor="start" font-size="12" fill="#000000">Which professions suit me?</text>
+<text x="118.62" y="544.99" transform="rotate(353.9 118.62 544.99)" text-anchor="start" font-size="12" fill="#000000">Which profession makes me happy?</text>
+<text x="116.25" y="514.42" transform="rotate(358.47 116.25 514.42)" text-anchor="start" font-size="12" fill="#000000">What do I do and/or learn easily?</text>
+<text x="116.32" y="483.76" transform="rotate(363.05 116.32 483.76)" text-anchor="start" font-size="12" fill="#000000">Which subjects was I best at in school?</text>
+<text x="118.84" y="453.2" transform="rotate(367.63 118.84 453.2)" text-anchor="start" font-size="12" fill="#000000">Which sport do I excel at?</text>
+<text x="123.79" y="422.93" transform="rotate(372.2 123.79 422.93)" text-anchor="start" font-size="12" fill="#000000">Do I play musical instruments easily?</text>
+<text x="131.14" y="393.16" transform="rotate(376.78 131.14 393.16)" text-anchor="start" font-size="12" fill="#000000">Do I write poetry, stories?</text>
+<text x="140.84" y="364.07" transform="rotate(381.36 140.84 364.07)" text-anchor="start" font-size="12" fill="#000000">Do I paint with watercolors?</text>
+<text x="152.83" y="335.85" transform="rotate(385.93 152.83 335.85)" text-anchor="start" font-size="12" fill="#000000">Do I speak well in public?</text>
+<text x="167.03" y="308.67" transform="rotate(390.51 167.03 308.67)" text-anchor="start" font-size="12" fill="#000000">What do I like?</text>
+<text x="183.36" y="282.72" transform="rotate(395.08 183.36 282.72)" text-anchor="start" font-size="12" fill="#000000">What do others value in me?</text>
+<text x="201.7" y="258.15" transform="rotate(399.66 201.7 258.15)" text-anchor="start" font-size="12" fill="#000000">What are my gifts?</text>
+<text x="221.95" y="235.12" transform="rotate(404.24 221.95 235.12)" text-anchor="start" font-size="12" fill="#000000">Which causes interest me?</text>
+<text x="243.97" y="213.78" transform="rotate(408.81 243.97 213.78)" text-anchor="start" font-size="12" fill="#000000">What would motivate me to volunteer?</text>
+<text x="267.62" y="194.26" transform="rotate(413.39 267.62 194.26)" text-anchor="start" font-size="12" fill="#000000">Which charity or cause would I work for?</text>
+<text x="292.76" y="176.7" transform="rotate(417.97 292.76 176.7)" text-anchor="start" font-size="12" fill="#000000">How can I impact people's lives?</text>
+<text x="325.34" y="158.01" transform="rotate(422.54 325.34 158.01)" text-anchor="start" font-size="12" fill="#000000">Do I connect with the elderly/</text>
+<text x="313.09" y="164.37" transform="rotate(422.54 313.09 164.37)" text-anchor="start" font-size="12" fill="#000000">children/homeless people?</text>
+<text x="346.82" y="147.85" transform="rotate(427.12 346.82 147.85)" text-anchor="start" font-size="12" fill="#000000">What would I do for free and with all my love?</text>
+<text x="375.41" y="136.75" transform="rotate(431.69 375.41 136.75)" text-anchor="start" font-size="12" fill="#000000">Do I like getting involved in donation drives?</text>
+<text x="404.79" y="127.97" transform="rotate(436.27 404.79 127.97)" text-anchor="start" font-size="12" fill="#000000">How can I improve the world I live in?</text>
+<text x="434.77" y="121.56" transform="rotate(440.85 434.77 121.56)" text-anchor="start" font-size="12" fill="#000000">How do I like to help other people?</text>
+<text x="465.18" y="117.56" transform="rotate(445.42 465.18 117.56)" text-anchor="start" font-size="12" fill="#000000">If I could change the world, what would I do?</text>
+<text x="504.2" y="116" transform="rotate(-90 504.2 116)" text-anchor="end" font-size="12" fill="#000000">Am I interested in holistic subjects?</text>
+<text x="534.82" y="117.56" transform="rotate(-85.42 534.82 117.56)" text-anchor="end" font-size="12" fill="#000000">Do I have intuition?</text>
+<text x="565.23" y="121.56" transform="rotate(-80.85 565.23 121.56)" text-anchor="end" font-size="12" fill="#000000">Do I like to connect with nature?</text>
+<text x="595.21" y="127.97" transform="rotate(-76.27 595.21 127.97)" text-anchor="end" font-size="12" fill="#000000">Do I like to energize myself with crystals?</text>
+<text x="624.59" y="136.75" transform="rotate(-71.69 624.59 136.75)" text-anchor="end" font-size="12" fill="#000000">Do I like to use universal energy for healing?</text>
+<text x="646.82" y="145.17" transform="rotate(-67.12 646.82 145.17)" text-anchor="end" font-size="12" fill="#000000">Do I like to use colors or scents to</text>
+<text x="659.54" y="150.53" transform="rotate(-67.12 659.54 150.53)" text-anchor="end" font-size="12" fill="#000000">balance myself?</text>
+<text x="680.79" y="161.19" transform="rotate(-62.54 680.79 161.19)" text-anchor="end" font-size="12" fill="#000000">Do I like giving people relaxing massages?</text>
+<text x="707.24" y="176.7" transform="rotate(-57.97 707.24 176.7)" text-anchor="end" font-size="12" fill="#000000">Do I have an affinity for oracles and card readings?</text>
+<text x="732.38" y="194.26" transform="rotate(-53.39 732.38 194.26)" text-anchor="end" font-size="12" fill="#000000">Am I drawn to pendulums and charts?</text>
+<text x="756.03" y="213.78" transform="rotate(-48.81 756.03 213.78)" text-anchor="end" font-size="12" fill="#000000">Do I like to use yoga and meditation to balance myself?</text>
+<text x="778.05" y="235.12" transform="rotate(-44.24 778.05 235.12)" text-anchor="end" font-size="12" fill="#000000">Do I seek alternative healing for myself and others?</text>
+<text x="798.3" y="258.15" transform="rotate(-39.66 798.3 258.15)" text-anchor="end" font-size="12" fill="#000000">Is there a spiritual side to me?</text>
+<text x="816.64" y="282.72" transform="rotate(-35.08 816.64 282.72)" text-anchor="end" font-size="12" fill="#000000">What do I do that makes me feel special?</text>
+<text x="832.97" y="308.67" transform="rotate(-30.51 832.97 308.67)" text-anchor="end" font-size="12" fill="#000000">Do I have a mediumistic gift?</text>
+<text x="847.17" y="335.85" transform="rotate(-25.93 847.17 335.85)" text-anchor="end" font-size="12" fill="#000000">Am I connected to the higher plane?</text>
+<text x="859.16" y="364.07" transform="rotate(-21.36 859.16 364.07)" text-anchor="end" font-size="12" fill="#000000">Do I feel I need to be more connected to my faith?</text>
+<text x="868.86" y="393.16" transform="rotate(-16.78 868.86 393.16)" text-anchor="end" font-size="12" fill="#000000">How can I be useful to my faith?</text>
+<text x="876.21" y="422.93" transform="rotate(-12.2 876.21 422.93)" text-anchor="end" font-size="12" fill="#000000">Do I intuit solutions to problems and usually get it right?</text>
+<text x="881.16" y="453.2" transform="rotate(-7.63 881.16 453.2)" text-anchor="end" font-size="12" fill="#000000">Do I have premonitory dreams?</text>
+<text x="883.68" y="483.76" transform="rotate(-3.05 883.68 483.76)" text-anchor="end" font-size="12" fill="#000000">Do I feel my spirit guides close to me?</text>
+<text x="883.75" y="514.42" transform="rotate(1.53 883.75 514.42)" text-anchor="end" font-size="12" fill="#000000">What were my happiest moments?</text>
+<text x="881.38" y="544.99" transform="rotate(6.1 881.38 544.99)" text-anchor="end" font-size="12" fill="#000000">What do I love doing most?</text>
+<text x="876.57" y="575.28" transform="rotate(10.68 876.57 575.28)" text-anchor="end" font-size="12" fill="#000000">What do I still want to learn?</text>
+<text x="869.37" y="605.08" transform="rotate(15.25 869.37 605.08)" text-anchor="end" font-size="12" fill="#000000">What is most important in my life?</text>
+<text x="859.8" y="634.22" transform="rotate(19.83 859.8 634.22)" text-anchor="end" font-size="12" fill="#000000">What do I admire in people?</text>
+<text x="847.95" y="662.5" transform="rotate(24.41 847.95 662.5)" text-anchor="end" font-size="12" fill="#000000">What am I proud of in myself?</text>
+<text x="833.87" y="689.74" transform="rotate(28.98 833.87 689.74)" text-anchor="end" font-size="12" fill="#000000">What moves me?</text>
+<text x="817.67" y="715.78" transform="rotate(33.56 817.67 715.78)" text-anchor="end" font-size="12" fill="#000000">What makes people grateful to me?</text>
+<text x="799.44" y="740.43" transform="rotate(38.14 799.44 740.43)" text-anchor="end" font-size="12" fill="#000000">What is my favorite section in a bookstore?</text>
+<text x="779.3" y="763.56" transform="rotate(42.71 779.3 763.56)" text-anchor="end" font-size="12" fill="#000000">What sparks your curiosity?</text>
+<path id="missao-de-vida-curva1" d="M500 903.75 A403.75 403.75 0 0 1 150.34 298.12 A403.75 403.75 0 0 1 849.66 298.12 A403.75 403.75 0 0 1 500 903.75" fill="none"/><text font-size="15" fill="#000000"><textPath href="#missao-de-vida-curva1" startOffset="50%" text-anchor="middle">Guiding questions in search of your life mission:</textPath></text>
+<path id="missao-de-vida-curva2" d="M890.34 322.88 A428.65 428.65 0 0 1 458.22 926.61 A428.65 428.65 0 0 1 151.43 250.51 A428.65 428.65 0 0 1 890.34 322.88" fill="none"/><text font-size="21" fill="#000000"><textPath href="#missao-de-vida-curva2" startOffset="50%" text-anchor="middle">Profession</textPath></text>
+<path id="missao-de-vida-curva3" d="M905.13 640.03 A428.65 428.65 0 0 1 176.16 780.84 A428.65 428.65 0 0 1 418.71 79.13 A428.65 428.65 0 0 1 905.13 640.03" fill="none"/><text font-size="21" fill="#000000"><textPath href="#missao-de-vida-curva3" startOffset="50%" text-anchor="middle">Talent</textPath></text>
+<path id="missao-de-vida-curva4" d="M682.3 887.95 A428.65 428.65 0 0 1 72.87 463.9 A428.65 428.65 0 0 1 744.82 148.14 A428.65 428.65 0 0 1 682.3 887.95" fill="none"/><text font-size="21" fill="#000000"><textPath href="#missao-de-vida-curva4" startOffset="50%" text-anchor="middle">Volunteer work</textPath></text>
+<path id="missao-de-vida-curva5" d="M333.33 894.92 A428.65 428.65 0 0 1 241.32 158.2 A428.65 428.65 0 0 1 925.35 446.88 A428.65 428.65 0 0 1 333.33 894.92" fill="none"/><text font-size="21" fill="#000000"><textPath href="#missao-de-vida-curva5" startOffset="50%" text-anchor="middle">Holistic work</textPath></text>
+<path id="missao-de-vida-curva6" d="M100.78 656.1 A428.65 428.65 0 0 1 564.42 76.22 A428.65 428.65 0 0 1 834.79 767.68 A428.65 428.65 0 0 1 100.78 656.1" fill="none"/><text font-size="21" fill="#000000"><textPath href="#missao-de-vida-curva6" startOffset="50%" text-anchor="middle">Spiritual work</textPath></text>
+<path id="missao-de-vida-curva7" d="M102.9 338.6 A428.65 428.65 0 0 1 838.33 236.8 A428.65 428.65 0 0 1 558.78 924.6 A428.65 428.65 0 0 1 102.9 338.6" fill="none"/><text font-size="21" fill="#000000"><textPath href="#missao-de-vida-curva7" startOffset="50%" text-anchor="middle">Other pursuits</textPath></text>
+<path id="missao-de-vida-curva8" d="M500 958.35 A458.35 458.35 0 0 1 103.06 270.82 A458.35 458.35 0 0 1 896.94 270.82 A458.35 458.35 0 0 1 500 958.35" fill="none"/><text font-size="19" fill="#000000"><textPath href="#missao-de-vida-curva8" startOffset="50%" text-anchor="middle">In which area can I connect with my life mission?</textPath></text></g>
+
+<path d="M500 500 L464.64 535.36 A50 50 0 0 1 500 450 A50 50 0 0 1 535.36 535.36 Z" fill="#ffffff" stroke="none"/><path d="M464.64 535.36 A50 50 0 0 1 500 450 A50 50 0 0 1 535.36 535.36" fill="none" stroke="#b8b8b8" stroke-width="1.2"/>
+
+</svg>

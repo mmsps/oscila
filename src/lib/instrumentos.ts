@@ -17,16 +17,7 @@ export type Movimento =
   | 'infinito'
   | 'nenhum'
 
-export const nomesDosMovimentos: Record<Movimento, string> = {
-  vertical: 'Vertical',
-  horizontal: 'Horizontal',
-  'diagonal-direita': 'Diagonal direita',
-  'diagonal-esquerda': 'Diagonal esquerda',
-  horario: 'Giro horário',
-  antihorario: 'Giro anti-horário',
-  infinito: 'Infinito',
-  nenhum: 'Nenhum movimento',
-}
+// Os nomes dos movimentos, em cada idioma, ficam em src/content/interface.ts.
 
 // Movimentos que podem ser escolhidos como convenção de sim e não, por instrumento.
 export const movimentosDoInstrumento: Record<Instrumento, Movimento[]> = {

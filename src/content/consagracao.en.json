@@ -1,0 +1,134 @@
+{
+  "instrumento": "pendulo",
+  "titulo": "Consecrate the pendulum",
+  "passos": [
+    {
+      "titulo": "Consecration by the four elements",
+      "blocos": [
+        {
+          "tipo": "paragrafo",
+          "texto": "Consecration by the four elements of nature is the most complete, safe and traditional way to attune a pendulum, because it balances the object's energies without depending on any specific religious tradition."
+        }
+      ]
+    },
+    {
+      "titulo": "Energetic cleansing",
+      "blocos": [
+        {
+          "tipo": "paragrafo",
+          "texto": "Before consecrating, cleanse the instrument energetically (leaving it in the smoke of incense, on a selenite plate, or buried in dry coarse salt for a few hours, if the material allows)."
+        }
+      ]
+    },
+    {
+      "titulo": "Ritual of the Four Elements",
+      "blocos": [
+        {
+          "tipo": "paragrafo",
+          "texto": "This method uses the symbolic strength of nature to awaken the pendulum and align it with your intention."
+        }
+      ]
+    },
+    {
+      "titulo": "Earth",
+      "subtitulo": "Grounding and Steadiness",
+      "blocos": [
+        {
+          "tipo": "paragrafo",
+          "texto": "Place the pendulum on a handful of dry soil, a potted plant or coarse salt for a few minutes, asking it to bring solid and true answers."
+        }
+      ]
+    },
+    {
+      "titulo": "Air",
+      "subtitulo": "Mental Clarity",
+      "blocos": [
+        {
+          "tipo": "paragrafo",
+          "texto": "Pass the pendulum through the smoke of incense (such as sandalwood, rosemary or rue) or blow gently on it, visualizing the clearing of interference and clarity in your readings."
+        }
+      ]
+    },
+    {
+      "titulo": "Fire",
+      "subtitulo": "Transmutation and Energy",
+      "blocos": [
+        {
+          "tipo": "paragrafo",
+          "texto": "Carefully bring the pendulum close to the heat of a lit candle (without burning the cord or the material), asking that the instrument's energy be activated and protected."
+        }
+      ]
+    },
+    {
+      "titulo": "Water",
+      "subtitulo": "Intuition and Flow",
+      "blocos": [
+        {
+          "tipo": "paragrafo",
+          "texto": "Sprinkle a few drops of filtered water or rainwater on it (if it is crystal or a rust-resistant metal; if it is wood, just pass a damp hand near it), connecting it to your intuition."
+        }
+      ]
+    },
+    {
+      "titulo": "Attunement and Final Command",
+      "blocos": [
+        {
+          "tipo": "paragrafo",
+          "texto": "After passing through the elements, hold the pendulum between your closed hands, at heart level, take a deep breath and say out loud or in your mind:"
+        },
+        {
+          "tipo": "citacao",
+          "texto": "I consecrate this pendulum as an instrument of light, truth and self-knowledge. May it respond only to elevated energies and to my purest intuition, bringing clarity for my highest good and the good of all. So it is."
+        }
+      ]
+    },
+    {
+      "titulo": "Important Care by Material",
+      "blocos": [
+        {
+          "tipo": "lista",
+          "itens": [
+            {
+              "rotulo": "Crystals (Quartz, Amethyst, etc.)",
+              "texto": "Avoid water and coarse salt on porous or sensitive stones (such as selenite, malachite or pyrite); prefer incense and moonlight."
+            },
+            {
+              "rotulo": "Wood",
+              "texto": "Never wet it or leave it in direct contact with damp soil, so as not to damage the finish; use only incense, the gentle heat of the candle and the laying on of hands."
+            },
+            {
+              "rotulo": "Metal (Brass, Copper)",
+              "texto": "Dry it well after contact with water to avoid stains or oxidation."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "Quick Alternatives",
+      "blocos": [
+        {
+          "tipo": "paragrafo",
+          "texto": "If you prefer something more direct or aligned with a specific practice:"
+        },
+        {
+          "tipo": "lista",
+          "itens": [
+            {
+              "rotulo": "Mental Consecration (Technical Radiesthesia)",
+              "texto": "Simply hold the pendulum, quiet your mind and program it with objective commands (defining what is \"Yes\" and what is \"No\"), without mystical rituals."
+            },
+            {
+              "rotulo": "Full Moon Light",
+              "texto": "Leave the pendulum exposed to the moonlight for one night so that it absorbs intuitive energy and is consecrated naturally."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "conclusao": {
+    "titulo": "Consecration complete",
+    "texto": "Your pendulum is consecrated. Whenever you like, move on to practicing yes and no."
+  }
+}
