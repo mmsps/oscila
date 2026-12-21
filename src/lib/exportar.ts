@@ -86,8 +86,16 @@ export async function salvarPng(svg: SVGSVGElement, titulo: string, nomeDoArquiv
 }
 
 export async function salvarPdf(svg: SVGSVGElement, titulo: string, nomeDoArquivo: string) {
-  const canvas = await desenhar(svg, 2400)
+  // A fonte padrão do PDF só tem letras latinas. Em chinês ou japonês, o título vai desenhado na imagem.
+  const tituloLatino = [...titulo].every((c) => c.codePointAt(0)! <= 0xff)
+  const canvas = await desenhar(svg, 2400, tituloLatino ? undefined : titulo)
   const jpeg = new Uint8Array(await (await paraBlob(canvas, 'image/jpeg', 0.92)).arrayBuffer())
-  const pdf = criarPdf({ titulo, rodape: 'Oscila', jpeg, larguraImagem: canvas.width, alturaImagem: canvas.height })
+  const pdf = criarPdf({
+    titulo: tituloLatino ? titulo : '',
+    rodape: tituloLatino ? 'Oscila' : '',
+    jpeg,
+    larguraImagem: canvas.width,
+    alturaImagem: canvas.height,
+  })
   baixar(new Blob([pdf as BlobPart], { type: 'application/pdf' }), `${nomeDoArquivo}.pdf`)
 }

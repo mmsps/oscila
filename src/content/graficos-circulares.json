@@ -2611,7 +2611,10 @@
         ]
       }
     ],
-    "extra": "<path d=\"M500 456 A44 44 0 0 0 500 544\" fill=\"none\" stroke=\"#1db31d\" stroke-width=\"5\"/><path d=\"M500 456 A44 44 0 0 1 500 544\" fill=\"none\" stroke=\"#e01b1b\" stroke-width=\"5\"/><text x=\"500\" y=\"507\" text-anchor=\"middle\" font-size=\"19\">Sim Não</text>"
+    "centroSimNao": {
+      "sim": "Sim",
+      "nao": "Não"
+    }
   },
   {
     "id": "graficos-radionicos",

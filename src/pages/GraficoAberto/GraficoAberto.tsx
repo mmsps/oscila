@@ -4,6 +4,7 @@ import Grafico from '../../components/Grafico/Grafico'
 import Zoom from '../../components/Zoom/Zoom'
 import { buscarGrafico, graficos } from '../../content/graficos'
 import { salvarPdf, salvarPng } from '../../lib/exportar'
+import { useIdioma } from '../../lib/idioma'
 import { useTelaAcesa } from '../../lib/telaAcesa'
 import { abrirNaHorizontal, sairDaTelaCheia, useEmTelaCheia, useNaVertical } from '../../lib/telaCheia'
 
@@ -11,6 +12,7 @@ export default function GraficoAberto() {
   const { id } = useParams()
   const navigate = useNavigate()
   const definicao = buscarGrafico(id)
+  const { t } = useIdioma()
   const naVertical = useNaVertical()
   const emTelaCheia = useEmTelaCheia()
   const podeTelaCheia = typeof document !== 'undefined' && document.fullscreenEnabled
@@ -25,10 +27,10 @@ export default function GraficoAberto() {
   if (!definicao) {
     return (
       <main className="conteudo">
-        <h1>{graficos.titulo}</h1>
-        <p>Este gráfico não foi encontrado.</p>
+        <h1>{t(graficos.titulo)}</h1>
+        <p>{t('Este gráfico não foi encontrado.')}</p>
         <Link to="/graficos" className="botao secundario">
-          Ver os gráficos
+          {t('Ver os gráficos')}
         </Link>
       </main>
     )
@@ -40,7 +42,7 @@ export default function GraficoAberto() {
     setSalvando(true)
     setErro(false)
     try {
-      await como(svg, definicao.titulo, `oscila-${definicao.id}`)
+      await como(svg, t(definicao.titulo), `oscila-${definicao.id}`)
     } catch {
       setErro(true)
     } finally {
@@ -51,30 +53,30 @@ export default function GraficoAberto() {
   return (
     <main className="grafico-aberto" ref={area}>
       <header className="grafico-aberto-topo">
-        <h1 className="grafico-aberto-titulo">{definicao.titulo}</h1>
+        <h1 className="grafico-aberto-titulo">{t(definicao.titulo)}</h1>
         <div className="grafico-aberto-acoes">
           {podeTelaCheia && !emTelaCheia && (
             <button type="button" className="botao-discreto" onClick={() => abrirNaHorizontal()}>
-              Tela cheia
+              {t('Tela cheia')}
             </button>
           )}
           <button type="button" className="botao-discreto" disabled={salvando} onClick={() => salvar(salvarPng)}>
-            Salvar PNG
+            {t('Salvar PNG')}
           </button>
           <button type="button" className="botao-discreto" disabled={salvando} onClick={() => salvar(salvarPdf)}>
-            Salvar PDF
+            {t('Salvar PDF')}
           </button>
           <button type="button" className="botao-discreto" onClick={() => window.print()}>
-            Imprimir
+            {t('Imprimir')}
           </button>
           <button type="button" className="botao-discreto" onClick={() => navigate('/graficos')}>
-            Fechar
+            {t('Fechar')}
           </button>
         </div>
       </header>
       {erro && (
         <p className="grafico-aberto-erro" role="alert">
-          Não foi possível salvar. Tente de novo.
+          {t('Não foi possível salvar. Tente de novo.')}
         </p>
       )}
       <Zoom>
@@ -88,9 +90,9 @@ export default function GraficoAberto() {
             <path d="M44 8 A22 22 0 0 1 56 26" />
             <path d="M56 26 l-5.5 -2.5 M56 26 l1.5 -5.8" />
           </svg>
-          <p>{graficos.girar}</p>
+          <p>{t(graficos.girar)}</p>
           <button type="button" className="botao secundario" onClick={() => navigate('/graficos')}>
-            Fechar
+            {t('Fechar')}
           </button>
         </div>
       )}

@@ -1,6 +1,7 @@
 import { describe, expect, it } from 'vitest'
 import { aneisDoGrafico, buscarGrafico, descreverGrafico, graficos } from './graficos'
 import { textoDoSetor } from '../lib/graficos'
+import { desenharCircular } from '../lib/desenhoCircular'
 
 describe('definições dos gráficos', () => {
   it('tem os textos da tela', () => {
@@ -9,16 +10,17 @@ describe('definições dos gráficos', () => {
     }
   })
 
-  it.each(graficos.graficos.filter((g) => g.svg))('o gráfico circular "$id" tem desenho e textos', (g) => {
+  it.each(graficos.graficos.filter((g) => g.circular))('o gráfico circular "$id" tem desenho e textos', (g) => {
     expect(g.id).toMatch(/^[a-z0-9]+(-[a-z0-9]+)*$/)
     expect(g.titulo.trim()).not.toBe('')
-    expect(g.svg).toMatch(/^<svg [^>]*class="grafico"/)
-    expect(g.textos?.length).toBeGreaterThan(0)
+    const svg = desenharCircular(g.circular!)
+    expect(svg).toMatch(/^<svg [^>]*class="grafico"/)
+    expect(descreverGrafico(g).trim()).not.toBe('')
     // O texto curvo usa ids próprios de cada gráfico, porque a lista mostra todos juntos.
-    for (const id of g.svg!.matchAll(/ id="([^"]+)"/g)) expect(id[1].startsWith(`${g.id}-`)).toBe(true)
+    for (const id of svg.matchAll(/ id="([^"]+)"/g)) expect(id[1].startsWith(`${g.id}-`)).toBe(true)
   })
 
-  it.each(graficos.graficos.filter((g) => !g.svg))('o gráfico "$id" é válido', (g) => {
+  it.each(graficos.graficos.filter((g) => !g.circular))('o gráfico "$id" é válido', (g) => {
     expect(g.id).toMatch(/^[a-z0-9]+(-[a-z0-9]+)*$/)
     expect(g.titulo.trim()).not.toBe('')
     // ou setores, ou anéis

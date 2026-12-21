@@ -1,4 +1,5 @@
 import { NavLink } from 'react-router'
+import { useIdioma } from '../../lib/idioma'
 
 const itens = [
   { para: '/', rotulo: 'Início' },
@@ -9,13 +10,14 @@ const itens = [
 ]
 
 export default function Menu() {
+  const { t } = useIdioma()
   return (
-    <nav className="menu" aria-label="Menu principal">
+    <nav className="menu" aria-label={t('Menu principal')}>
       <ul>
         {itens.map((item) => (
           <li key={item.para}>
             <NavLink to={item.para} end={item.para === '/'}>
-              {item.rotulo}
+              {t(item.rotulo)}
             </NavLink>
           </li>
         ))}

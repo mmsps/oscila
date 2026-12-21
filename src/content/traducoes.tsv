@@ -1,0 +1,933 @@
+pt	en	es	zh	ja
+# Traduções do Oscila. A primeira coluna é o texto original em português; \n é uma quebra de linha.
+# Textos que só têm números e unidades ficam como estão.
+# ui
+Alvo com uma cruz no centro	Target with a cross in the center	Diana con una cruz en el centro	中心带十字的靶心	中心に十字のある的
+{prefixo} {atual} de {total}	{prefixo} {atual} of {total}	{prefixo} {atual} de {total}	{prefixo} {atual} / {total}	{prefixo} {atual} / {total}
+Movimento {nome}	Movement: {nome}	Movimiento: {nome}	动作：{nome}	動き：{nome}
+Idioma	Language	Idioma	语言	言語
+Movimento	Movement	Movimiento	动作	動き
+Menu principal	Main menu	Menú principal	主菜单	メインメニュー
+Ver inteiro	See whole chart	Ver entero	查看全图	全体を見る
+Concluída em {data}.	Completed on {data}.	Completada el {data}.	完成于 {data}。	{data} に完了しました。
+Rever os passos	Review the steps	Repasar los pasos	回顾步骤	手順を見直す
+Ir para o treino	Go to training	Ir al entrenamiento	前往练习	練習へ進む
+Você concluiu a consagração em {data}. Pode refazer quando quiser.	You completed the consecration on {data}. You can redo it whenever you like.	Completaste la consagración el {data}. Puedes repetirla cuando quieras.	你已于 {data} 完成祝圣。随时可以重新进行。	{data} に聖別を終えました。いつでもやり直せます。
+Voltar	Back	Volver	返回	戻る
+Concluir	Finish	Concluir	完成	完了
+Próximo	Next	Siguiente	下一步	次へ
+Este gráfico não foi encontrado.	This chart was not found.	No se encontró este gráfico.	找不到这个图表。	このチャートは見つかりませんでした。
+Ver os gráficos	See the charts	Ver los gráficos	查看图表	チャート一覧へ
+Tela cheia	Full screen	Pantalla completa	全屏	全画面
+Salvar PNG	Save PNG	Guardar PNG	保存 PNG	PNG で保存
+Salvar PDF	Save PDF	Guardar PDF	保存 PDF	PDF で保存
+Imprimir	Print	Imprimir	打印	印刷
+Fechar	Close	Cerrar	关闭	閉じる
+Não foi possível salvar. Tente de novo.	Could not save. Please try again.	No se pudo guardar. Inténtalo de nuevo.	无法保存，请再试一次。	保存できませんでした。もう一度お試しください。
+Boas-vindas. Respire com calma: vamos aprender juntos, um passo de cada vez.	Welcome. Breathe calmly: we will learn together, one step at a time.	Bienvenida. Respira con calma: aprenderemos juntos, paso a paso.	欢迎。平静地呼吸：我们一起学习，一步一步来。	ようこそ。ゆっくり呼吸しましょう。一歩ずつ、一緒に学んでいきます。
+Antes de começar	Before you begin	Antes de empezar	开始之前	始める前に
+Recomendamos ligar o modo avião durante as sessões, para que notificações e chamadas não interrompam o seu momento.	We recommend turning on airplane mode during sessions, so notifications and calls do not interrupt your moment.	Recomendamos activar el modo avión durante las sesiones, para que las notificaciones y llamadas no interrumpan tu momento.	建议在练习时开启飞行模式，以免通知和来电打扰你的时光。	セッション中は機内モードにすることをおすすめします。通知や着信に邪魔されずに過ごせます。
+Sobre	About	Acerca de	关于	について
+Conteúdo de exemplo. O texto sobre o Oscila ainda vai ser adicionado.	Sample content. The text about Oscila will be added later.	Contenido de ejemplo. El texto sobre Oscila se añadirá más adelante.	示例内容。关于 Oscila 的介绍稍后添加。	サンプルの内容です。Oscila についての説明は後で追加されます。
+Instalar no celular	Install on your phone	Instalar en el móvil	安装到手机	スマートフォンにインストール
+No Android, abra o menu do navegador e toque em “Instalar app” ou “Adicionar à tela inicial”. No iPhone, abra no Safari, toque em Compartilhar e depois em “Adicionar à Tela de Início”.	On Android, open the browser menu and tap “Install app” or “Add to Home screen”. On iPhone, open it in Safari, tap Share and then “Add to Home Screen”.	En Android, abre el menú del navegador y toca “Instalar aplicación” o “Añadir a la pantalla de inicio”. En iPhone, ábrelo en Safari, toca Compartir y luego “Añadir a pantalla de inicio”.	在 Android 上，打开浏览器菜单，点按“安装应用”或“添加到主屏幕”。在 iPhone 上，用 Safari 打开，点按“分享”，再点按“添加到主屏幕”。	Android では、ブラウザのメニューを開き「アプリをインストール」または「ホーム画面に追加」をタップします。iPhone では Safari で開き、「共有」をタップしてから「ホーム画面に追加」をタップします。
+Depois de aberto uma vez, o Oscila funciona sem internet, inclusive no modo avião.	Once opened, Oscila works without internet, even in airplane mode.	Después de abrirlo una vez, Oscila funciona sin internet, incluso en modo avión.	打开一次后，Oscila 无需联网即可使用，飞行模式下也可以。	一度開けば、Oscila はインターネットなしでも使えます。機内モードでも大丈夫です。
+Versão {versao}	Version {versao}	Versión {versao}	版本 {versao}	バージョン {versao}
+sim	yes	sí	是	はい
+não	no	no	否	いいえ
+Sua convenção: sim é {sim}, não é {nao}.	Your convention: yes is {sim}, no is {nao}.	Tu convención: sí es {sim}, no es {nao}.	你的约定：“是”是{sim}，“否”是{nao}。	あなたの取り決め：「はい」は{sim}、「いいえ」は{nao}。
+Último treino: {acertos} de {total} em {data}.	Last training: {acertos} of {total} on {data}.	Último entrenamiento: {acertos} de {total} el {data}.	上次练习：{data}，{total} 次中答对 {acertos} 次。	前回の練習：{data}、{total} 回中 {acertos} 回正解。
+Calibrar de novo	Calibrate again	Calibrar de nuevo	重新校准	もう一度調整する
+Praticar	Practice	Practicar	练习	練習する
+Começar	Start	Empezar	开始	始める
+Você marcou {movimento} para o sim.	You marked {movimento} for yes.	Marcaste {movimento} para el sí.	你把{movimento}标记为“是”。	「はい」に{movimento}を選びました。
+Mudou	It changed	Cambió	变了	変わった
+Sim, se repetiu	Yes, it repeated	Sí, se repitió	是的，重复了	はい、同じだった
+Voltar ao início	Back to start	Volver al inicio	回到开头	最初に戻る
+Tentar de novo	Try again	Intentar de nuevo	再试一次	もう一度試す
+Sim é {sim}. Não é {nao}.	Yes is {sim}. No is {nao}.	Sí es {sim}. No es {nao}.	“是”是{sim}。“否”是{nao}。	「はい」は{sim}。「いいえ」は{nao}。
+Você acertou {acertos} de {total}.	You got {acertos} of {total} right.	Acertaste {acertos} de {total}.	{total} 次中你答对了 {acertos} 次。	{total} 回中 {acertos} 回正解でした。
+Pedido: {resposta} ({movimento})	Request: {resposta} ({movimento})	Pedido: {resposta} ({movimento})	请求：{resposta}（{movimento}）	お願い：{resposta}（{movimento}）
+Você viu: {movimento}.	You saw: {movimento}.	Viste: {movimento}.	你看到的：{movimento}。	見えた動き：{movimento}。
+Praticar de novo	Practice again	Practicar de nuevo	再练习一次	もう一度練習する
+Vertical	Vertical	Vertical	竖直	縦
+Horizontal	Horizontal	Horizontal	水平	横
+Diagonal direita	Right diagonal	Diagonal derecha	右斜	右斜め
+Diagonal esquerda	Left diagonal	Diagonal izquierda	左斜	左斜め
+Giro horário	Clockwise circle	Giro horario	顺时针转圈	右回り
+Giro anti-horário	Counterclockwise circle	Giro antihorario	逆时针转圈	左回り
+Infinito	Infinity	Infinito	无穷符号	無限大
+Nenhum movimento	No movement	Ningún movimiento	没有动作	動かない
+Início	Home	Inicio	首页	ホーム
+Consagrar	Consecrate	Consagrar	祝圣	聖別
+Treinar	Train	Entrenar	练习	練習
+Gráficos	Charts	Gráficos	图表	チャート
+Você marcou {movimento} para o não.	You marked {movimento} for no.	Marcaste {movimento} para el no.	你把{movimento}标记为“否”。	「いいえ」に{movimento}を選びました。
+Passo	Step	Paso	步骤	ステップ
+Pedido	Request	Pedido	请求	お願い
+# consagracao
+Consagrar o pêndulo	Consecrate the pendulum	Consagrar el péndulo	为灵摆祝圣	振り子を聖別する
+Consagração pelos quatro elementos	Consecration by the four elements	Consagración por los cuatro elementos	四元素祝圣	四大元素による聖別
+A consagração pelos quatro elementos da natureza é a forma mais completa, segura e tradicional para sintonizar um pêndulo, pois equilibra as energias do objeto sem depender de uma vertente religiosa específica.	Consecration by the four elements of nature is the most complete, safe and traditional way to attune a pendulum, because it balances the object's energies without depending on any specific religious tradition.	La consagración por los cuatro elementos de la naturaleza es la forma más completa, segura y tradicional de sintonizar un péndulo, pues equilibra las energías del objeto sin depender de una corriente religiosa específica.	以自然四元素祝圣，是调谐灵摆最完整、最稳妥、最传统的方式，因为它能平衡物件的能量，而不依赖任何特定的宗教流派。	自然の四大元素による聖別は、振り子を調律するための最も完全で安全、そして伝統的な方法です。特定の宗教に頼ることなく、物のエネルギーを整えます。
+Limpeza energética	Energy cleansing	Limpieza energética	能量净化	エネルギーの浄化
+Antes de consagrar, faça a limpeza energética do instrumento (deixando-o na fumaça de um incenso, sobre uma placa de selenita ou enterrado em sal grosso seco por algumas horas, caso o material permita).	Before consecrating, cleanse the instrument's energy (leaving it in incense smoke, on a selenite plate, or buried in dry coarse salt for a few hours, if the material allows).	Antes de consagrar, haz la limpieza energética del instrumento (dejándolo en el humo de un incienso, sobre una placa de selenita o enterrado en sal gruesa seca durante algunas horas, si el material lo permite).	祝圣之前，先为工具做能量净化（若材质允许，可将它置于熏香的烟中、放在透石膏板上，或埋入干燥的粗盐中数小时）。	聖別の前に、道具のエネルギーを浄化します（素材が許せば、お香の煙にくぐらせる、セレナイトのプレートに置く、乾いた粗塩に数時間埋めるなど）。
+Ritual dos Quatro Elementos	Ritual of the Four Elements	Ritual de los Cuatro Elementos	四元素仪式	四大元素の儀式
+Este método utiliza a força simbólica da natureza para despertar e alinhar o pêndulo à sua intenção.	This method uses the symbolic power of nature to awaken the pendulum and align it with your intention.	Este método utiliza la fuerza simbólica de la naturaleza para despertar y alinear el péndulo con tu intención.	这个方法借助自然的象征力量，唤醒灵摆并使其与你的意图一致。	この方法は自然の象徴的な力を用いて、振り子を目覚めさせ、あなたの意図に合わせます。
+Terra	Earth	Tierra	土	地
+Ancoragem e Firmeza	Grounding and Steadiness	Anclaje y Firmeza	扎根与稳固	グラウンディングと安定
+Coloque o pêndulo sobre um punhado de terra seca, um vaso de planta ou sal grosso por alguns minutos, pedindo que ele traga respostas sólidas e verdadeiras.	Place the pendulum on a handful of dry earth, a plant pot or coarse salt for a few minutes, asking it to bring solid and true answers.	Coloca el péndulo sobre un puñado de tierra seca, una maceta o sal gruesa durante unos minutos, pidiendo que traiga respuestas sólidas y verdaderas.	把灵摆放在一把干土、一盆植物或粗盐上几分钟，请求它带来扎实而真实的答案。	振り子を乾いた土ひとつかみ、植木鉢、または粗塩の上に数分置き、確かで真実の答えをもたらすよう願います。
+Ar	Air	Aire	风	風
+Clareza Mental	Mental Clarity	Claridad Mental	思绪清明	心の明晰さ
+Passe o pêndulo pela fumaça de um incenso (como sândalo, alecrim ou arruda) ou sopre suavemente sobre ele, mentalizando a limpeza de interferências e a clareza nas leituras.	Pass the pendulum through incense smoke (such as sandalwood, rosemary or rue) or blow gently on it, visualizing the clearing of interference and clarity in the readings.	Pasa el péndulo por el humo de un incienso (como sándalo, romero o ruda) o sopla suavemente sobre él, visualizando la limpieza de interferencias y la claridad en las lecturas.	让灵摆穿过熏香的烟（如檀香、迷迭香或芸香），或轻轻对它吹气，同时观想干扰被清除、解读变得清晰。	振り子をお香（白檀、ローズマリー、ルーなど）の煙にくぐらせるか、そっと息を吹きかけ、妨げが取り除かれ、読み取りが明晰になる様子を思い描きます。
+Fogo	Fire	Fuego	火	火
+Transmutação e Energia	Transmutation and Energy	Transmutación y Energía	转化与能量	変容とエネルギー
+Aproxime o pêndulo cuidadosamente do calor de uma vela acesa (sem queimar o fio ou o material), pedindo que a energia do instrumento seja ativada e protegida.	Carefully bring the pendulum close to the warmth of a lit candle (without burning the cord or the material), asking that the instrument's energy be activated and protected.	Acerca el péndulo con cuidado al calor de una vela encendida (sin quemar el hilo ni el material), pidiendo que la energía del instrumento sea activada y protegida.	小心地把灵摆靠近点燃的蜡烛的热度（不要烧到线或材质），请求工具的能量被激活并受到保护。	火のついたろうそくの熱に振り子を慎重に近づけ（糸や素材を焦がさないように）、道具のエネルギーが活性化され守られるよう願います。
+Água	Water	Agua	水	水
+Intuição e Fluidez	Intuition and Flow	Intuición y Fluidez	直觉与流动	直感と流れ
+Respingue algumas gotas de água filtrada ou água da chuva sobre ele (se for de cristal ou metal resistente à oxidação; caso seja de madeira, apenas passe a mão úmida perto), conectando-o à sua intuição.	Sprinkle a few drops of filtered water or rainwater on it (if it is crystal or rust-resistant metal; if it is wood, just pass a damp hand near it), connecting it to your intuition.	Salpica algunas gotas de agua filtrada o agua de lluvia sobre él (si es de cristal o de metal resistente a la oxidación; si es de madera, solo pasa la mano húmeda cerca), conectándolo con tu intuición.	在它上面洒几滴过滤水或雨水（若是水晶或防锈金属；若是木质，只需用湿手在旁边掠过），让它与你的直觉相连。	ろ過した水か雨水を数滴振りかけ（水晶やさびにくい金属の場合。木製なら湿った手を近くにかざすだけに）、あなたの直感とつなげます。
+Sintonização e Comando Final	Attunement and Final Command	Sintonización y Comando Final	调谐与最终指令	調律と最後の宣言
+Após passar pelos elementos, segure o pêndulo entre as mãos fechadas, na altura do coração, respire fundo e diga em voz alta ou mentalmente:	After passing through the elements, hold the pendulum between your closed hands at heart level, take a deep breath and say aloud or silently:	Después de pasar por los elementos, sostén el péndulo entre las manos cerradas, a la altura del corazón, respira hondo y di en voz alta o mentalmente:	经过各元素之后，双手合拢握住灵摆，置于心口高度，深呼吸，然后大声或在心中说：	元素をすべて通したら、振り子を閉じた両手で胸の高さに持ち、深く息を吸って、声に出すか心の中で言います：
+Eu consagro este pêndulo como um instrumento de luz, verdade e autoconhecimento. Que ele responda apenas às energias elevadas e à minha intuição mais pura, trazendo clareza para o meu bem maior e o bem de todos. Assim é.	I consecrate this pendulum as an instrument of light, truth and self-knowledge. May it respond only to elevated energies and to my purest intuition, bringing clarity for my highest good and the good of all. So it is.	Consagro este péndulo como un instrumento de luz, verdad y autoconocimiento. Que responda solo a las energías elevadas y a mi intuición más pura, trayendo claridad para mi bien mayor y el bien de todos. Así es.	我将这个灵摆祝圣为光明、真理与自我认识的工具。愿它只回应高层的能量和我最纯净的直觉，为我的至善与众人的福祉带来清明。如是。	私はこの振り子を、光と真実と自己理解の道具として聖別します。高い次元のエネルギーと、私の最も純粋な直感にだけ応え、私の最善とすべての人の幸せのために明晰さをもたらしますように。そうあれ。
+Cuidados Importantes por Material	Important Care by Material	Cuidados Importantes según el Material	不同材质的注意事项	素材ごとの大切な注意
+Cristais (Quartzo, Ametista, etc.)	Crystals (Quartz, Amethyst, etc.)	Cristales (Cuarzo, Amatista, etc.)	水晶（石英、紫水晶等）	水晶・天然石（クォーツ、アメジストなど）
+Evite água e sal grosso em pedras porosas ou sensíveis (como selenita, malaquita ou pirita); prefira incenso e luz da lua.	Avoid water and coarse salt on porous or sensitive stones (such as selenite, malachite or pyrite); prefer incense and moonlight.	Evita el agua y la sal gruesa en piedras porosas o sensibles (como selenita, malaquita o pirita); prefiere incienso y luz de luna.	多孔或敏感的石头（如透石膏、孔雀石或黄铁矿）避免用水和粗盐；宜用熏香和月光。	多孔質やデリケートな石（セレナイト、マラカイト、パイライトなど）には水や粗塩を避け、お香や月の光を使いましょう。
+Madeira	Wood	Madera	木	木
+Nunca molhe ou deixe em contato direto com terra úmida para não estragar o acabamento; use apenas o incenso, o calor suave da vela e a imposição de mãos.	Never wet it or leave it in direct contact with damp earth, so as not to damage the finish; use only incense, the gentle warmth of the candle and the laying on of hands.	Nunca lo mojes ni lo dejes en contacto directo con tierra húmeda para no estropear el acabado; usa solo el incienso, el calor suave de la vela y la imposición de manos.	切勿弄湿，也不要直接接触潮湿的泥土，以免损坏表面；只用熏香、蜡烛的温和热度和双手的覆按。	仕上げを傷めないよう、濡らしたり湿った土に直接触れさせたりしないでください。お香、ろうそくのやさしい熱、手かざしだけを使います。
+Metal (Latão, Cobre)	Metal (Brass, Copper)	Metal (Latón, Cobre)	金属（黄铜、铜）	金属（真鍮、銅）
+Seque bem após o contato com a água para evitar manchas ou oxidação.	Dry it well after contact with water to avoid stains or oxidation.	Sécalo bien después del contacto con el agua para evitar manchas u oxidación.	接触水后要彻底擦干，以免出现斑点或氧化。	水に触れたら、しみやさびを防ぐためによく乾かしてください。
+Alternativas Rápidas	Quick Alternatives	Alternativas Rápidas	快速替代方式	手軽な方法
+Se preferir algo mais direto ou alinhado a uma prática específica:	If you prefer something more direct or aligned with a specific practice:	Si prefieres algo más directo o alineado con una práctica específica:	如果你偏好更直接的方式，或与某种特定修习相契合的方式：	もっと直接的な方法や、特定の実践に沿った方法がよければ：
+Consagração Mental (Radiestesia Técnica)	Mental Consecration (Technical Dowsing)	Consagración Mental (Radiestesia Técnica)	心念祝圣（技术型探测术）	心による聖別（技術的ダウジング）
+Apenas segure o pêndulo, neutralize a mente e programe-o com comandos objetivos (definindo o que é "Sim" e o que é "Não"), sem rituais místicos.	Simply hold the pendulum, quiet your mind and program it with clear commands (defining what is "Yes" and what is "No"), without mystical rituals.	Solo sostén el péndulo, neutraliza la mente y prográmalo con comandos objetivos (definiendo qué es "Sí" y qué es "No"), sin rituales místicos.	只需握住灵摆，让心念归于中立，用明确的指令为它设定（规定什么是“是”，什么是“否”），无需神秘仪式。	振り子を持ち、心を中立にして、はっきりした指示で設定します（何が「はい」で何が「いいえ」かを決める）。神秘的な儀式は使いません。
+Luz da Lua Cheia	Full Moonlight	Luz de la Luna Llena	满月之光	満月の光
+Deixe o pêndulo exposto ao luar durante uma noite para que absorva energia intuitiva e seja consagrado naturalmente.	Leave the pendulum in the moonlight for one night so that it absorbs intuitive energy and is consecrated naturally.	Deja el péndulo expuesto a la luz de la luna durante una noche para que absorba energía intuitiva y quede consagrado de forma natural.	让灵摆在月光下放置一夜，吸收直觉的能量，自然地完成祝圣。	振り子を一晩月光に当て、直感のエネルギーを吸収させて、自然に聖別されるようにします。
+Consagração concluída	Consecration complete	Consagración completada	祝圣完成	聖別が終わりました
+Seu pêndulo está consagrado. Quando quiser, siga para o treino do sim e do não.	Your pendulum is consecrated. Whenever you like, go on to the yes and no training.	Tu péndulo está consagrado. Cuando quieras, sigue al entrenamiento del sí y del no.	你的灵摆已经祝圣。准备好后，可以继续进行“是”与“否”的练习。	振り子は聖別されました。準備ができたら、「はい」と「いいえ」の練習へ進みましょう。
+# treino
+Treinar sim e não	Train yes and no	Entrenar sí y no	练习“是”与“否”	「はい」と「いいえ」の練習
+Adaptado do Pequeno Manual do Pêndulo, de Julien Lejamble, na tradução de Maria Fernanda Coelho e edição de subtil.net, sob a licença CC BY-SA 4.0.	Adapted from the Small Pendulum Manual (Pequeno Manual do Pêndulo) by Julien Lejamble, translated into Portuguese by Maria Fernanda Coelho and edited by subtil.net, under the CC BY-SA 4.0 license.	Adaptado del Pequeño Manual del Péndulo (Pequeno Manual do Pêndulo), de Julien Lejamble, en la traducción al portugués de Maria Fernanda Coelho y edición de subtil.net, bajo la licencia CC BY-SA 4.0.	改编自 Julien Lejamble 的《灵摆小手册》（Pequeno Manual do Pêndulo），葡萄牙语译者 Maria Fernanda Coelho，subtil.net 编辑，采用 CC BY-SA 4.0 许可。	Julien Lejamble『振り子の小さな手引き』（Pequeno Manual do Pêndulo、ポルトガル語訳 Maria Fernanda Coelho、編集 subtil.net）より翻案。CC BY-SA 4.0 ライセンス。
+Prepare-se	Get ready	Prepárate	做好准备	準備
+Deite o celular na mesa e segure o pêndulo sobre a cruz, no centro do alvo.	Lay your phone flat on the table and hold the pendulum over the cross, in the center of the target.	Apoya el móvil sobre la mesa y sostén el péndulo sobre la cruz, en el centro de la diana.	把手机平放在桌上，将灵摆悬在靶心中央的十字上方。	スマートフォンを机に平らに置き、的の中心の十字の上に振り子を持ちます。
+Como segurar	How to hold it	Cómo sostenerlo	如何握持	持ち方
+Segure o fio com firmeza, mas sem esticar, para que o peso se mova com toda a liberdade. Uma forma simples é segurar com a mão dominante, entre o polegar e o indicador, com o fio dentro da mão e o peso pendurado sob o indicador.	Hold the cord firmly but without pulling it taut, so the weight can move completely freely. A simple way is to hold it with your dominant hand, between thumb and index finger, with the cord inside your hand and the weight hanging below the index finger.	Sostén el hilo con firmeza, pero sin tensarlo, para que el peso se mueva con total libertad. Una forma sencilla es sostenerlo con la mano dominante, entre el pulgar y el índice, con el hilo dentro de la mano y el peso colgando bajo el índice.	稳稳握住线，但不要拉紧，让摆锤能完全自由地摆动。简单的方法是用惯用手的拇指和食指捏住，线收在手中，摆锤垂在食指下方。	糸はしっかり持ちつつ、ぴんと張らないようにして、おもりが自由に動けるようにします。簡単なのは、利き手の親指と人差し指の間で持ち、糸を手の中に収めて、おもりを人差し指の下に垂らす方法です。
+Acalme a mente	Calm your mind	Calma la mente	让心平静	心を落ち着ける
+Use a respiração, uma meditação ou outro meio da sua escolha. Fique leve e descontraído, de olhos abertos.	Use your breath, a meditation or any other means you choose. Stay light and relaxed, with your eyes open.	Usa la respiración, una meditación u otro medio que elijas. Quédate ligero y relajado, con los ojos abiertos.	借助呼吸、冥想或你选择的其他方式。保持轻松自在，睁着眼睛。	呼吸や瞑想など、好きな方法を使いましょう。目を開けたまま、軽やかにリラックスします。
+Primeiro contato: o seu sim	First contact: your yes	Primer contacto: tu sí	第一次接触：你的“是”	最初の対話：あなたの「はい」
+Peça ao pêndulo que mostre o seu “sim” e observe o movimento. De agora em diante, ele será o sinal do “sim” para você. Qual movimento ele fez?	Ask the pendulum to show your “yes” and watch the movement. From now on, it will be the “yes” signal for you. What movement did it make?	Pide al péndulo que muestre tu “sí” y observa el movimiento. De ahora en adelante, será la señal del “sí” para ti. ¿Qué movimiento hizo?	请灵摆显示你的“是”，观察它的动作。从现在起，这就是你的“是”的信号。它做了什么动作？	振り子にあなたの「はい」を示すよう頼み、動きを観察します。これからは、それがあなたにとっての「はい」の合図です。どんな動きをしましたか？
+Segundo contato: o seu não	Second contact: your no	Segundo contacto: tu no	第二次接触：你的“否”	二度目の対話：あなたの「いいえ」
+Seguindo o mesmo processo, descubra qual movimento significa o “não” para você. Qual movimento ele fez?	Following the same process, find out which movement means “no” for you. What movement did it make?	Siguiendo el mismo proceso, descubre qué movimiento significa el “no” para ti. ¿Qué movimiento hizo?	按照同样的步骤，找出对你来说代表“否”的动作。它做了什么动作？	同じ手順で、あなたにとって「いいえ」を意味する動きを見つけます。どんな動きをしましたか？
+Verifique	Check	Verifica	验证	確かめる
+Relaxe a mente, esqueça o pedido e veja o pêndulo parar de se mover. Depois, repita a experiência algumas vezes para verificar o resultado. O movimento se repetiu?	Relax your mind, forget the request and watch the pendulum stop moving. Then repeat the experience a few times to check the result. Did the movement repeat?	Relaja la mente, olvida el pedido y observa cómo el péndulo deja de moverse. Después, repite la experiencia algunas veces para verificar el resultado. ¿Se repitió el movimiento?	放松心神，忘掉请求，看着灵摆停下来。然后把这个过程重复几次，验证结果。动作重复了吗？	心をゆるめ、お願いを忘れて、振り子が止まるのを見守ります。それから何度か繰り返して結果を確かめます。同じ動きになりましたか？
+Se as respostas mudarem, é melhor tentar de novo mais tarde, pois você pode estar agitado demais.	If the answers change, it is better to try again later, as you may be too restless.	Si las respuestas cambian, es mejor intentarlo de nuevo más tarde, pues puedes estar demasiado agitado.	如果答案发生变化，最好稍后再试，因为你可能太过躁动。	答えが変わる場合は、気持ちが落ち着いていないのかもしれません。あとでもう一度試しましょう。
+Sua convenção	Your convention	Tu convención	你的约定	あなたの取り決め
+Se outras pessoas tiverem convenções diferentes da sua, isso não tem importância e não deve fazer você duvidar dela nem mudá-la: foi você quem a estabeleceu.	If other people have conventions different from yours, that does not matter and should not make you doubt or change yours: you are the one who established it.	Si otras personas tienen convenciones distintas de la tuya, eso no tiene importancia y no debe hacerte dudar de ella ni cambiarla: fuiste tú quien la estableció.	即使别人的约定与你不同，也没有关系，不必因此怀疑或改变你的约定：它是由你自己确立的。	ほかの人の取り決めがあなたと違っていても問題ありません。それで疑ったり変えたりする必要はありません。決めたのはあなた自身です。
+Concentre-se no pedido, e não na resposta. Marque o movimento que você viu e deixe o pêndulo parar antes do próximo pedido.	Focus on the request, not on the answer. Mark the movement you saw and let the pendulum stop before the next request.	Concéntrate en el pedido, y no en la respuesta. Marca el movimiento que viste y deja que el péndulo se detenga antes del próximo pedido.	专注于请求，而不是答案。标记你看到的动作，等灵摆停下来再进行下一个请求。	答えではなく、お願いに集中します。見えた動きを選び、次のお願いの前に振り子が止まるのを待ちましょう。
+Pêndulo, me dê um sim.	Pendulum, give me a yes.	Péndulo, dame un sí.	灵摆，请给我一个“是”。	振り子よ、「はい」を見せてください。
+Pêndulo, me dê um não.	Pendulum, give me a no.	Péndulo, dame un no.	灵摆，请给我一个“否”。	振り子よ、「いいえ」を見せてください。
+Treino concluído	Training complete	Entrenamiento completado	练习完成	練習が終わりました
+Fique contente: você acaba de lançar a pedra fundamental de uma relação benéfica entre duas partes de si mesmo.	Be glad: you have just laid the foundation stone of a beneficial relationship between two parts of yourself.	Alégrate: acabas de poner la primera piedra de una relación beneficiosa entre dos partes de ti mismo.	高兴吧：你刚刚为自己两个部分之间的良好关系奠定了基石。	喜んでください。あなたは今、自分の中の二つの部分のよい関係の礎を築いたのです。
+Se as respostas mudaram, é melhor tentar de novo mais tarde, com a mente mais calma.	If the answers changed, it is better to try again later, with a calmer mind.	Si las respuestas cambiaron, es mejor intentarlo de nuevo más tarde, con la mente más tranquila.	如果答案变了，最好稍后心更平静时再试。	答えが変わったら、心がもっと落ち着いたときに、あとでもう一度試しましょう。
+# graficos
+Escolha um gráfico. Ele abre em tela cheia, na horizontal. Deite o celular na mesa, segure o pêndulo sobre o pequeno semicírculo do centro e veja para qual setor ele oscila.	Choose a chart. It opens full screen, in landscape. Lay your phone on the table, hold the pendulum over the small semicircle in the center and see which sector it swings toward.	Elige un gráfico. Se abre en pantalla completa, en horizontal. Apoya el móvil sobre la mesa, sostén el péndulo sobre el pequeño semicírculo del centro y observa hacia qué sector oscila.	选择一个图表。它会横向全屏打开。把手机平放在桌上，将灵摆悬在中心的小半圆上方，看它朝哪个扇区摆动。	チャートを選んでください。横向きの全画面で開きます。スマートフォンを机に置き、中心の小さな半円の上に振り子を持って、どの区画に向かって揺れるかを見ます。
+Gire o celular para a horizontal.	Turn your phone sideways.	Gira el móvil a horizontal.	请把手机横过来。	スマートフォンを横向きにしてください。
+Sim, Não e Talvez	Yes, No and Maybe	Sí, No y Quizás	是、否与也许	はい・いいえ・たぶん
+Para perguntas de resposta sim ou não.	For yes-or-no questions.	Para preguntas de respuesta sí o no.	用于回答“是”或“否”的问题。	「はい」か「いいえ」で答える質問に。
+Sim	Yes	Sí	是	はい
+Talvez	Maybe	Quizás	也许	たぶん
+Não	No	No	否	いいえ
+De 0 a 100%	From 0 to 100%	De 0 a 100%	0 到 100%	0〜100%
+Para respostas que possam ser medidas em porcentagem.	For answers that can be measured as a percentage.	Para respuestas que puedan medirse en porcentaje.	用于可以用百分比衡量的答案。	パーセントで測れる答えに。
+Raios	Rays	Rayos	光线	光線
+Os doze raios, cada um com a sua cor.	The twelve rays, each with its own color.	Los doce rayos, cada uno con su color.	十二道光线，各有其颜色。	十二の光線、それぞれの色で。
+Baseado em gráfico criado com subtil.net.	Based on a chart created with subtil.net.	Basado en un gráfico creado con subtil.net.	基于用 subtil.net 制作的图表。	subtil.net で作成されたチャートをもとにしています。
+Raio 1	Ray 1	Rayo 1	第1道光	第1光線
+Raio 2	Ray 2	Rayo 2	第2道光	第2光線
+Raio 3	Ray 3	Rayo 3	第3道光	第3光線
+Raio 4	Ray 4	Rayo 4	第4道光	第4光線
+Raio 5	Ray 5	Rayo 5	第5道光	第5光線
+Raio 6	Ray 6	Rayo 6	第6道光	第6光線
+Raio 7	Ray 7	Rayo 7	第7道光	第7光線
+Raio 8	Ray 8	Rayo 8	第8道光	第8光線
+Raio 9	Ray 9	Rayo 9	第9道光	第9光線
+Raio 10	Ray 10	Rayo 10	第10道光	第10光線
+Raio 11	Ray 11	Rayo 11	第11道光	第11光線
+Raio 12	Ray 12	Rayo 12	第12道光	第12光線
+Aura	Aura	Aura	气场	オーラ
+De fora para dentro: porcentagem, cor, tamanho, estado, proteção e sim ou não.	From outside in: percentage, color, size, state, protection and yes or no.	De fuera hacia dentro: porcentaje, color, tamaño, estado, protección y sí o no.	由外向内：百分比、颜色、大小、状态、保护以及是或否。	外側から内側へ：パーセント、色、大きさ、状態、守り、はい・いいえ。
+Verde	Green	Verde	绿	緑
+Vd. Escuro	Dark Green	Verde Oscuro	深绿	濃い緑
+Vd. Floresta	Forest Green	Verde Bosque	森林绿	フォレストグリーン
+Vd. Turquesa	Turquoise	Turquesa	青绿	ターコイズ
+Azul	Blue	Azul	蓝	青
+Azul Claro	Light Blue	Azul Claro	浅蓝	水色
+Azul Escuro	Dark Blue	Azul Oscuro	深蓝	紺
+Azul Índigo	Indigo	Azul Índigo	靛蓝	藍
+Violeta	Violet	Violeta	紫罗兰	すみれ色
+Rosa	Pink	Rosa	粉红	ピンク
+Rosa Escuro	Dark Pink	Rosa Oscuro	深粉	濃いピンク
+Dourada	Golden	Dorada	金色	金色
+Amarela	Yellow	Amarilla	黄	黄
+Am. Limão	Lemon Yellow	Amarillo Limón	柠檬黄	レモンイエロー
+Am. Brilhante	Bright Yellow	Amarillo Brillante	亮黄	明るい黄
+Am. Pálido	Pale Yellow	Amarillo Pálido	淡黄	淡い黄
+Vermelho	Red	Rojo	红	赤
+Vm. Escuro	Dark Red	Rojo Oscuro	深红	濃い赤
+Vm. Brilhante	Bright Red	Rojo Brillante	亮红	明るい赤
+Vm. Nublado	Cloudy Red	Rojo Turbio	浑浊红	濁った赤
+Laranja	Orange	Naranja	橙	オレンジ
+Lj. Escuro	Dark Orange	Naranja Oscuro	深橙	濃いオレンジ
+Lj. Claro	Light Orange	Naranja Claro	浅橙	薄いオレンジ
+Branco	White	Blanco	白	白
+Br. Cristalino	Crystal White	Blanco Cristalino	晶莹白	澄んだ白
+Br. Leitoso	Milky White	Blanco Lechoso	乳白	乳白色
+Prateada	Silver	Plateada	银色	銀色
+Cinza	Gray	Gris	灰	灰色
+Preto	Black	Negro	黑	黒
+Encolhida	Shrunken	Encogida	收缩	縮んでいる
+Regular	Regular	Regular	正常	普通
+Expandida	Expanded	Expandida	扩张	広がっている
+Aberta	Open	Abierta	开放	開いている
+Média	Medium	Media	中等	中程度
+Fechada	Closed	Cerrada	封闭	閉じている
+Relacionamentos	Relationships	Relaciones	感情关系	人間関係
+De fora para dentro: aspectos da relação, plano e duração.	From outside in: aspects of the relationship, plane and duration.	De fuera hacia dentro: aspectos de la relación, plano y duración.	由外向内：关系的面向、层面和持续时间。	外側から内側へ：関係の側面、次元、期間。
+Atração física	Physical attraction	Atracción física	身体吸引	身体的な魅力
+Amizade	Friendship	Amistad	友谊	友情
+Indecisão / Confusão	Indecision / Confusion	Indecisión / Confusión	犹豫 / 困惑	迷い / 混乱
+Triângulo amoroso	Love triangle	Triángulo amoroso	三角恋	三角関係
+Casual	Casual	Casual	随意	気軽な関係
+Falsidade	Falseness	Falsedad	虚伪	偽り
+Traição	Betrayal	Traición	背叛	裏切り
+Possessividade	Possessiveness	Posesividad	占有欲	独占欲
+Ciúme	Jealousy	Celos	嫉妒	嫉妬
+Amor	Love	Amor	爱	愛
+Flerte	Flirting	Coqueteo	调情	戯れ
+Paixão	Passion	Pasión	激情	情熱
+Mágoa	Hurt	Resentimiento	伤心	心の傷
+Compromisso	Commitment	Compromiso	承诺	約束
+Ego	Ego	Ego	自我	エゴ
+Dependência	Dependence	Dependencia	依赖	依存
+Controle	Control	Control	控制	支配
+Cumplicidade	Complicity	Complicidad	默契	通じ合い
+Namoro	Dating	Noviazgo	恋爱	交際
+Desconfiança	Distrust	Desconfianza	不信任	不信
+Carência	Neediness	Carencia	情感匮乏	寂しさ
+Respeito	Respect	Respeto	尊重	尊重
+Provocar outro(a)	Provoking someone else	Provocar a otro(a)	刺激他人	他の人を挑発する
+Raiva / revolta	Anger / revolt	Rabia / rebeldía	愤怒 / 反抗	怒り / 反発
+Fim	End	Fin	结束	終わり
+Fidelidade	Fidelity	Fidelidad	忠诚	誠実さ
+Aventura	Adventure	Aventura	冒险	冒険
+Oscilação	Wavering	Oscilación	摇摆	揺れ動き
+Afastamento	Distancing	Alejamiento	疏远	距離を置く
+Comodismo	Complacency	Comodidad	安于现状	惰性
+Decepção	Disappointment	Decepción	失望	失望
+Confiança	Trust	Confianza	信任	信頼
+Apoio financeiro	Financial support	Apoyo económico	经济支持	経済的な支え
+Conhecer melhor	Get to know better	Conocer mejor	进一步了解	もっと知り合う
+Firmar relacionamento	Make it official	Formalizar la relación	确立关系	関係を固める
+Física	Physical	Física	身体	身体的
+Mental	Mental	Mental	心智	精神的
+Emocional	Emotional	Emocional	情感	感情的
+Espiritual	Spiritual	Espiritual	灵性	霊的
+Curta	Short	Corta	短	短い
+Longa	Long	Larga	长	長い
+Escala de consciência	Scale of consciousness	Escala de conciencia	意识层级	意識のスケール
+De fora para dentro: a frequência e o nível de consciência.	From outside in: the frequency and the level of consciousness.	De fuera hacia dentro: la frecuencia y el nivel de conciencia.	由外向内：频率与意识层级。	外側から内側へ：周波数と意識のレベル。
+Desconstruir a própria vida	Tearing down one's own life	Destruir la propia vida	摧毁自己的生活	自分の人生を壊す
+Vergonha · Primitivo	Shame · Primitive	Vergüenza · Primitivo	羞耻 · 原始	恥 · 原始
+Culpa · Primitivo	Guilt · Primitive	Culpa · Primitivo	内疚 · 原始	罪悪感 · 原始
+Apatia · Primitivo	Apathy · Primitive	Apatía · Primitivo	冷漠 · 原始	無気力 · 原始
+Tristeza · Primitivo	Sadness · Primitive	Tristeza · Primitivo	悲伤 · 原始	悲しみ · 原始
+Medo · Primitivo / Apego	Fear · Primitive / Attachment	Miedo · Primitivo / Apego	恐惧 · 原始 / 执着	恐れ · 原始 / 執着
+Desejo · Apego	Desire · Attachment	Deseo · Apego	欲望 · 执着	欲望 · 執着
+Raiva · Apego	Anger · Attachment	Rabia · Apego	愤怒 · 执着	怒り · 執着
+Orgulho · Apego	Pride · Attachment	Orgullo · Apego	骄傲 · 执着	傲慢 · 執着
+Coragem · Apego / Movimento	Courage · Attachment / Movement	Coraje · Apego / Movimiento	勇气 · 执着 / 行动	勇気 · 執着 / 行動
+Neutralidade · Movimento	Neutrality · Movement	Neutralidad · Movimiento	中立 · 行动	中立 · 行動
+Boa vontade · Intuição	Willingness · Intuition	Buena voluntad · Intuición	意愿 · 直觉	意欲 · 直感
+Aceitação · Intuição	Acceptance · Intuition	Aceptación · Intuición	接纳 · 直觉	受容 · 直感
+Razão · Intuição · Sabedoria	Reason · Intuition · Wisdom	Razón · Intuición · Sabiduría	理性 · 直觉 · 智慧	理性 · 直感 · 知恵
+Abundância · Sabedoria	Abundance · Wisdom	Abundancia · Sabiduría	丰盛 · 智慧	豊かさ · 知恵
+Esperança · Sabedoria	Hope · Wisdom	Esperanza · Sabiduría	希望 · 智慧	希望 · 知恵
+Amor · Sabedoria · Servir	Love · Wisdom · Service	Amor · Sabiduría · Servir	爱 · 智慧 · 服务	愛 · 知恵 · 奉仕
+Entrega · Servir	Surrender · Service	Entrega · Servir	臣服 · 服务	委ねる · 奉仕
+Alegria · Servir	Joy · Service	Alegría · Servir	喜悦 · 服务	喜び · 奉仕
+Compaixão · Servir	Compassion · Service	Compasión · Servir	慈悲 · 服务	慈悲 · 奉仕
+Completude · Servir	Wholeness · Service	Plenitud · Servir	圆满 · 服务	完全さ · 奉仕
+Paz · Servir · Fluir da vida	Peace · Service · Flow of life	Paz · Servir · Fluir de la vida	平和 · 服务 · 生命之流	平和 · 奉仕 · 人生の流れ
+Clareza · Fluir da vida	Clarity · Flow of life	Claridad · Fluir de la vida	清明 · 生命之流	明晰さ · 人生の流れ
+Conexão · Consciente	Connection · Conscious	Conexión · Consciente	连接 · 觉知	つながり · 意識的
+Gratidão · Consciente	Gratitude · Conscious	Gratitud · Consciente	感恩 · 觉知	感謝 · 意識的
+Consciência maior	Higher consciousness	Conciencia superior	更高意识	より高い意識
+Chakras	Chakras	Chakras	脉轮	チャクラ
+De fora para dentro: o estado, o chakra e a porcentagem.	From outside in: the state, the chakra and the percentage.	De fuera hacia dentro: el estado, el chakra y el porcentaje.	由外向内：状态、脉轮和百分比。	外側から内側へ：状態、チャクラ、パーセント。
+Hipoativo	Underactive	Hipoactivo	不足	低下
+Equilibrado	Balanced	Equilibrado	平衡	調和
+Hiperativo	Overactive	Hiperactivo	过度	過剰
+Coronário	Crown	Coronario	顶轮	第7（クラウン）
+Frontal	Third Eye	Frontal	眉心轮	第6（第三の目）
+Laríngeo	Throat	Laríngeo	喉轮	第5（喉）
+Cardíaco	Heart	Cardíaco	心轮	第4（ハート）
+Plexo Solar	Solar Plexus	Plexo Solar	太阳神经丛轮	第3（太陽神経叢）
+Sacral	Sacral	Sacro	脐轮	第2（仙骨）
+Básico	Root	Raíz	海底轮	第1（ルート）
+Busca de objetos desaparecidos	Finding lost objects	Búsqueda de objetos perdidos	寻找遗失物品	なくし物探し
+De fora para dentro: direção, assunto, resposta, situação e sim ou não.	From outside in: direction, subject, answer, situation and yes or no.	De fuera hacia dentro: dirección, asunto, respuesta, situación y sí o no.	由外向内：方向、主题、答案、情况以及是或否。	外側から内側へ：方角、テーマ、答え、状況、はい・いいえ。
+Norte	North	Norte	北	北
+Sul	South	Sur	南	南
+Leste	East	Este	东	東
+Oeste	West	Oeste	西	西
+Dentro da casa	Inside the house	Dentro de la casa	在家里	家の中
+Distância	Distance	Distancia	距离	距離
+Situação	Situation	Situación	情况	状況
+Quem pegou	Who took it	Quién lo tomó	谁拿走了	誰が持っていった
+Sala	Living room	Sala	客厅	居間
+Quarto	Bedroom	Dormitorio	卧室	寝室
+Cozinha	Kitchen	Cocina	厨房	台所
+Banheiro	Bathroom	Baño	浴室	浴室
+Área	Laundry area	Lavadero	洗衣区	洗濯場
+Outro bairro	Another neighborhood	Otro barrio	其他街区	別の地区
+Outra cidade	Another city	Otra ciudad	其他城市	別の町
+Está perdido	It is lost	Está perdido	遗失了	なくした
+Foi roubado	It was stolen	Fue robado	被偷了	盗まれた
+Quebrou	It broke	Se rompió	坏了	壊れた
+Estão procurando o dono	Someone is looking for the owner	Están buscando al dueño	有人在找失主	持ち主を探している
+Escondido	Hidden	Escondido	藏起来了	隠れている
+Parente	Relative	Pariente	亲戚	親戚
+Visita	Visitor	Visita	访客	来客
+Funcionário	Employee	Empleado	雇员	従業員
+Morador da casa	Someone who lives there	Habitante de la casa	家中住户	家に住む人
+Desconhecido	Stranger	Desconocido	陌生人	知らない人
+Mau	Bad	Malo	差	悪い
+Bom	Good	Bueno	好	良い
+Ótimo	Great	Excelente	很好	とても良い
+Aspectos do relacionamento	Aspects of the relationship	Aspectos de la relación	关系的面向	関係の側面
+O que mais pesa numa relação.	What weighs most in a relationship.	Lo que más pesa en una relación.	一段关系中最重要的因素。	関係の中で最も重みのあるもの。
+Amor condicional	Conditional love	Amor condicional	有条件的爱	条件付きの愛
+Amor incondicional	Unconditional love	Amor incondicional	无条件的爱	無条件の愛
+Parceiro em potencial	Potential partner	Pareja potencial	潜在伴侣	パートナー候補
+Atração	Attraction	Atracción	吸引	魅力
+Atração sexual	Sexual attraction	Atracción sexual	性吸引	性的な魅力
+Atração financeira	Financial attraction	Atracción económica	经济吸引	経済的な魅力
+Estagnar e sufocar	Stagnating and stifling	Estancarse y asfixiar	停滞与窒息	停滞と息苦しさ
+Imagem da mãe	Mother image	Imagen de la madre	母亲形象	母親像
+Imagem do pai	Father image	Imagen del padre	父亲形象	父親像
+Opostos	Opposites	Opuestos	对立	正反対
+Dívida cármica	Karmic debt	Deuda kármica	业债	カルマの負債
+Crianças	Children	Niños	孩子	子ども
+Família	Family	Familia	家庭	家族
+Amigos	Friends	Amigos	朋友	友人
+Manipulação	Manipulation	Manipulación	操纵	操作
+Lealdade	Loyalty	Lealtad	忠心	忠実さ
+Honestidade	Honesty	Honestidad	诚实	正直さ
+# circulares
+Valores e troca de energia	Fees and energy exchange	Valores e intercambio de energía	费用与能量交换	料金とエネルギー交換
+Valor ou troca de energia por um atendimento.	Fee or energy exchange for a session.	Valor o intercambio de energía por una atención.	一次服务的费用或能量交换。	施術の料金またはエネルギー交換。
+PODE TER TROCA DE ENERGIA?	CAN THERE BE AN ENERGY EXCHANGE?	¿PUEDE HABER INTERCAMBIO DE ENERGÍA?	可以进行能量交换吗？	エネルギー交換はできる？
+NÃO	NO	NO	否	いいえ
+TROCA DE\nSERVIÇO	SERVICE\nEXCHANGE	INTERCAMBIO\nDE SERVICIO	服务\n交换	サービスの\n交換
+VALOR\nSIMBÓLICO	SYMBOLIC\nFEE	VALOR\nSIMBÓLICO	象征性\n费用	象徴的な\n料金
+SIM	YES	SÍ	是	はい
+TRATAMENTO\nCOMPLETO	FULL\nTREATMENT	TRATAMIENTO\nCOMPLETO	完整\n疗程	全体の\n施術
+CADA SESSÃO	EACH SESSION	CADA SESIÓN	每次	1回ごと
+600 a 700\nReais	600 to 700\nreais	600 a 700\nreales	600 至 700\n雷亚尔	600〜700\nレアル
+700 a 800\nReais	700 to 800\nreais	700 a 800\nreales	700 至 800\n雷亚尔	700〜800\nレアル
+800 a 900\nReais	800 to 900\nreais	800 a 900\nreales	800 至 900\n雷亚尔	800〜900\nレアル
+900 a 1.000\nReais	900 to 1.000\nreais	900 a 1.000\nreales	900 至 1.000\n雷亚尔	900〜1.000\nレアル
+1000 a 1100\nReais	1000 to 1100\nreais	1000 a 1100\nreales	1000 至 1100\n雷亚尔	1000〜1100\nレアル
+1100 a 1200\nReais	1100 to 1200\nreais	1100 a 1200\nreales	1100 至 1200\n雷亚尔	1100〜1200\nレアル
+1200 a 1300\nReais	1200 to 1300\nreais	1200 a 1300\nreales	1200 至 1300\n雷亚尔	1200〜1300\nレアル
+10 a 50\nReais	10 to 50\nreais	10 a 50\nreales	10 至 50\n雷亚尔	10〜50\nレアル
+100 a 150\nReais	100 to 150\nreais	100 a 150\nreales	100 至 150\n雷亚尔	100〜150\nレアル
+150 a 200\nReais	150 to 200\nreais	150 a 200\nreales	150 至 200\n雷亚尔	150〜200\nレアル
+200 a 300\nReais	200 to 300\nreais	200 a 300\nreales	200 至 300\n雷亚尔	200〜300\nレアル
+300 a 400\nReais	300 to 400\nreais	300 a 400\nreales	300 至 400\n雷亚尔	300〜400\nレアル
+400 a 500\nReais	400 to 500\nreais	400 a 500\nreales	400 至 500\n雷亚尔	400〜500\nレアル
+500 a 600\nReais	500 to 600\nreais	500 a 600\nreales	500 至 600\n雷亚尔	500〜600\nレアル
+2200 a 2300\nReais	2200 to 2300\nreais	2200 a 2300\nreales	2200 至 2300\n雷亚尔	2200〜2300\nレアル
+2300 a 2400\nReais	2300 to 2400\nreais	2300 a 2400\nreales	2300 至 2400\n雷亚尔	2300〜2400\nレアル
+2400 a 2500\nReais	2400 to 2500\nreais	2400 a 2500\nreales	2400 至 2500\n雷亚尔	2400〜2500\nレアル
+2500 a 2600\nReais	2500 to 2600\nreais	2500 a 2600\nreales	2500 至 2600\n雷亚尔	2500〜2600\nレアル
+2600 a 2700\nReais	2600 to 2700\nreais	2600 a 2700\nreales	2600 至 2700\n雷亚尔	2600〜2700\nレアル
+2700 a 2800\nReais	2700 to 2800\nreais	2700 a 2800\nreales	2700 至 2800\n雷亚尔	2700〜2800\nレアル
+2800 a 2900\nReais	2800 to 2900\nreais	2800 a 2900\nreales	2800 至 2900\n雷亚尔	2800〜2900\nレアル
+2900 a 3000\nReais	2900 to 3000\nreais	2900 a 3000\nreales	2900 至 3000\n雷亚尔	2900〜3000\nレアル
+> 3000\nReais	> 3000\nreais	> 3000\nreales	> 3000\n雷亚尔	> 3000\nレアル
+1300 a 1400\nReais	1300 to 1400\nreais	1300 a 1400\nreales	1300 至 1400\n雷亚尔	1300〜1400\nレアル
+1400 a 1500\nReais	1400 to 1500\nreais	1400 a 1500\nreales	1400 至 1500\n雷亚尔	1400〜1500\nレアル
+1500 a 1600\nReais	1500 to 1600\nreais	1500 a 1600\nreales	1500 至 1600\n雷亚尔	1500〜1600\nレアル
+1600 a 1700\nReais	1600 to 1700\nreais	1600 a 1700\nreales	1600 至 1700\n雷亚尔	1600〜1700\nレアル
+1700 a 1800\nReais	1700 to 1800\nreais	1700 a 1800\nreales	1700 至 1800\n雷亚尔	1700〜1800\nレアル
+1800 a 1900\nReais	1800 to 1900\nreais	1800 a 1900\nreales	1800 至 1900\n雷亚尔	1800〜1900\nレアル
+1900 a 2000\nReais	1900 to 2000\nreais	1900 a 2000\nreales	1900 至 2000\n雷亚尔	1900〜2000\nレアル
+2000 a 2100\nReais	2000 to 2100\nreais	2000 a 2100\nreales	2000 至 2100\n雷亚尔	2000〜2100\nレアル
+2100 a 2200\nReais	2100 to 2200\nreais	2100 a 2200\nreales	2100 至 2200\n雷亚尔	2100〜2200\nレアル
+Roda das emoções	Wheel of emotions	Rueda de las emociones	情绪轮	感情の輪
+De dentro para fora: a emoção principal e os seus matizes.	From inside out: the main emotion and its shades.	De dentro hacia fuera: la emoción principal y sus matices.	由内向外：主要情绪及其细微层次。	内側から外側へ：主な感情とそのニュアンス。
+Mal	Unwell	Mal	不好	不調
+Medo	Fear	Miedo	恐惧	恐れ
+Raiva	Anger	Rabia	愤怒	怒り
+Enojado	Disgusted	Asqueado	厌恶	嫌悪
+Tristeza	Sadness	Tristeza	悲伤	悲しみ
+Feliz	Happy	Feliz	快乐	幸せ
+Surpresa	Surprise	Sorpresa	惊讶	驚き
+Cansaço	Tiredness	Cansancio	疲倦	疲れ
+Estresse	Stress	Estrés	压力	ストレス
+Ocupado	Busy	Ocupado	忙碌	忙しい
+Tédio	Boredom	Aburrimiento	无聊	退屈
+Assustado	Scared	Asustado	害怕	おびえ
+Ansiedade	Anxiety	Ansiedad	焦虑	不安
+Insegurança	Insecurity	Inseguridad	不安全感	自信のなさ
+Fraco	Weak	Débil	虚弱	弱さ
+Rejeitado	Rejected	Rechazado	被拒绝	拒絶された
+Ameaçado	Threatened	Amenazado	受威胁	脅かされた
+Desapontado	Let down	Defraudado	沮丧	がっかり
+Humilhado	Humiliated	Humillado	受辱	屈辱
+Amargurado	Bitter	Amargado	苦涩	苦々しさ
+Ensandecido	Maddened	Enloquecido	发狂	逆上
+Agressivo	Aggressive	Agresivo	攻击性	攻撃的
+Frustrado	Frustrated	Frustrado	受挫	欲求不満
+Reservado	Withdrawn	Reservado	拘谨	控えめ
+Crítico	Critical	Crítico	挑剔	批判的
+Desaprovação	Disapproval	Desaprobación	不认同	不賛成
+Terrível	Awful	Terrible	糟透	ひどい
+Magoado	Hurt	Dolido	受伤	傷ついた
+Depressivo	Depressed	Depresivo	抑郁	落ち込み
+Culpa	Guilt	Culpa	内疚	罪悪感
+Desespero	Despair	Desesperación	绝望	絶望
+Vulnerável	Vulnerable	Vulnerable	脆弱	無防備
+Solidão	Loneliness	Soledad	孤独	孤独
+Otimismo	Optimism	Optimismo	乐观	楽観
+Paz	Peace	Paz	平和	平和
+Poder	Power	Poder	力量	力
+Aceitação	Acceptance	Aceptación	接纳	受容
+Orgulho	Pride	Orgullo	自豪	誇り
+Interesse	Interest	Interés	兴趣	興味
+Satisfação	Satisfaction	Satisfacción	满足	満足
+Diversão	Fun	Diversión	乐趣	楽しさ
+Excitação	Excitement	Excitación	兴奋	興奮
+Espanto	Amazement	Asombro	惊奇	驚嘆
+Confusão	Confusion	Confusión	困惑	混乱
+Assombro	Awe	Pasmo	震惊	畏敬
+Disperso	Scattered	Disperso	涣散	散漫
+Sonolento	Sleepy	Somnoliento	困倦	眠い
+Sem Controle	Out of Control	Sin Control	失控	制御不能
+Sobrecarregado	Overwhelmed	Sobrecargado	不堪重负	手一杯
+Agradecimento	Gratitude	Agradecimiento	感谢	感謝
+Pressionado	Pressured	Presionado	受压	追い詰められた
+Apatia	Apathy	Apatía	冷漠	無気力
+Indiferença	Indifference	Indiferencia	漠然	無関心
+Indefeso	Helpless	Indefenso	无助	無力
+Aterrorizado	Terrified	Aterrorizado	惊恐	恐怖
+Preocupação	Worry	Preocupación	担忧	心配
+Inadequado	Inadequate	Inadecuado	不称职	不適格
+Inferior	Inferior	Inferior	自卑	劣等感
+Incapaz	Incapable	Incapaz	无能	できない
+Insignificante	Insignificant	Insignificante	渺小	取るに足らない
+Excluído	Excluded	Excluido	被排斥	疎外
+Reprimido	Repressed	Reprimido	压抑	抑圧
+Nervoso	Nervous	Nervioso	紧张	緊張
+Exposto	Exposed	Expuesto	暴露	さらされた
+Traído	Betrayed	Traicionado	被背叛	裏切られた
+Ressentido	Resentful	Resentido	怨恨	恨み
+Desrespeitado	Disrespected	Irrespetado	不被尊重	軽んじられた
+Ridicularizado	Ridiculed	Ridiculizado	被嘲笑	嘲笑された
+Indignado	Indignant	Indignado	愤慨	憤慨
+Violado	Violated	Violado	被侵犯	侵害された
+Fúria	Fury	Furia	狂怒	激怒
+Inveja	Envy	Envidia	嫉羡	ねたみ
+Provocador	Provocative	Provocador	挑衅	挑発的
+Hostil	Hostile	Hostil	敌意	敵意
+Enfurecido	Enraged	Enfurecido	暴怒	憤怒
+Aborrecido	Annoyed	Molesto	烦恼	いらだち
+Retraído	Reserved	Retraído	退缩	引きこもり
+Entorpecido	Numb	Entumecido	麻木	無感覚
+Cético	Skeptical	Escéptico	怀疑	懐疑的
+Arrogante	Arrogant	Arrogante	傲慢	傲慢
+Julgamento	Judgment	Juicio	评判	裁き
+Constrangido	Embarrassed	Avergonzado	尴尬	気まずい
+Chocado	Shocked	Impactado	震动	ショック
+Revoltado	Revolted	Indignado y rebelde	反感	反感
+Nauseado	Nauseated	Asqueado y con náuseas	恶心	吐き気
+Detestável	Detestable	Detestable	可憎	忌まわしい
+Horrorizado	Horrified	Horrorizado	骇然	ぞっとする
+Hesitação	Hesitation	Vacilación	犹疑	ためらい
+Vazio	Empty	Vacío	空虚	空虚
+Remorso	Remorse	Remordimiento	懊悔	後悔
+Vergonha	Shame	Vergüenza	羞耻	恥
+Impotente	Powerless	Impotente	无力	無力感
+Sofrimento	Suffering	Sufrimiento	痛苦	苦しみ
+Frágil	Fragile	Frágil	脆弱感	もろさ
+Vitimado	Victimized	Victimizado	受害	被害者意識
+Abandonado	Abandoned	Abandonado	被抛弃	見捨てられた
+Isolado	Isolated	Aislado	孤立	孤立
+Inspiração	Inspiration	Inspiración	灵感	ひらめき
+Esperança	Hope	Esperanza	希望	希望
+Intimidade	Intimacy	Intimidad	亲密	親密さ
+Sensibilidade	Sensitivity	Sensibilidad	敏感	感受性
+Amoroso	Loving	Amoroso	有爱	愛情深い
+Criatividade	Creativity	Creatividad	创造力	創造性
+Coragem	Courage	Coraje	勇气	勇気
+Reconhecimento	Recognition	Reconocimiento	认可	承認
+Indagação	Inquiry	Indagación	探问	探究
+Curiosidade	Curiosity	Curiosidad	好奇	好奇心
+Felicidade	Happiness	Felicidad	幸福	幸福
+Liberdade	Freedom	Libertad	自由	自由
+Atrevimento	Boldness	Atrevimiento	大胆	大胆さ
+Energético	Energetic	Enérgico	活力	活発
+Temor	Dread	Temor	畏惧	恐怖心
+Atônito	Astonished	Atónito	目瞪口呆	唖然
+Perplexidade	Perplexity	Perplejidad	茫然	当惑
+Desilusão	Disillusion	Desilusión	幻灭	幻滅
+Desânimo	Discouragement	Desánimo	灰心	落胆
+Choque	Shock	Choque	震惊感	衝撃
+Tipo de obsessor, espírito ou entidade não corpórea	Type of obsessor, spirit or non-corporeal entity	Tipo de obsesor, espíritu o entidad no corpórea	纠缠者、灵体或非肉身存在的类型	憑依霊・霊・非物質的存在の種類
+De dentro para fora: intenções, encarnações, relacionamento e tipo.	From inside out: intentions, incarnations, relationship and type.	De dentro hacia fuera: intenciones, encarnaciones, relación y tipo.	由内向外：意图、转世、关系和类型。	内側から外側へ：意図、転生、関係、種類。
+INTENÇÕES	INTENTIONS	INTENCIONES	意图	意図
+Neutras	Neutral	Neutras	中性	中立
+Boas	Good	Buenas	善意	良い
+Perturbar\nAtrapalhar	Disturb\nHinder	Perturbar\nEstorbar	扰乱\n妨碍	乱す\n邪魔する
+Perigosas	Dangerous	Peligrosas	危险	危険
+RELAÇÃO A QUANTAS ENCARNAÇÕES ATRÁS	RELATIONSHIP HOW MANY INCARNATIONS AGO	RELACIÓN DE HACE CUÁNTAS ENCARNACIONES	关系源于几世之前	何回前の転生からの関係か
+GRAU DE RELACIONAMENTO DO OBSESSOR COM AS PESSOAS E/OU LOCAL	DEGREE OF THE OBSESSOR'S RELATIONSHIP WITH THE PEOPLE AND/OR PLACE	GRADO DE RELACIÓN DEL OBSESOR CON LAS PERSONAS Y/O EL LUGAR	纠缠者与人和/或地点的关系程度	憑依霊と人・場所との関係の度合い
+Nenhum nesta\nencarnação	None in this\nincarnation	Ninguno en esta\nencarnación	今世\n没有	今回の転生\nではない
+Ver com o biômetro dos\n"Agentes Encarnados"	Check with the\n"Incarnate Agents"\nbiometer	Ver con el biómetro de los\n"Agentes Encarnados"	用“在世施作者”\n生物计查看	「転生中の行為者」の\nバイオメーターで確認
+Nenhum nas últimas\n"X" encarnações	None in the last\n"X" incarnations	Ninguno en las últimas\n"X" encarnaciones	最近“X”世\n没有	直近「X」回の\n転生ではない
+Nenhuma relação\na nenhum tempo	No relationship\nat any time	Ninguna relación\nen ningún tiempo	任何时候\n都无关系	どの時代にも\n関係なし
+TIPO DE OBSESSOR / ESPÍRITO / ENTIDADE NÃO CORPÓREA	TYPE OF OBSESSOR / SPIRIT / NON-CORPOREAL ENTITY	TIPO DE OBSESOR / ESPÍRITU / ENTIDAD NO CORPÓREA	纠缠者 / 灵体 / 非肉身存在的类型	憑依霊 / 霊 / 非物質的存在の種類
+Rival ou inimigo\na procura de\nvingança	Rival or enemy\nseeking\nrevenge	Rival o enemigo\nen busca de\nvenganza	寻求复仇的\n对手或敌人	復讐を求める\nライバルや敵
+Antigo morador	Former resident	Antiguo habitante	从前的住户	かつての住人
+Errante\ninadvertidamente\natraído por\nalguém do local	Wanderer\ninadvertently\ndrawn by\nsomeone there	Errante\natraído sin querer\npor alguien\ndel lugar	无意中被\n此处某人\n吸引的\n游荡者	その場の誰かに\n意図せず\n引き寄せられた\nさまよう霊
+Errante\ninadvertidamente\natraído por Várias\npessoas do local	Wanderer\ninadvertently\ndrawn by several\npeople there	Errante\natraído sin querer\npor varias personas\ndel lugar	无意中被\n此处多人\n吸引的\n游荡者	その場の複数の人に\n意図せず\n引き寄せられた\nさまよう霊
+Pessoa amada\nque se recusa a\ndeixar o(s) seu(s)\nquerido(s)	Loved one\nwho refuses to\nleave their\ndear one(s)	Persona amada\nque se niega a\ndejar a su(s)\nser(es) querido(s)	不愿离开\n所爱之人的\n挚爱亡者	大切な人から\n離れようとしない\n愛する故人
+Pessoa Amada\npresa por\nsentimentos de\nente encarnado	Loved one\nheld by the\nfeelings of a\nliving person	Persona amada\natada por los\nsentimientos de un\nser encarnado	被在世之人的\n情感\n牵绊的\n挚爱亡者	生きている人の\n思いに\n縛られた\n愛する故人
+Ente Querido muito\npreocupado com os\nque aqui ficaram	Dear one very\nworried about those\nleft behind	Ser querido muy\npreocupado por los\nque aquí quedaron	非常牵挂\n留在世间之人的\n亲人	残された人を\nとても心配している\n大切な故人
+Obsessor escravizado\ne manipulado por\nencarnado	Obsessor enslaved\nand manipulated by\na living person	Obsesor esclavizado\ny manipulado por\nun encarnado	被在世之人\n奴役和操纵的\n纠缠者	生きている人に\n支配され操られる\n憑依霊
+Obcecado pelos sabores\ndo mundo e que\nusa encarnados\npara satisfazer-se	Obsessed with worldly\npleasures, using\nliving people\nto satisfy itself	Obsesionado por los placeres\ndel mundo, que\nusa a encarnados\npara satisfacerse	迷恋世间滋味、\n利用在世之人\n满足自己的\n存在	世の快楽に執着し\n生きている人を\n使って満たそうと\nする霊
+Soldado do mal.\nDedica-se a atacar e\nsubverter pessoas\ndedicadas ao bem	Soldier of evil.\nDevoted to attacking\nand subverting people\ndevoted to good	Soldado del mal.\nSe dedica a atacar y\nsubvertir a personas\ndedicadas al bien	恶之兵卒。\n专门攻击和\n破坏致力于\n行善的人	悪の兵士。\n善に尽くす人を\n攻撃し\n惑わそうとする
+Errante que acredita\nestar ali para ajudar	Wanderer who believes\nit is there to help	Errante que cree\nestar allí para ayudar	自以为在此\n帮忙的游荡者	助けるために\nいると信じている\nさまよう霊
+Outro(s) tipo(s) de\nentidade(s) não\ncorpórea(s)	Other type(s) of\nnon-corporeal\nentity(ies)	Otro(s) tipo(s) de\nentidad(es) no\ncorpórea(s)	其他类型的\n非肉身\n存在	その他の\n非物質的\n存在
+Vidas passadas	Past lives	Vidas pasadas	前世	過去生
+Temas de vidas passadas, com Sim, Não e Fim na borda.	Past-life themes, with Yes, No and End on the edge.	Temas de vidas pasadas, con Sí, No y Fin en el borde.	前世主题，边缘有“是”“否”和“结束”。	過去生のテーマ。縁に「はい」「いいえ」「終わり」。
+Criminoso	Criminal	Criminal	罪犯	犯罪者
+Voto Solidão	Vow of Solitude	Voto de Soledad	孤独誓言	孤独の誓い
+Voto Doença	Vow of Illness	Voto de Enfermedad	疾病誓言	病の誓い
+Voto\nSofrimento	Vow of\nSuffering	Voto de\nSufrimiento	受苦\n誓言	苦しみの\n誓い
+Voto Silêncio	Vow of Silence	Voto de Silencio	静默誓言	沈黙の誓い
+Voto\nObediência	Vow of\nObedience	Voto de\nObediencia	服从\n誓言	服従の\n誓い
+Voto Pobreza	Vow of Poverty	Voto de Pobreza	清贫誓言	清貧の誓い
+Voto\nCastidade	Vow of\nChastity	Voto de\nCastidad	贞洁\n誓言	純潔の\n誓い
+Magia	Magic	Magia	魔法	魔術
+Vícios	Addictions	Vicios	恶习	依存
+Pactos Negros	Dark Pacts	Pactos Oscuros	黑暗契约	闇の契約
+Missão	Mission	Misión	使命	使命
+Suicídios	Suicides	Suicidios	自杀	自殺
+Amarrações	Binding Spells	Amarres	缚咒	縛りの呪術
+Sacrifícios	Sacrifices	Sacrificios	献祭	生贄
+Caridade	Charity	Caridad	慈善	慈善
+Maldição	Curse	Maldición	诅咒	呪い
+Atlântida	Atlantis	Atlántida	亚特兰蒂斯	アトランティス
+Vida Planetária	Planetary Life	Vida Planetaria	星球生命	惑星での生
+Curandeiro	Healer	Curandero	疗愈者	治療師
+Ásia	Asia	Asia	亚洲	アジア
+Escravo/Preso	Slave/Prisoner	Esclavo/Preso	奴隶/囚犯	奴隷/囚人
+Celta	Celtic	Celta	凯尔特	ケルト
+Maia	Maya	Maya	玛雅	マヤ
+Intelectual	Intellectual	Intelectual	知识分子	知識人
+Fobia/Trauma	Phobia/Trauma	Fobia/Trauma	恐惧症/创伤	恐怖症/トラウマ
+Cavaleiro	Knight	Caballero	骑士	騎士
+Religioso	Religious	Religioso	宗教人士	宗教者
+Vida Amorosa	Love Life	Vida Amorosa	爱情生活	恋愛
+Bruxo	Witch	Brujo	巫师	魔法使い
+Idade Média	Middle Ages	Edad Media	中世纪	中世
+Romano	Roman	Romano	罗马	ローマ
+Sumério	Sumerian	Sumerio	苏美尔	シュメール
+Primitivo	Primitive	Primitivo	原始	原始
+Traição/Perda	Betrayal/Loss	Traición/Pérdida	背叛/失去	裏切り/喪失
+Relação	Relationship	Relación	关系	関係
+Campo	Countryside	Campo	乡野	田園
+Morte Violenta	Violent Death	Muerte Violenta	横死	非業の死
+Batalhas	Battles	Batallas	战争	戦い
+Familiar	Family	Familiar	家族	家族
+Pobreza	Poverty	Pobreza	贫穷	貧困
+Sacerdote	Priest	Sacerdote	祭司	司祭
+Nômade	Nomad	Nómada	游牧	遊牧民
+Fome	Hunger	Hambre	饥饿	飢え
+Nobreza	Nobility	Nobleza	贵族	貴族
+Artista Artesão	Artist Artisan	Artista Artesano	艺术家 工匠	芸術家 職人
+Sexo Diferente	Different Sex	Sexo Diferente	不同性别	異なる性
+Floresta	Forest	Bosque	森林	森
+Veículos	Vehicles	Vehículos	交通工具	乗り物
+Inquisição	Inquisition	Inquisición	宗教裁判	異端審問
+Solitária	Solitary	Solitaria	独居	孤独な生
+Medicina	Medicine	Medicina	医术	医術
+Egito	Egypt	Egipto	埃及	エジプト
+Autoridade	Authority	Autoridad	权威	権威
+Yin e yang	Yin and yang	Yin y yang	阴阳	陰陽
+De dentro para fora: intensidade, yin ou yang, porcentagem e origem.	From inside out: intensity, yin or yang, percentage and origin.	De dentro hacia fuera: intensidad, yin o yang, porcentaje y origen.	由内向外：强度、阴或阳、百分比和来源。	内側から外側へ：強さ、陰か陽か、パーセント、起源。
+YANG	YANG	YANG	阳	陽
+YIN	YIN	YIN	阴	陰
+Amor próprio	Self-love	Amor propio	自爱	自己愛
+Medo e\nInsegurança	Fear and\nInsecurity	Miedo e\nInseguridad	恐惧与\n不安	恐れと\n不安
+Sentimento de\nCulpa	Feeling of\nGuilt	Sentimiento de\nCulpa	内疚\n感	罪悪感
+Violência	Violence	Violencia	暴力	暴力
+Ocorrência de\nVidas Passadas	Past-Life\nOccurrence	Sucesos de\nVidas Pasadas	前世\n事件	過去生の\n出来事
+Ideias Rígidas	Rigid Ideas	Ideas Rígidas	僵化观念	硬直した考え
+Lembrança do\nPassado	Memory of\nthe Past	Recuerdo del\nPasado	过去的\n回忆	過去の\n記憶
+Triângulo Prânico	Pranic Triangle	Triángulo Pránico	普拉纳三角	プラーナの三角形
+Ciclos	Cycles	Ciclos	周期	周期
+Sistemas	Systems	Sistemas	系统	系統
+Glândulas	Glands	Glándulas	腺体	腺
+Órgãos	Organs	Órganos	器官	臓器
+Espiritual/ Fogo	Spiritual/ Fire	Espiritual/ Fuego	灵性/ 火	霊的/ 火
+Mental/ Ar	Mental/ Air	Mental/ Aire	心智/ 风	精神/ 風
+Emocional/ Água	Emotional/ Water	Emocional/ Agua	情感/ 水	感情/ 水
+Físico/ Terra	Physical/ Earth	Físico/ Tierra	身体/ 土	身体/ 地
+INFLUÊNCIA\nEXTERNA	EXTERNAL\nINFLUENCE	INFLUENCIA\nEXTERNA	外部\n影响	外からの\n影響
+Algum Lugar	Some Place	Algún Lugar	某个地方	どこかの場所
+Energia Telúrica	Telluric Energy	Energía Telúrica	地气能量	大地のエネルギー
+Energia de Forma	Form Energy	Energía de Forma	形状能量	形のエネルギー
+Desequilíbrio de\nÍons	Ion\nImbalance	Desequilibrio de\nIones	离子\n失衡	イオンの\n不均衡
+Energia Provocada	Induced Energy	Energía Provocada	人为能量	誘発されたエネルギー
+Ambiente Familiar	Family Environment	Ambiente Familiar	家庭环境	家庭環境
+Ambiente\nProfissional	Work\nEnvironment	Ambiente\nProfesional	工作\n环境	職場\n環境
+Influência de S.F.F	Influence of S.F.F	Influencia de S.F.F	S.F.F 的影响	S.F.F の影響
+Energia de Pessoas	Energy of People	Energía de Personas	他人的能量	人のエネルギー
+Falha Geológica	Geological Fault	Falla Geológica	地质断层	断層
+Presença de Água	Presence of Water	Presencia de Agua	水的存在	水の存在
+INFLUÊNCIA\nINTERNA	INTERNAL\nINFLUENCE	INFLUENCIA\nINTERNA	内部\n影响	内からの\n影響
+Forma Pensamento	Thought Form	Forma Pensamiento	思想形态	想念形態
+Programa de Vida	Life Program	Programa de Vida	人生程序	人生のプログラム
+Realização	Fulfillment	Realización	实现	実現
+Causas de desequilíbrio	Causes of imbalance	Causas de desequilibrio	失衡的原因	不調の原因
+Temas de alimentação, hábitos e relacionamentos.	Themes of diet, habits and relationships.	Temas de alimentación, hábitos y relaciones.	饮食、习惯和人际关系方面的主题。	食事、習慣、人間関係のテーマ。
+Dislipemia / Colesterol	Dyslipidemia / Cholesterol	Dislipemia / Colesterol	血脂异常 / 胆固醇	脂質異常 / コレステロール
+Dislipemia / Triglicerídeos	Dyslipidemia / Triglycerides	Dislipemia / Triglicéridos	血脂异常 / 甘油三酯	脂質異常 / 中性脂肪
+Ácido Úrico	Uric Acid	Ácido Úrico	尿酸	尿酸
+Inflamação Subclínica	Subclinical Inflammation	Inflamación Subclínica	亚临床炎症	潜在的な炎症
+pH Sanguíneo / Acidez	Blood pH / Acidity	pH Sanguíneo / Acidez	血液 pH / 酸性	血液の pH / 酸性
+Fumo / Tabagismo	Smoking / Tobacco	Fumar / Tabaquismo	吸烟 / 烟瘾	喫煙 / たばこ
+Álcool / Etilismo	Alcohol / Alcoholism	Alcohol / Alcoholismo	饮酒 / 酗酒	アルコール / 飲酒癖
+Drogas / Drogagismo	Drugs / Drug Use	Drogas / Drogadicción	毒品 / 吸毒	薬物 / 薬物使用
+Medicamentos	Medications	Medicamentos	药物	医薬品
+Dentes / Focos Dentários	Teeth / Dental Foci	Dientes / Focos Dentales	牙齿 / 牙源性病灶	歯 / 歯性病巣
+Dentes / Má Oclusão	Teeth / Malocclusion	Dientes / Maloclusión	牙齿 / 咬合不正	歯 / 不正咬合
+Açúcar	Sugar	Azúcar	糖	砂糖
+Farinha Refinada	Refined Flour	Harina Refinada	精制面粉	精製小麦粉
+Carência de Minerais	Mineral Deficiency	Carencia de Minerales	矿物质缺乏	ミネラル不足
+Carência de Vitaminas	Vitamin Deficiency	Carencia de Vitaminas	维生素缺乏	ビタミン不足
+Desidratação Crônica	Chronic Dehydration	Deshidratación Crónica	慢性脱水	慢性的な脱水
+Stress / Esgotamento Físico	Stress / Physical Exhaustion	Estrés / Agotamiento Físico	压力 / 身体耗竭	ストレス / 身体の疲弊
+Stress / Esgotamento Mental	Stress / Mental Exhaustion	Estrés / Agotamiento Mental	压力 / 精神耗竭	ストレス / 精神の疲弊
+Relacionamento Afetivo	Romantic Relationship	Relación Afectiva	感情关系	恋愛関係
+Relacionamento Familiar	Family Relationship	Relación Familiar	家庭关系	家族関係
+Relacionamento no Trabalho	Work Relationship	Relación en el Trabajo	工作关系	職場の人間関係
+Intoxicação por Metais	Metal Poisoning	Intoxicación por Metales	金属中毒	金属中毒
+Parasitas / Infecção	Parasites / Infection	Parásitos / Infección	寄生虫 / 感染	寄生虫 / 感染
+Má Mastigação	Poor Chewing	Mala Masticación	咀嚼不良	咀嚼不良
+Má Digestão	Poor Digestion	Mala Digestión	消化不良	消化不良
+Má Absorção	Poor Absorption	Mala Absorción	吸收不良	吸収不良
+Má Eliminação	Poor Elimination	Mala Eliminación	排泄不良	排泄不良
+Alergias Alimentares	Food Allergies	Alergias Alimentarias	食物过敏	食物アレルギー
+Intolerâncias Alimentares	Food Intolerances	Intolerancias Alimentarias	食物不耐受	食物不耐症
+Disfunção Glandular	Glandular Dysfunction	Disfunción Glandular	腺体功能失调	腺の機能不全
+Chakras, corpo e emoções	Chakras, body and emotions	Chakras, cuerpo y emociones	脉轮、身体与情绪	チャクラ・身体・感情
+De dentro para fora: estado, glândula, corpo e emoções de cada chakra.	From inside out: state, gland, body and emotions of each chakra.	De dentro hacia fuera: estado, glándula, cuerpo y emociones de cada chakra.	由内向外：每个脉轮的状态、腺体、身体和情绪。	内側から外側へ：各チャクラの状態、腺、身体、感情。
+doente	ill	enfermo	病	病んでいる
+frágil	fragile	frágil	弱	弱い
+são	healthy	sano	健康	健やか
+exagero	excess	exceso	过度	過剰
+supra-renais\nchakra raiz\neu incorporo o que\nque eu sou\nEu tenho	adrenals\nroot chakra\nI embody what\nI am\nI have	suprarrenales\nchakra raíz\nencarno lo que\nyo soy\nYo tengo	肾上腺\n海底轮\n我体现我之所是\n我拥有	副腎\nルートチャクラ\n私は自分である\nものを体現する\n私は持つ
+gônadas\nchacra sacro\neu gosto do que\nEu sou\nEu sinto	gonads\nsacral chakra\nI like what\nI am\nI feel	gónadas\nchakra sacro\nme gusta lo que\nyo soy\nYo siento	性腺\n脐轮\n我喜爱我之所是\n我感受	生殖腺\n仙骨チャクラ\n私は自分である\nものが好き\n私は感じる
+pâncreas\nchakra do plexo\neu irradio o que\nEu sou\nEu posso	pancreas\nsolar plexus chakra\nI radiate what\nI am\nI can	páncreas\nchakra del plexo\nirradio lo que\nyo soy\nYo puedo	胰腺\n太阳神经丛轮\n我散发我之所是\n我能够	膵臓\n太陽神経叢チャクラ\n私は自分である\nものを放つ\n私はできる
+timo\nchakra do coração\neu amo o que sou\nEu amo	thymus\nheart chakra\nI love what I am\nI love	timo\nchakra del corazón\namo lo que soy\nYo amo	胸腺\n心轮\n我爱我之所是\n我爱	胸腺\nハートチャクラ\n私は自分を愛する\n私は愛する
+tireoide\nparatireóide\nchakra da garganta\neu digo o que\nEu sou\nEu expresso-me	thyroid\nparathyroid\nthroat chakra\nI speak what\nI am\nI express myself	tiroides\nparatiroides\nchakra de la garganta\ndigo lo que\nyo soy\nMe expreso	甲状腺\n甲状旁腺\n喉轮\n我说出我之所是\n我表达自己	甲状腺\n副甲状腺\n喉のチャクラ\n私は自分である\nものを語る\n私は表現する
+pituitária\nhipófise\nchacra do terceiro olho\neu vejo o que\nEu sou\nEu vejo	pituitary\nhypophysis\nthird eye chakra\nI see what\nI am\nI see	pituitaria\nhipófisis\nchakra del tercer ojo\nveo lo que\nyo soy\nYo veo	脑垂体\n眉心轮\n我看见我之所是\n我看见	下垂体\n第三の目のチャクラ\n私は自分である\nものを見る\n私は見る
+pineal\nepífise\nchacra coronário\nEu sou o que\nEu sou	pineal\nepiphysis\ncrown chakra\nI am what\nI am	pineal\nepífisis\nchakra coronario\nYo soy lo que\nyo soy	松果体\n顶轮\n我是我之所是	松果体\nクラウンチャクラ\n私は私である
+ossos, dentes\npernas\nânus, reto\ncoluna\nvertebral\nunhas\npróstata\nintestino grosso\nsangue\nestrutura\ncelular	bones, teeth\nlegs\nanus, rectum\nspine\nnails\nprostate\nlarge intestine\nblood\ncell\nstructure	huesos, dientes\npiernas\nano, recto\ncolumna\nvertebral\nuñas\npróstata\nintestino grueso\nsangre\nestructura\ncelular	骨骼、牙齿\n腿\n肛门、直肠\n脊柱\n指甲\n前列腺\n大肠\n血液\n细胞结构	骨、歯\n脚\n肛門、直腸\n脊柱\n爪\n前立腺\n大腸\n血液\n細胞の構造
+distúrbios sexuais\nFertilidade,\na infertilidade,\nfrigidez,\nproblemas\nmenstruais\ncelulite, obesidade\ndistúrbios ósseos\nRetenção de água\ndiarreia,\nprisão de ventre\nfadiga crônica.	sexual disorders\nfertility,\ninfertility,\nfrigidity,\nmenstrual\nproblems\ncellulite, obesity\nbone disorders\nwater retention\ndiarrhea,\nconstipation\nchronic fatigue.	trastornos sexuales\nfertilidad,\ninfertilidad,\nfrigidez,\nproblemas\nmenstruales\ncelulitis, obesidad\ntrastornos óseos\nretención de líquidos\ndiarrea,\nestreñimiento\nfatiga crónica.	性功能障碍\n生育、不孕\n性冷淡\n月经问题\n橘皮组织、肥胖\n骨骼疾病\n水肿\n腹泻、便秘\n慢性疲劳。	性の不調\n妊娠、不妊\n不感症\n月経の問題\nセルライト、肥満\n骨の不調\nむくみ\n下痢、便秘\n慢性疲労。
+hipoglicemia,\ndiabetes\nproblemas de\nestômago\ncálculos biliares,\nnáuseas,\ndistúrbios hepáticos\ndesequilíbrios\nfísico e\npsíquico\nenxaqueca,\ndor lombar.	hypoglycemia,\ndiabetes\nstomach\nproblems\ngallstones,\nnausea,\nliver disorders\nphysical and\nmental\nimbalances\nmigraine,\nlower back pain.	hipoglucemia,\ndiabetes\nproblemas de\nestómago\ncálculos biliares,\nnáuseas,\ntrastornos hepáticos\ndesequilibrios\nfísicos y\npsíquicos\nmigraña,\ndolor lumbar.	低血糖、糖尿病\n胃病\n胆结石、恶心\n肝脏疾病\n身心失衡\n偏头痛\n腰痛。	低血糖、糖尿病\n胃の不調\n胆石、吐き気\n肝臓の不調\n心身の不均衡\n片頭痛\n腰痛。
+Problema cardíaco\ntaquicardia\ntensão arterial\narritmia,\nataque cardíaco\nasma\nenfisema\nangina de\npeito\nbronco-\npneumonia	heart problems\ntachycardia\nblood pressure\narrhythmia,\nheart attack\nasthma\nemphysema\nangina\npectoris\nbroncho-\npneumonia	problema cardíaco\ntaquicardia\npresión arterial\narritmia,\nataque cardíaco\nasma\nenfisema\nangina de\npecho\nbronco-\nneumonía	心脏问题\n心动过速\n血压\n心律不齐\n心脏病发作\n哮喘\n肺气肿\n心绞痛\n支气管肺炎	心臓の問題\n頻脈\n血圧\n不整脈\n心臓発作\n喘息\n肺気腫\n狭心症\n気管支肺炎
+afonia,\nengasgar,\ndor de garganta,\ntosse nervosa,\nhipo / hiper tiroide\ndoenças do\npescoço\ndor no ombro.\ndor de ouvido\nMagreza ou\nobesidade	loss of voice,\nchoking,\nsore throat,\nnervous cough,\nhypo / hyper thyroid\nneck\nconditions\nshoulder pain.\near ache\nthinness or\nobesity	afonía,\natragantarse,\ndolor de garganta,\ntos nerviosa,\nhipo / hipertiroidismo\nenfermedades del\ncuello\ndolor de hombro.\ndolor de oído\ndelgadez u\nobesidad	失声、噎住\n喉咙痛\n神经性咳嗽\n甲状腺功能减退/亢进\n颈部疾病\n肩痛\n耳痛\n消瘦或肥胖	失声、むせ\n喉の痛み\n神経性の咳\n甲状腺機能低下/亢進\n首の不調\n肩の痛み\n耳の痛み\nやせすぎや肥満
+dor de cabeça,\nenxaqueca,\nsinusite,\ndistúrbios visuais,\nDores de dentes,\nNevralgia,\nproblemas\nequilíbrio,\ne/ou auditivo,\nUm crescimento\nlento	headache,\nmigraine,\nsinusitis,\nvision disorders,\ntoothache,\nneuralgia,\nbalance\nand/or hearing\nproblems,\nslow\ngrowth	dolor de cabeza,\nmigraña,\nsinusitis,\ntrastornos visuales,\ndolor de muelas,\nneuralgia,\nproblemas de\nequilibrio\ny/o auditivos,\ncrecimiento\nlento	头痛、偏头痛\n鼻窦炎\n视力问题\n牙痛、神经痛\n平衡和/或\n听力问题\n生长缓慢	頭痛、片頭痛\n副鼻腔炎\n視覚の不調\n歯痛、神経痛\nバランスや\n聴覚の問題\n成長の遅れ
+excitação\nagitação\ninsônia\ndor de cabeça\ndores nos olhos\ntonturas.	excitement\nrestlessness\ninsomnia\nheadache\neye pain\ndizziness.	excitación\nagitación\ninsomnio\ndolor de cabeza\ndolor de ojos\nmareos.	兴奋\n烦躁\n失眠\n头痛\n眼痛\n头晕。	興奮\n落ち着きのなさ\n不眠\n頭痛\n目の痛み\nめまい。
+o medo\nperder o equilíbrio,\ntontura,\ninstabilidade\ninsegurança\nmaterial\npreocupação\na dúvida\na cólera\no ódio\na raiva\no abandono	fear\nlosing balance,\ndizziness,\ninstability\nmaterial\ninsecurity\nworry\ndoubt\nwrath\nhatred\nanger\nabandonment	el miedo\nperder el equilibrio,\nmareo,\ninestabilidad\ninseguridad\nmaterial\npreocupación\nla duda\nla cólera\nel odio\nla rabia\nel abandono	恐惧\n失去平衡\n头晕\n不稳定\n物质上的不安\n忧虑\n怀疑\n暴怒\n仇恨\n愤怒\n被遗弃	恐れ\nバランスを失う\nめまい\n不安定\n物質的な不安\n心配\n疑い\n激怒\n憎しみ\n怒り\n見捨てられ感
+medo da ação:\nrigidez\ncontrole do desejo\npoder dominante\nfalta\nde confiança\nfrustração\nbloqueio mental\ninsegurança\nrepressão\nautoritarismo\nobsessão sexual\nclaustrofobia\nagorafobia.	fear of action:\nrigidity\ncontrolling desire\ndomineering power\nlack\nof trust\nfrustration\nmental block\ninsecurity\nrepression\nauthoritarianism\nsexual obsession\nclaustrophobia\nagoraphobia.	miedo a la acción:\nrigidez\ncontrol del deseo\npoder dominante\nfalta\nde confianza\nfrustración\nbloqueo mental\ninseguridad\nrepresión\nautoritarismo\nobsesión sexual\nclaustrofobia\nagorafobia.	害怕行动：\n僵化\n控制欲望\n支配欲\n缺乏信任\n挫败\n思维阻塞\n不安全感\n压抑\n专断\n性执念\n幽闭恐惧\n广场恐惧。	行動への恐れ：\n硬さ\n欲望の抑制\n支配的な力\n信頼の欠如\n欲求不満\n思考の停止\n自信のなさ\n抑圧\n権威主義\n性への執着\n閉所恐怖\n広場恐怖。
+desequilíbrio psicológico\nemoções bloqueadas\nfalta de\nsegurança e\nespontaneidade\negoísmo\nreflexos lentos\ninsatisfação\nderrotismo\nangústia\nansiedade\nrepressão de\nraiva.\nMau humor\nfazer + para\nser amado.	psychological imbalance\nblocked emotions\nlack of\nsecurity and\nspontaneity\nselfishness\nslow reflexes\ndissatisfaction\ndefeatism\nanguish\nanxiety\nrepressed\nanger.\nbad mood\ndoing more to\nbe loved.	desequilibrio psicológico\nemociones bloqueadas\nfalta de\nseguridad y\nespontaneidad\negoísmo\nreflejos lentos\ninsatisfacción\nderrotismo\nangustia\nansiedad\nrepresión de\nla rabia.\nmal humor\nhacer más para\nser amado.	心理失衡\n情绪受阻\n缺乏安全感\n和自发性\n自私\n反应迟缓\n不满\n失败主义\n苦闷\n焦虑\n压抑愤怒\n坏脾气\n为被爱而\n过度付出。	心理的な不均衡\n感情の滞り\n安心感と\n自発性の欠如\n利己心\n反射の鈍さ\n不満\n敗北主義\n苦悩\n不安\n怒りの抑圧\n不機嫌\n愛されるために\n頑張りすぎる。
+depressão\nexcitação\npessimismo\nsuicida\nhiperemotividade\nnarcisismo,\nparanóia,\nincapacidade\namar\nmedo de rejeição e\nde fracasso\nindiferença\negoísmo\nfecho sobre si próprio\nsentimento\nda solidão.	depression\nexcitement\nsuicidal\npessimism\nhyper-emotionality\nnarcissism,\nparanoia,\ninability\nto love\nfear of rejection\nand failure\nindifference\nselfishness\nclosing in on oneself\nfeeling\nof loneliness.	depresión\nexcitación\npesimismo\nsuicida\nhiperemotividad\nnarcisismo,\nparanoia,\nincapacidad\nde amar\nmiedo al rechazo y\nal fracaso\nindiferencia\negoísmo\nencerrarse en sí mismo\nsentimiento\nde soledad.	抑郁\n兴奋\n厌世悲观\n情绪过敏\n自恋\n偏执\n无法去爱\n害怕被拒绝\n和失败\n冷漠\n自私\n封闭自我\n孤独感。	うつ\n興奮\n自殺的な悲観\n感情過多\nナルシシズム\n妄想\n愛せない\n拒絶と失敗への\n恐れ\n無関心\n利己心\n自分に閉じこもる\n孤独感。
+falta de\nabertura\npara fora,\norgulho,\nvolubilidade,\nfalta de\nflexibilidade,\ncrítica fácil\nnão objetiva,\nna sua mente\nnão sabe ouvir,\ndificuldade\nde expressão.\nfalta de\nauto confiança\nnão mostra\nquem é ele.	lack of\nopenness\nto others,\npride,\nfickleness,\nlack of\nflexibility,\nquick to criticize,\nnot objective,\nin their head\ndoes not listen,\ndifficulty\nexpressing.\nlack of\nself-confidence\ndoes not show\nwho they are.	falta de\napertura\nhacia fuera,\norgullo,\nvolubilidad,\nfalta de\nflexibilidad,\ncrítica fácil\nno objetiva,\nen su mente\nno sabe escuchar,\ndificultad\nde expresión.\nfalta de\nconfianza en sí\nno muestra\nquién es.	不够开放\n骄傲\n善变\n缺乏弹性\n轻易批评\n不客观\n活在自己脑中\n不善倾听\n表达困难\n缺乏自信\n不展现\n真实的自己。	外に開かない\n傲慢\n移り気\n柔軟性の欠如\nすぐ批判する\n客観性がない\n頭の中だけ\n人の話を聞けない\n表現が苦手\n自信のなさ\n本当の自分を\n見せない。
+confusão mental\npensamentos confusos\nconcentração e\nmemória insuficiente.\nfalta de fé\ninfluenciável,\nhesitante, perturbado\ndesilusão\nPensamentos negativos\nfotos destrutivas\nexcesso\nvive fora das\nrealidades diárias\nfanático\nciumento,\narrogante\ndesdenhoso	mental confusion\nmuddled thoughts\npoor concentration\nand memory.\nlack of faith\neasily influenced,\nhesitant, troubled\ndisillusion\nnegative thoughts\ndestructive images\nexcess\nlives outside\neveryday reality\nfanatical\njealous,\narrogant\ndisdainful	confusión mental\npensamientos confusos\nconcentración y\nmemoria insuficientes.\nfalta de fe\ninfluenciable,\nvacilante, perturbado\ndesilusión\npensamientos negativos\nimágenes destructivas\nexceso\nvive fuera de\nla realidad diaria\nfanático\ncelos,\narrogante\ndesdeñoso	思维混乱\n想法纷杂\n注意力和\n记忆力不足\n缺乏信念\n易受影响\n犹豫、不安\n幻灭\n负面想法\n破坏性画面\n过度\n脱离日常现实\n狂热\n嫉妒\n傲慢\n轻蔑	精神の混乱\nまとまらない考え\n集中力と\n記憶力の不足\n信念の欠如\n影響されやすい\n迷い、動揺\n幻滅\n否定的な考え\n破壊的なイメージ\n過剰\n日常の現実から\n離れて生きる\n狂信\n嫉妬\n傲慢\n軽蔑
+estado deprimido\nomissões frequentes\nconfusão mental,\na impressão de\nnão ser amado,\nperseguição\nperda de memória\nalucinações\nFalta de concentração\ncontador de histórias,\nsó acredita no que ele vê\nesquizofrênico,\nrecusa em evoluir,\nrejeição do silêncio,\ne meditação\nincapaz de acreditar em\nsi.	depressed state\nfrequent omissions\nmental confusion,\nthe feeling of\nnot being loved,\npersecution\nmemory loss\nhallucinations\nlack of concentration\nstoryteller,\nonly believes what they see\nschizophrenic,\nrefusal to evolve,\nrejection of silence\nand meditation\nunable to believe\nin oneself.	estado deprimido\nomisiones frecuentes\nconfusión mental,\nla impresión de\nno ser amado,\npersecución\npérdida de memoria\nalucinaciones\nfalta de concentración\ncuentista,\nsolo cree en lo que ve\nesquizofrénico,\nnegarse a evolucionar,\nrechazo del silencio\ny la meditación\nincapaz de creer\nen sí mismo.	情绪低落\n经常疏漏\n思维混乱\n觉得不被爱\n被迫害感\n记忆减退\n幻觉\n注意力不集中\n爱编故事\n只相信亲眼所见\n精神分裂\n拒绝成长\n排斥静默\n与冥想\n无法相信自己。	落ち込んだ状態\nたびたびの抜け落ち\n精神の混乱\n愛されていない\nという感覚\n被害意識\n記憶の喪失\n幻覚\n集中力の欠如\n作り話をする\n見たものしか信じない\n統合失調\n成長を拒む\n沈黙と瞑想を\n拒む\n自分を信じられない。
+Códigos Grabovoi	Grabovoi Codes	Códigos Grabovoi	格拉博沃伊数字码	グラボヴォイ・コード
+Sequências numéricas de Grabovoi.	Grabovoi number sequences.	Secuencias numéricas de Grabovoi.	格拉博沃伊数字序列。	グラボヴォイの数列。
+consciência elevada\n519 377898 997	higher consciousness\n519 377898 997	conciencia elevada\n519 377898 997	提升意识\n519 377898 997	高い意識\n519 377898 997
+rejuvenecer\n2145432	rejuvenate\n2145432	rejuvenecer\n2145432	回春\n2145432	若返り\n2145432
+amenizar vício em nicotina\n1414551	ease nicotine addiction\n1414551	aliviar la adicción a la nicotina\n1414551	缓解尼古丁成瘾\n1414551	ニコチン依存を和らげる\n1414551
+proteção\n9187756981818	protection\n9187756981818	protección\n9187756981818	保护\n9187756981818	守り\n9187756981818
+relacionamento\n528147 81814181	relationship\n528147 81814181	relación\n528147 81814181	感情关系\n528147 81814181	人間関係\n528147 81814181
+proteção divina\n888	divine protection\n888	protección divina\n888	神圣保护\n888	神の守り\n888
+materialização dos objetivos\n889	manifesting goals\n889	materialización de los objetivos\n889	实现目标\n889	目標の実現\n889
+sorte no jogo\n817219738	luck in games\n817219738	suerte en el juego\n817219738	博彩好运\n817219738	勝負運\n817219738
+livre-se da inveja\n398	free yourself from envy\n398	líbrate de la envidia\n398	摆脱嫉妒\n398	ねたみから自由に\n398
+milagres acontecem\n777	miracles happen\n777	los milagros suceden\n777	奇迹发生\n777	奇跡は起こる\n777
+saúde plena\n1814321	full health\n1814321	salud plena\n1814321	全面健康\n1814321	完全な健康\n1814321
+desenvolvimento pessoal\n138	personal growth\n138	desarrollo personal\n138	个人成长\n138	自己成長\n138
+abundância financeira\n318798	financial abundance\n318798	abundancia económica\n318798	财务丰盛\n318798	金銭的な豊かさ\n318798
+tudo ficará 100%\n9181785	everything will be 100%\n9181785	todo estará al 100%\n9181785	一切都会圆满\n9181785	すべてうまくいく\n9181785
+autocura do corpo\n9187948181	body self-healing\n9187948181	autocuración del cuerpo\n9187948181	身体自愈\n9187948181	体の自己治癒\n9187948181
+amor\n888 412 1289018	love\n888 412 1289018	amor\n888 412 1289018	爱\n888 412 1289018	愛\n888 412 1289018
+saúde\n1891014	health\n1891014	salud\n1891014	健康\n1891014	健康\n1891014
+ganho de dinheiro inesperado\n520	unexpected money\n520	dinero inesperado\n520	意外之财\n520	思いがけないお金\n520
+combate ao alcoolismo\n14843292	overcoming alcoholism\n14843292	combatir el alcoholismo\n14843292	戒除酗酒\n14843292	飲酒癖の克服\n14843292
+harmonizar o presente\n71042	harmonize the present\n71042	armonizar el presente\n71042	调和当下\n71042	今を調和させる\n71042
+paz\n1001105010	peace\n1001105010	paz\n1001105010	平和\n1001105010	平和\n1001105010
+tudo é possível\n519 7148	everything is possible\n519 7148	todo es posible\n519 7148	一切皆有可能\n519 7148	すべては可能\n519 7148
+emagrecer\n4812412	lose weight\n4812412	adelgazar\n4812412	减重\n4812412	やせる\n4812412
+combater depressão\n519514 319891	overcoming depression\n519514 319891	combatir la depresión\n519514 319891	对抗抑郁\n519514 319891	うつの克服\n519514 319891
+autoestima\n4818951749814	self-esteem\n4818951749814	autoestima\n4818951749814	自尊\n4818951749814	自己肯定感\n4818951749814
+solução imediata\n741	immediate solution\n741	solución inmediata\n741	立即解决\n741	すぐの解決\n741
+emprego\n318514517618	employment\n318514517618	empleo\n318514517618	工作\n318514517618	仕事\n318514517618
+prosperidade\n71427321893	prosperity\n71427321893	prosperidad\n71427321893	繁荣\n71427321893	繁栄\n71427321893
+Códigos Grabovoï	Grabovoi Codes	Códigos Grabovoi	格拉博沃伊数字码	グラボヴォイ・コード
+Missão de vida	Life purpose	Misión de vida	人生使命	人生の使命
+Perguntas para refletir sobre a missão de vida.	Questions to reflect on your life purpose.	Preguntas para reflexionar sobre la misión de vida.	思考人生使命的问题。	人生の使命を考えるための問い。
+O que eu gosto de fazer?	What do I like to do?	¿Qué me gusta hacer?	我喜欢做什么？	何をするのが好き？
+Quais minhas habilidades?	What are my skills?	¿Cuáles son mis habilidades?	我有哪些技能？	私の技能は？
+Quais minhas qualidades?	What are my qualities?	¿Cuáles son mis cualidades?	我有哪些优点？	私の長所は？
+O que valorizo num trabalho?	What do I value in a job?	¿Qué valoro en un trabajo?	我看重工作的什么？	仕事で何を大切にする？
+Quais áreas me interessam?	Which fields interest me?	¿Qué áreas me interesan?	我对哪些领域感兴趣？	どの分野に興味がある？
+Que matérias mais gosto?	Which subjects do I like most?	¿Qué materias me gustan más?	我最喜欢哪些科目？	どの科目が好き？
+Que disciplinas tenho mais facilidade?	Which subjects come easiest to me?	¿En qué asignaturas tengo más facilidad?	哪些科目我学得最轻松？	どの科目が得意？
+Que profissões combinam comigo?	Which professions suit me?	¿Qué profesiones van conmigo?	哪些职业适合我？	どんな職業が合う？
+Que profissão faz feliz?	Which profession makes me happy?	¿Qué profesión me hace feliz?	什么职业让我快乐？	どんな職業で幸せになれる？
+O que faço e/ou aprendo com facilidade?	What do I do and/or learn easily?	¿Qué hago y/o aprendo con facilidad?	我做什么、学什么很轻松？	楽にできること・覚えられることは？
+Em que disciplinas era melhor na escola?	Which subjects was I best at in school?	¿En qué asignaturas era mejor en la escuela?	上学时我哪些科目最好？	学校で得意だった科目は？
+Em que esporte me destaco?	Which sport do I excel at?	¿En qué deporte destaco?	我擅长哪项运动？	どのスポーツが得意？
+Toco instrumentos musicais com facilidade?	Do I play musical instruments easily?	¿Toco instrumentos musicales con facilidad?	我能轻松演奏乐器吗？	楽器を楽に弾ける？
+Escrevo poesia, contos?	Do I write poetry, stories?	¿Escribo poesía, cuentos?	我写诗或故事吗？	詩や物語を書く？
+Pinto com aquarela?	Do I paint with watercolor?	¿Pinto con acuarela?	我画水彩吗？	水彩画を描く？
+Falo bem em público?	Do I speak well in public?	¿Hablo bien en público?	我擅长公开演讲吗？	人前でうまく話せる？
+Do que eu gosto?	What do I like?	¿Qué me gusta?	我喜欢什么？	何が好き？
+O que os outros valorizam em mim?	What do others value in me?	¿Qué valoran los demás en mí?	别人看重我的什么？	人は私の何を評価している？
+Quais são os meus dons?	What are my gifts?	¿Cuáles son mis dones?	我有哪些天赋？	私の才能は？
+Que causas me interessam?	Which causes interest me?	¿Qué causas me interesan?	我关心哪些公益事业？	どんな社会活動に関心がある？
+O que me motivaria ao trabalho voluntário?	What would motivate me to volunteer?	¿Qué me motivaría a hacer voluntariado?	什么会激励我做志愿者？	何がボランティアの動機になる？
+Com qual caridade ou causa, trabalharia?	Which charity or cause would I work for?	¿Con qué obra benéfica o causa trabajaría?	我会为哪个慈善或公益事业工作？	どの慈善活動で働きたい？
+Como posso impactar a vida das pessoas?	How can I make a difference in people's lives?	¿Cómo puedo influir en la vida de las personas?	我如何影响他人的生活？	人の人生にどう良い影響を与えられる？
+Me conecto com idosos/\ncrianças/moradores de rua?	Do I connect with the elderly/\nchildren/homeless people?	¿Conecto con ancianos/\nniños/personas sin hogar?	我与老人/孩子/无家可归者有共鸣吗？	高齢者/子ども/路上生活者とつながれる？
+O que eu faria de graça e com todo amor?	What would I do for free, with all my love?	¿Qué haría gratis y con todo amor?	什么事我愿意无偿、全心去做？	無償で心から喜んでできることは？
+Gosto de me envolver em campanhas de doações?	Do I like taking part in donation drives?	¿Me gusta participar en campañas de donación?	我喜欢参与捐赠活动吗？	寄付活動に参加するのが好き？
+Como posso melhorar o mundo em que vivo?	How can I improve the world I live in?	¿Cómo puedo mejorar el mundo en que vivo?	我如何让所处的世界更好？	暮らす世界をどう良くできる？
+Como gosto de ajudar outras pessoas?	How do I like to help others?	¿Cómo me gusta ayudar a otras personas?	我喜欢怎样帮助别人？	どんなふうに人を助けるのが好き？
+Se pudesse mudar o mundo, o que faria?	If I could change the world, what would I do?	Si pudiera cambiar el mundo, ¿qué haría?	如果能改变世界，我会做什么？	世界を変えられるなら何をする？
+Me interesso por assuntos holísticos?	Am I interested in holistic subjects?	¿Me interesan los temas holísticos?	我对整体疗愈类话题感兴趣吗？	ホリスティックな話題に興味がある？
+Tenho intuição?	Do I have intuition?	¿Tengo intuición?	我有直觉吗？	直感がある？
+Gosto de me conectar com a natureza?	Do I like connecting with nature?	¿Me gusta conectar con la naturaleza?	我喜欢亲近自然吗？	自然とつながるのが好き？
+Gosto de me energizar com cristais?	Do I like recharging with crystals?	¿Me gusta energizarme con cristales?	我喜欢用水晶补充能量吗？	水晶でエネルギーを補うのが好き？
+Gosto de usar a energia universal como cura?	Do I like using universal energy for healing?	¿Me gusta usar la energía universal para sanar?	我喜欢用宇宙能量来疗愈吗？	宇宙のエネルギーで癒すのが好き？
+Gosto de usar cores ou aromas para me\nequilibrar?	Do I like using colors or scents to\nbalance myself?	¿Me gusta usar colores o aromas para\nequilibrarme?	我喜欢用颜色或香气来平衡自己吗？	色や香りで心身を整えるのが好き？
+Gosto de fazer massagens relaxantes nas pessoas?	Do I like giving people relaxing massages?	¿Me gusta dar masajes relajantes?	我喜欢为别人做放松按摩吗？	人にリラックスのマッサージをするのが好き？
+Tenho afinidade com oráculos e jogos de cartas?	Do I have an affinity with oracles and card readings?	¿Tengo afinidad con oráculos y cartas?	我与神谕和占卜卡有缘吗？	オラクルやカード占いに親しみがある？
+Me sinto atraída por pêndulos e gráficos?	Am I drawn to pendulums and charts?	¿Me siento atraída por péndulos y gráficos?	我被灵摆和图表吸引吗？	振り子やチャートに惹かれる？
+Gosto usar yoga e meditação para me equilibrar?	Do I like using yoga and meditation to balance myself?	¿Me gusta usar yoga y meditación para equilibrarme?	我喜欢用瑜伽和冥想来平衡自己吗？	ヨガや瞑想で心身を整えるのが好き？
+Busco curas alternativas para mim e para os outros?	Do I look for alternative healing for myself and others?	¿Busco sanaciones alternativas para mí y para los demás?	我为自己和他人寻求替代疗法吗？	自分や人のために代替療法を探す？
+Há algum lado espiritual em mim?	Is there a spiritual side to me?	¿Hay algún lado espiritual en mí?	我有灵性的一面吗？	私には霊的な面がある？
+O que faço que me dá a sensação de ser especial?	What do I do that makes me feel special?	¿Qué hago que me da la sensación de ser especial?	做什么让我觉得自己特别？	何をすると特別だと感じる？
+Possuo algum dom mediúnico?	Do I have a mediumistic gift?	¿Tengo algún don mediúmnico?	我有通灵天赋吗？	霊媒の才能がある？
+Sou conectada ao plano superior?	Am I connected to the higher plane?	¿Estoy conectada al plano superior?	我与更高层面相连吗？	高次の世界とつながっている？
+Sinto que preciso estar mais conectada com minha fé?	Do I feel I need to be more connected with my faith?	¿Siento que necesito estar más conectada con mi fe?	我觉得需要与信仰更紧密吗？	信仰ともっとつながる必要を感じる？
+Como posso ser útil à minha fé?	How can I serve my faith?	¿Cómo puedo ser útil a mi fe?	我如何为信仰尽力？	信仰のためにどう役立てる？
+Intuo soluções para problemas geralmente estou certa?	When I sense solutions to problems, am I usually right?	Cuando intuyo soluciones a problemas, ¿suelo acertar?	我凭直觉想到的解决办法通常正确吗？	直感で浮かぶ解決策はたいてい正しい？
+Tenho sonhos premonitórios?	Do I have premonitory dreams?	¿Tengo sueños premonitorios?	我会做预知梦吗？	予知夢を見る？
+Sinto meus guias espirituais próximos a mim?	Do I feel my spiritual guides close to me?	¿Siento a mis guías espirituales cerca de mí?	我感觉到灵性向导在身边吗？	守護霊を身近に感じる？
+Quais foram os meus momentos mais felizes?	What were my happiest moments?	¿Cuáles fueron mis momentos más felices?	我最快乐的时刻是什么？	一番幸せだった瞬間は？
+O que é que eu mais amo fazer?	What do I love doing most?	¿Qué es lo que más amo hacer?	我最爱做什么？	一番好きなことは？
+O que eu ainda quero aprender?	What do I still want to learn?	¿Qué quiero aprender todavía?	我还想学什么？	これから何を学びたい？
+O que é mais importante na minha vida?	What matters most in my life?	¿Qué es lo más importante en mi vida?	我生命中最重要的是什么？	人生で一番大切なものは？
+O que admiro nas pessoas?	What do I admire in people?	¿Qué admiro en las personas?	我欣赏别人的什么？	人のどんなところを尊敬する？
+Do que tenho orgulho em mim?	What am I proud of in myself?	¿De qué me enorgullezco de mí?	我为自己的什么感到骄傲？	自分の何を誇りに思う？
+O que me emociona?	What moves me?	¿Qué me emociona?	什么让我感动？	何に心を動かされる？
+O que faz as pessoas serem gratas a mim?	What makes people grateful to me?	¿Qué hace que las personas me estén agradecidas?	别人因为什么感谢我？	人は私の何に感謝している？
+Qual minha seção favorita numa livraria?	What is my favorite section in a bookstore?	¿Cuál es mi sección favorita en una librería?	我在书店最喜欢哪个区？	本屋で好きなコーナーは？
+O que desperta sua curiosidade?	What sparks your curiosity?	¿Qué despierta tu curiosidad?	什么激发你的好奇心？	何に好奇心をかき立てられる？
+Perguntas direcionadoras em busca da missão de vida:	Guiding questions in search of your life purpose:	Preguntas orientadoras en busca de la misión de vida:	寻找人生使命的引导问题：	人生の使命を探る手がかりの問い：
+Profissão	Profession	Profesión	职业	職業
+Talento	Talent	Talento	天赋	才能
+Trabalho voluntário	Volunteer work	Voluntariado	志愿工作	ボランティア
+Trabalho holístico	Holistic work	Trabajo holístico	整体疗愈工作	ホリスティックな仕事
+Trabalho espiritual	Spiritual work	Trabajo espiritual	灵性工作	霊的な仕事
+Outras buscas	Other pursuits	Otras búsquedas	其他探索	その他の探求
+Em que área posso me conectar à minha missão de vida?	In which area can I connect with my life purpose?	¿En qué área puedo conectar con mi misión de vida?	我能在哪个领域连接人生使命？	どの分野で人生の使命とつながれる？
+Cristais	Crystals	Cristales	水晶	水晶
+Formas e tipos de cristais.	Crystal shapes and types.	Formas y tipos de cristales.	水晶的形状与种类。	水晶の形と種類。
+Pontas	Points	Puntas	单尖	ポイント
+Drusas	Clusters	Drusas	晶簇	クラスター
+Roladas	Tumbled	Rodadas	滚石	タンブル
+Brutas	Raw	En bruto	原石	原石
+Amuleto\nPingente	Amulet\nPendant	Amuleto\nColgante	护身符\n吊坠	お守り\nペンダント
+Esferas	Spheres	Esferas	球	丸玉
+Orgonite	Orgonite	Orgonita	奥根石	オルゴナイト
+Joias	Jewelry	Joyas	首饰	ジュエリー
+Turmalina Negra	Black Tourmaline	Turmalina Negra	黑碧玺	ブラックトルマリン
+Turmalina Rosa	Pink Tourmaline	Turmalina Rosa	粉碧玺	ピンクトルマリン
+Ametista	Amethyst	Amatista	紫水晶	アメジスト
+Citrino	Citrine	Citrino	黄水晶	シトリン
+Pirita	Pyrite	Pirita	黄铁矿	パイライト
+Quartzo de\nCristal/Transparente	Clear\nQuartz	Cuarzo\nCristal/Transparente	白水晶/\n透明石英	水晶/\nクリアクォーツ
+Quartzo Branco\nLeitoso	Milky White\nQuartz	Cuarzo Blanco\nLechoso	乳白\n石英	ミルキー\nクォーツ
+Quartzo Rosa	Rose Quartz	Cuarzo Rosa	粉晶	ローズクォーツ
+Quartzo Verde	Green Quartz	Cuarzo Verde	绿石英	グリーンクォーツ
+Quartzo Azul	Blue Quartz	Cuarzo Azul	蓝石英	ブルークォーツ
+Quartzo Fumê	Smoky Quartz	Cuarzo Ahumado	茶晶	スモーキークォーツ
+Pedra da Lua	Moonstone	Piedra de Luna	月光石	ムーンストーン
+Pedra do Sol	Sunstone	Piedra del Sol	太阳石	サンストーン
+Obsidiana	Obsidian	Obsidiana	黑曜石	オブシディアン
+Ônix	Onyx	Ónix	缟玛瑙	オニキス
+Opala	Opal	Ópalo	欧泊	オパール
+Olho de Tigre	Tiger's Eye	Ojo de Tigre	虎眼石	タイガーアイ
+Amazonita	Amazonite	Amazonita	天河石	アマゾナイト
+Água Marinha	Aquamarine	Aguamarina	海蓝宝	アクアマリン
+Cianita Azul	Blue Kyanite	Cianita Azul	蓝晶石	ブルーカイヤナイト
+Fluorita	Fluorite	Fluorita	萤石	フローライト
+Lápis Lazúli	Lapis Lazuli	Lapislázuli	青金石	ラピスラズリ
+Malaquita	Malachite	Malaquita	孔雀石	マラカイト
+Moldavita	Moldavite	Moldavita	捷克陨石	モルダバイト
+Ágata	Agate	Ágata	玛瑙	アゲート
+Calcita Amarela	Yellow Calcite	Calcita Amarilla	黄方解石	イエローカルサイト
+Calcita Laranja	Orange Calcite	Calcita Naranja	橙方解石	オレンジカルサイト
+Calcita Verde	Green Calcite	Calcita Verde	绿方解石	グリーンカルサイト
+Hematita	Hematite	Hematita	赤铁矿	ヘマタイト
+Jaspe	Jasper	Jaspe	碧玉	ジャスパー
+Jaspe Vermelho	Red Jasper	Jaspe Rojo	红碧玉	レッドジャスパー
+Selenita	Selenite	Selenita	透石膏	セレナイト
+Kit dos 7 chakras	7 chakras kit	Kit de los 7 chakras	七脉轮套组	7チャクラセット
+Rubi	Ruby	Rubí	红宝石	ルビー
+Esmeralda	Emerald	Esmeralda	祖母绿	エメラルド
+Sodalita	Sodalite	Sodalita	方钠石	ソーダライト
+Granada	Garnet	Granate	石榴石	ガーネット
+Outros	Others	Otros	其他	その他
+-- -- -- CRISTAIS -- -- --	-- -- -- CRYSTALS -- -- --	-- -- -- CRISTALES -- -- --	— — — 水晶 — — —	— — — 水晶 — — —
+O consultado necessita fazer uso de algum cristal dentro ou fora da terapia?	Does the person need to use any crystal, in or outside therapy?	¿La persona consultada necesita usar algún cristal dentro o fuera de la terapia?	求询者在疗程内外需要使用某种水晶吗？	相談者はセッションの内外で水晶を使う必要がある？
+Se sim, qual e de que forma...	If so, which one and in what form...	Si es así, cuál y de qué forma...	如果需要，是哪一种、以何种形式……	必要なら、どれをどんな形で……
+Localização	Location	Ubicación	位置	所在
+Direção, distância, lugar e estado.	Direction, distance, place and state.	Dirección, distancia, lugar y estado.	方向、距离、地点和状态。	方角、距離、場所、状態。
+Direita	Right	Derecha	右	右
+Baixo	Down	Abajo	下	下
+Esquerda	Left	Izquierda	左	左
+Cima	Up	Arriba	上	上
+Alto	High	Alto	高	高
+Urgente	Urgent	Urgente	紧急	緊急
+Médio	Medium	Medio	中	中
+Morto	Dead	Muerto	死亡	死亡
+Furto	Theft	Hurto	盗窃	盗難
+Cárcere	Captivity	Cautiverio	拘禁	監禁
+Estável	Stable	Estable	稳定	安定
+Enfermo	Sick	Enfermo	生病	病気
+Preso	Trapped	Atrapado	被困	閉じ込め
+Vivo	Alive	Vivo	活着	生存
+Confuso	Confused	Confundido	困惑	混乱
+Estressado	Stressed	Estresado	紧张	ストレス
+Ansioso	Anxious	Ansioso	焦虑	不安
+Triste	Sad	Triste	难过	悲しい
+Culpado	Guilty	Culpable	内疚	罪悪感
+Solitário	Lonely	Solitario	孤单	孤独
+Otimista	Hopeful	Optimista	乐观	前向き
+Satisfeito	Content	Satisfecho	满足	満足
+Casa	Home	Casa	家	家
+Conhecido	Acquaintance	Conocido	熟人	知人
+Cemitério	Cemetery	Cementerio	墓地	墓地
+Polícia	Police	Policía	警察	警察
+Bar	Bar	Bar	酒吧	バー
+Rua	Street	Calle	街上	路上
+Praça	Square	Plaza	广场	広場
+Abrigo	Shelter	Refugio	收容所	避難所
+Igreja	Church	Iglesia	教堂	教会
+Hospital	Hospital	Hospital	医院	病院
+7 - 10 Km	7 - 10 km	7 - 10 km	7 - 10 公里	7 - 10 km
+O. Cidade	Other City	O. Ciudad	他市	他の町
+O. Bairro	Other District	O. Barrio	他区	他の地区
+O. Estado	Other State	O. Estado	他省	他の州
+O. País	Other Country	O. País	他国	他の国
+1 Km	1 km	1 km	1 公里	1 km
+2 - 3 Km	2 - 3 km	2 - 3 km	2 - 3 公里	2 - 3 km
+4 - 6 Km	4 - 6 km	4 - 6 km	4 - 6 公里	4 - 6 km
+NORTE	NORTH	NORTE	北	北
+NORDESTE	NORTHEAST	NORESTE	东北	北東
+LESTE	EAST	ESTE	东	東
+SUDESTE	SOUTHEAST	SURESTE	东南	南東
+SUL	SOUTH	SUR	南	南
+SUDOESTE	SOUTHWEST	SUROESTE	西南	南西
+OESTE	WEST	OESTE	西	西
+NOROESTE	NORTHWEST	NOROESTE	西北	北西
+Gráficos radiônicos	Radionic charts	Gráficos radiónicos	放射电子图	ラジオニクス図形
+Para escolher um gráfico radiônico.	To choose a radionic chart.	Para elegir un gráfico radiónico.	用于选择一个放射电子图。	ラジオニクス図形を選ぶために。
+labi. chartres	Chartres lab.	lab. Chartres	沙特尔迷宫	シャルトルの迷宮
+lab. amiens	Amiens lab.	lab. Amiens	亚眠迷宫	アミアンの迷宮
+losango solar	solar diamond	rombo solar	太阳菱形	太陽のひし形
+luxor	luxor	luxor	卢克索	ルクソール
+espiral cósmica	cosmic spiral	espiral cósmica	宇宙螺旋	宇宙のらせん
+magnetismo vital e cura	vital magnetism and healing	magnetismo vital y sanación	生命磁力与疗愈	生命磁気と癒し
+magnetron	magnetron	magnetrón	磁控管	マグネトロン
+ômega alfa	omega alpha	omega alfa	欧米伽阿尔法	オメガ・アルファ
+peggoty board	peggoty board	peggoty board	佩格蒂板	ペゴティボード
+pirâmide plana	flat pyramid	pirámide plana	平面金字塔	平面ピラミッド
+pirâmide tao	tao pyramid	pirámide tao	道金字塔	タオ・ピラミッド
+quadrata	quadrata	quadrata	方阵	クアドラータ
+relax sono	relax sleep	relax sueño	放松睡眠	リラックス睡眠
+SCAP	SCAP	SCAP	SCAP	SCAP
+sorte e sucesso	luck and success	suerte y éxito	好运与成功	幸運と成功
+tetragramaton	tetragrammaton	tetragrámaton	四字神名	テトラグラマトン
+tri círculo	tri circle	tri círculo	三圆	三重円
+trígono	trigon	trígono	三角形	トライン
+triturador	shredder	triturador	粉碎器	粉砕器
+turbilhão	whirlwind	torbellino	旋涡	渦
+tur. júpiter	wh. jupiter	tor. júpiter	木星旋涡	木星の渦
+tur. mercúrio	wh. mercury	tor. mercurio	水星旋涡	水星の渦
+tur. sol	wh. sun	tor. sol	太阳旋涡	太陽の渦
+tur. vênus	wh. venus	tor. venus	金星旋涡	金星の渦
+tur. saturno	wh. saturn	tor. saturno	土星旋涡	土星の渦
+tur. prosperador	wh. prosperity	tor. prosperador	繁荣旋涡	繁栄の渦
+vesica piscis	vesica piscis	vesica piscis	鱼形光轮	ヴェシカ・パイシス
+yoshua	yoshua	yoshua	约书亚	ヨシュア
+SOS saúde	SOS health	SOS salud	健康急救	SOS 健康
+devadatta	devadatta	devadatta	提婆达多	デーヴァダッタ
+energizador G	G energizer	energizador G	G 能量器	G エナジャイザー
+shin	shin	shin	希恩	シン
+quadrado mágico	magic square	cuadrado mágico	幻方	魔方陣
+fiat lux	fiat lux	fiat lux	要有光	フィアット・ルクス
+ativação de força	power activation	activación de fuerza	力量激活	力の活性化
+7 círculos	7 circles	7 círculos	七圆	7つの円
+9 círculos	9 circles	9 círculos	九圆	9つの円
+alta vitalidade	high vitality	alta vitalidad	高活力	高い活力
+amplificador	amplifier	amplificador	放大器	増幅器
+antahkarana	antahkarana	antahkarana	安塔卡拉纳	アンタカラナ
+anti depressão	anti depression	anti depresión	抗抑郁	抗うつ
+anti dor	anti pain	anti dolor	止痛	痛み止め
+anti magia	anti magic	anti magia	反魔法	魔除け
+bagua	bagua	bagua	八卦	八卦
+compensador midtron	midtron compensator	compensador midtron	米德特龙补偿器	ミッドトロン補償器
+cosmos 2000	cosmos 2000	cosmos 2000	宇宙 2000	コスモス 2000
+cruz ansata	ankh cross	cruz ansada	安卡十字	アンク十字
+cruz atlante	atlantean cross	cruz atlante	亚特兰蒂斯十字	アトランティス十字
+cruz cósmica	cosmic cross	cruz cósmica	宇宙十字	宇宙十字
+cruz São Mauro	Saint Maurus cross	cruz San Mauro	圣莫鲁斯十字	聖マウルス十字
+cura por frutas	fruit healing	sanación con frutas	水果疗愈	果物の癒し
+decágono	decagon	decágono	十边形	十角形
+decágono duplo	double decagon	decágono doble	双十边形	二重十角形
+desembaraçador	untangler	desenredador	解结器	もつれほどき
+des. relacionamento	unt. relationship	des. relación	解结·关系	ほどき・関係
+des. material	unt. material	des. material	解结·物质	ほどき・物質
+desimpregnador	decontaminator	desimpregnador	净化器	浄化器
+diafragma	diaphragm	diafragma	光圈	絞り
+energia divina	divine energy	energía divina	神圣能量	神のエネルギー
+figura humana	human figure	figura humana	人形	人型
+harmonia	harmony	armonía	和谐	調和
+hexágono	hexagon	hexágono	六边形	六角形
+hexagrama	hexagram	hexagrama	六芒星	六芒星
+hrim	hrim	hrim	赫利姆	フリーム
+justiça divina	divine justice	justicia divina	神圣正义	神の正義
+IAVÊ	YAHWEH	YAVÉ	雅威	ヤハウェ
+keiti	keiti	keiti	凯蒂	ケイティ
+klim	klim	klim	克利姆	クリーム
+krim	krim	krim	克里姆	クリム

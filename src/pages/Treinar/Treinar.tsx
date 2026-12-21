@@ -1,11 +1,13 @@
-import { useState } from 'react'
+import { useMemo, useState } from 'react'
 import Alvo from '../../components/Alvo/Alvo'
 import BarraDeProgresso from '../../components/BarraDeProgresso/BarraDeProgresso'
 import ConteudoDoPasso from '../../components/ConteudoDoPasso/ConteudoDoPasso'
 import EscolhaDeMovimento from '../../components/EscolhaDeMovimento/EscolhaDeMovimento'
 import { treino } from '../../content/treino'
 import { movimentosDoInstrumento, nomesDosMovimentos, type Movimento } from '../../lib/instrumentos'
+import { formatarData, useIdioma } from '../../lib/idioma'
 import { useTelaAcesa } from '../../lib/telaAcesa'
+import { traduzirTextos } from '../../lib/traducao'
 import {
   avaliar,
   historicoDeTreinos,
@@ -17,7 +19,7 @@ import {
   type Resposta,
 } from '../../lib/treino'
 
-const { instrumento, titulo, calibracao: textos, pratica } = treino
+const { instrumento } = treino
 const movimentos = movimentosDoInstrumento[instrumento]
 const opcoesDaPratica: Movimento[] = [...movimentos, 'nenhum']
 
@@ -32,19 +34,13 @@ type Etapa =
   | 'praticar'
   | 'resultado'
 
-function formatarData(iso: string) {
-  return new Date(iso).toLocaleDateString('pt-BR', { day: 'numeric', month: 'long', year: 'numeric' })
-}
-
-function nome(m: Movimento) {
-  return nomesDosMovimentos[m].toLowerCase()
-}
-
-function palavra(r: Resposta) {
-  return r === 'sim' ? 'sim' : 'não'
-}
-
 export default function Treinar() {
+  const { t, locale } = useIdioma()
+  const conteudo = useMemo(() => traduzirTextos(treino, t), [t])
+  const { titulo, calibracao: textos, pratica } = conteudo
+  const nome = (m: Movimento) => t(nomesDosMovimentos[m]).toLowerCase()
+  const palavra = (r: Resposta) => (r === 'sim' ? t('sim') : t('não'))
+  const data = (iso: string) => formatarData(iso, locale)
   const [etapa, setEtapa] = useState<Etapa>('preparo')
   const [calibracao, setCalibracao] = useState<Calibracao | null>(() => lerCalibracao(instrumento))
   const [sim, setSim] = useState<Movimento | null>(null)
@@ -92,36 +88,40 @@ export default function Treinar() {
       return (
         <section className="treino">
           <h1>{titulo}</h1>
-          <h2>{treino.preparo.titulo}</h2>
-          <ConteudoDoPasso blocos={treino.preparo.blocos} />
+          <h2>{conteudo.preparo.titulo}</h2>
+          <ConteudoDoPasso blocos={conteudo.preparo.blocos} />
           <Alvo />
           {calibracao && (
             <p className="nota">
-              Sua convenção: sim é {nome(calibracao.sim)}, não é {nome(calibracao.nao)}.
+              {t('Sua convenção: sim é {sim}, não é {nao}.', { sim: nome(calibracao.sim), nao: nome(calibracao.nao) })}
             </p>
           )}
           {ultimo && (
             <p className="nota">
-              Último treino: {ultimo.acertos} de {ultimo.total} em {formatarData(ultimo.feitoEm)}.
+              {t('Último treino: {acertos} de {total} em {data}.', {
+                acertos: ultimo.acertos,
+                total: ultimo.total,
+                data: data(ultimo.feitoEm),
+              })}
             </p>
           )}
           <div className="botoes">
             {calibracao ? (
               <>
                 <button type="button" className="botao secundario" onClick={calibrar}>
-                  Calibrar de novo
+                  {t('Calibrar de novo')}
                 </button>
                 <button type="button" className="botao primario" onClick={praticar}>
-                  Praticar
+                  {t('Praticar')}
                 </button>
               </>
             ) : (
               <button type="button" className="botao primario" onClick={calibrar}>
-                Começar
+                {t('Começar')}
               </button>
             )}
           </div>
-          <p className="fonte">{treino.fonte}</p>
+          <p className="fonte">{conteudo.fonte}</p>
         </section>
       )
 
@@ -146,7 +146,7 @@ export default function Treinar() {
           />
           <div className="botoes">
             <button type="button" className="botao secundario" onClick={() => setEtapa(ehSim ? 'preparo' : 'calibrar-sim')}>
-              Voltar
+              {t('Voltar')}
             </button>
           </div>
         </section>
@@ -163,21 +163,23 @@ export default function Treinar() {
           <h2>{textos.verificar.titulo}</h2>
           {escolhido && (
             <p className="nota">
-              Você marcou {nome(escolhido)} para o {ehSim ? 'sim' : 'não'}.
+              {t(ehSim ? 'Você marcou {movimento} para o sim.' : 'Você marcou {movimento} para o não.', {
+                movimento: nome(escolhido),
+              })}
             </p>
           )}
           <p>{textos.verificar.texto}</p>
           <Alvo />
           <div className="botoes">
             <button type="button" className="botao secundario" onClick={() => setEtapa('mudou')}>
-              Mudou
+              {t('Mudou')}
             </button>
             <button
               type="button"
               className="botao primario"
               onClick={() => (ehSim ? setEtapa('calibrar-nao') : confirmarNao())}
             >
-              Sim, se repetiu
+              {t('Sim, se repetiu')}
             </button>
           </div>
         </section>
@@ -191,10 +193,10 @@ export default function Treinar() {
           <p>{textos.mudou}</p>
           <div className="botoes">
             <button type="button" className="botao secundario" onClick={() => setEtapa('preparo')}>
-              Voltar ao início
+              {t('Voltar ao início')}
             </button>
             <button type="button" className="botao primario" onClick={calibrar}>
-              Tentar de novo
+              {t('Tentar de novo')}
             </button>
           </div>
         </section>
@@ -207,16 +209,16 @@ export default function Treinar() {
           <h2>{textos.convencao.titulo}</h2>
           {calibracao && (
             <p className="placar">
-              Sim é <strong>{nome(calibracao.sim)}</strong>. Não é <strong>{nome(calibracao.nao)}</strong>.
+              {t('Sim é {sim}. Não é {nao}.', { sim: nome(calibracao.sim), nao: nome(calibracao.nao) })}
             </p>
           )}
           <p>{textos.convencao.texto}</p>
           <div className="botoes">
             <button type="button" className="botao secundario" onClick={() => setEtapa('preparo')}>
-              Voltar ao início
+              {t('Voltar ao início')}
             </button>
             <button type="button" className="botao primario" onClick={praticar}>
-              Praticar
+              {t('Praticar')}
             </button>
           </div>
         </section>
@@ -241,24 +243,27 @@ export default function Treinar() {
       return (
         <section className="treino">
           <h1>{titulo}</h1>
-          <h2>{treino.resultado.titulo}</h2>
+          <h2>{conteudo.resultado.titulo}</h2>
           {resultado && (
             <>
               <p className="placar">
-                Você acertou <strong>{resultado.acertos}</strong> de {resultado.total}.
+                {t('Você acertou {acertos} de {total}.', { acertos: resultado.acertos, total: resultado.total })}
               </p>
               <p>
                 {resultado.acertos === resultado.total
-                  ? treino.resultado.todasCertas
-                  : treino.resultado.algumasErradas}
+                  ? conteudo.resultado.todasCertas
+                  : conteudo.resultado.algumasErradas}
               </p>
               <ol className="lista-resultado">
                 {resultado.itens.map((item, i) => (
                   <li key={i} className={item.acertou ? 'acertou' : 'errou'}>
                     <span className="lista-resultado-pergunta">
-                      Pedido: {palavra(item.esperada)} ({nome(item.movimentoEsperado)})
+                      {t('Pedido: {resposta} ({movimento})', {
+                        resposta: palavra(item.esperada),
+                        movimento: nome(item.movimentoEsperado),
+                      })}
                     </span>
-                    <span className="nota">Você viu: {nome(item.movimentoVisto)}.</span>
+                    <span className="nota">{t('Você viu: {movimento}.', { movimento: nome(item.movimentoVisto) })}</span>
                   </li>
                 ))}
               </ol>
@@ -266,10 +271,10 @@ export default function Treinar() {
           )}
           <div className="botoes">
             <button type="button" className="botao secundario" onClick={() => setEtapa('preparo')}>
-              Voltar ao início
+              {t('Voltar ao início')}
             </button>
             <button type="button" className="botao primario" onClick={praticar}>
-              Praticar de novo
+              {t('Praticar de novo')}
             </button>
           </div>
         </section>

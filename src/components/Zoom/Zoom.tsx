@@ -1,4 +1,5 @@
 import { useEffect, useRef, useState, type PointerEvent, type ReactNode } from 'react'
+import { useIdioma } from '../../lib/idioma'
 import {
   VISTA_INTEIRA,
   ampliada,
@@ -26,6 +27,7 @@ type Gesto =
  * um dedo arrasta; a pinça aproxima ou afasta até voltar ao gráfico inteiro. O gráfico nunca gira.
  */
 export default function Zoom({ children }: { children: ReactNode }) {
+  const { t } = useIdioma()
   const area = useRef<HTMLDivElement>(null)
   const [vista, setVista] = useState<Vista>(VISTA_INTEIRA)
   const [animar, setAnimar] = useState(false)
@@ -142,7 +144,7 @@ export default function Zoom({ children }: { children: ReactNode }) {
       </div>
       {ampliada(vista) && (
         <button type="button" className="botao-discreto zoom-voltar" onClick={() => mudar(VISTA_INTEIRA, true)}>
-          Ver inteiro
+          {t('Ver inteiro')}
         </button>
       )}
     </div>

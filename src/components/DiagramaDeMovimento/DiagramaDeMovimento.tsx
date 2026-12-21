@@ -1,4 +1,5 @@
 import { useId } from 'react'
+import { useIdioma } from '../../lib/idioma'
 import { nomesDosMovimentos, type Movimento } from '../../lib/instrumentos'
 
 // Diagrama grande do movimento que o pêndulo deve reproduzir, seguindo a seta.
@@ -12,11 +13,17 @@ const CX = 120
 const CY = 100
 
 export default function DiagramaDeMovimento({ movimento }: { movimento: MovimentoDoDiagrama }) {
+  const { t } = useIdioma()
   const seta = useId()
   const pontas = { markerStart: `url(#${seta})`, markerEnd: `url(#${seta})` }
 
   return (
-    <svg className="diagrama" viewBox="0 0 240 200" role="img" aria-label={`Movimento ${nomesDosMovimentos[movimento].toLowerCase()}`}>
+    <svg
+      className="diagrama"
+      viewBox="0 0 240 200"
+      role="img"
+      aria-label={t('Movimento {nome}', { nome: t(nomesDosMovimentos[movimento]).toLowerCase() })}
+    >
       <defs>
         <marker
           id={seta}

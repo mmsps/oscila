@@ -26,7 +26,11 @@ export type Fatia = { d: string; cor: string }
 const arred = (n: number) => Math.round(n * 10) / 10
 
 // Largura aproximada de um texto, em proporção ao tamanho da fonte.
-export const larguraDoTexto = (texto: string, tamanho: number) => texto.length * tamanho * 0.6
+// Tamanho de um texto em "letras latinas": as letras chinesas e japonesas ocupam um quadrado, quase o dobro.
+const LARGA = /[\u2e80-\u9fff\uac00-\ud7af\uf900-\ufaff\uff00-\uffef]/
+export const letras = (texto: string) => [...texto].reduce((n, c) => n + (LARGA.test(c) ? 1.7 : 1), 0)
+
+export const larguraDoTexto = (texto: string, tamanho: number) => letras(texto) * tamanho * 0.6
 
 export const textoDoSetor = (s: Setor) => (typeof s === 'string' ? s : s.texto)
 const corDoSetor = (s: Setor) => (typeof s === 'string' ? undefined : s.cor)
@@ -46,7 +50,7 @@ export function corEscura(hex: string) {
 // Espessura padrão de um anel: anéis com textos mais longos ganham mais espaço.
 function pesoDoAnel(anel: Anel) {
   if (anel.espessura) return anel.espessura
-  const maisLongo = Math.max(...anel.setores.map((s) => textoDoSetor(s).length))
+  const maisLongo = Math.max(...anel.setores.map((s) => letras(textoDoSetor(s))))
   return Math.min(3, Math.max(0.6, maisLongo / 6))
 }
 
@@ -88,7 +92,7 @@ export function desenharGrafico(aneis: Anel[]): {
 
     // Rótulos ao longo do arco quando cabem; senão, ao longo do raio, a partir da borda de fora.
     const textos = anel.setores.map(textoDoSetor)
-    const maisLongo = Math.max(...textos.map((t) => t.length))
+    const maisLongo = Math.max(...textos.map(letras))
     const raioArco = r0 + espessura * (aneis.length === 1 ? 0.76 : 0.5)
     const arco = passo * raioArco
     const tamanhoMaximo = Math.min(64, arco * 0.45, espessura * 0.5)

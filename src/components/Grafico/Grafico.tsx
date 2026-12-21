@@ -1,17 +1,28 @@
+import { useMemo } from 'react'
 import { ALTURA, CX, CY, LARGURA, RAIO, RAIO_CENTRO, desenharGrafico } from '../../lib/graficos'
+import { desenharCircular } from '../../lib/desenhoCircular'
+import { useIdioma } from '../../lib/idioma'
+import { traduzirTextos } from '../../lib/traducao'
 import { aneisDoGrafico, descreverGrafico, type DefinicaoDeGrafico } from '../../content/graficos'
 
 const arco = (r: number) => `M${CX - r} ${CY} A${r} ${r} 0 0 1 ${CX + r} ${CY}`
 
-export default function Grafico({ definicao }: { definicao: DefinicaoDeGrafico }) {
-  // Gráfico circular: o SVG já vem desenhado e é colocado direto na página, para poder ser salvo e impresso.
-  if (definicao.svg) {
+export default function Grafico({ definicao: original }: { definicao: DefinicaoDeGrafico }) {
+  const { t, idioma } = useIdioma()
+  const definicao = useMemo(() => traduzirTextos(original, t), [original, t])
+  // Gráfico circular: desenhado como SVG e colocado direto na página, para poder ser salvo e impresso.
+  // Em outra língua, a letra diminui onde o texto traduzido não cabe.
+  const svg = useMemo(
+    () => (definicao.circular ? desenharCircular(definicao.circular, { ajustar: idioma !== 'pt' }) : null),
+    [definicao, idioma],
+  )
+  if (svg) {
     return (
       <div
         className="grafico-svg"
         role="img"
         aria-label={`${definicao.titulo}: ${descreverGrafico(definicao)}`}
-        dangerouslySetInnerHTML={{ __html: definicao.svg }}
+        dangerouslySetInnerHTML={{ __html: svg }}
       />
     )
   }

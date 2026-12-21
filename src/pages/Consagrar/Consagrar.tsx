@@ -1,18 +1,18 @@
-import { useEffect, useRef, useState } from 'react'
+import { useEffect, useMemo, useRef, useState } from 'react'
 import { Link } from 'react-router'
 import BarraDeProgresso from '../../components/BarraDeProgresso/BarraDeProgresso'
 import ConteudoDoPasso from '../../components/ConteudoDoPasso/ConteudoDoPasso'
 import { consagracao } from '../../content/consagracao'
 import { consagracaoConcluida, registrarConsagracao } from '../../lib/consagracao'
+import { formatarData, useIdioma } from '../../lib/idioma'
+import { traduzirTextos } from '../../lib/traducao'
 
-const { instrumento, titulo, passos, conclusao } = consagracao
-const total = passos.length
-
-function formatarData(iso: string) {
-  return new Date(iso).toLocaleDateString('pt-BR', { day: 'numeric', month: 'long', year: 'numeric' })
-}
+const { instrumento } = consagracao
+const total = consagracao.passos.length
 
 export default function Consagrar() {
+  const { t, locale } = useIdioma()
+  const { titulo, passos, conclusao } = useMemo(() => traduzirTextos(consagracao, t), [t])
   // índice do passo atual; quando igual a total, mostra a conclusão
   const [indice, setIndice] = useState(0)
   const [registro, setRegistro] = useState(() => consagracaoConcluida(instrumento))
@@ -41,13 +41,15 @@ export default function Consagrar() {
           {conclusao.titulo}
         </h2>
         <p>{conclusao.texto}</p>
-        {registro && <p className="nota">Concluída em {formatarData(registro.concluidaEm)}.</p>}
+        {registro && (
+          <p className="nota">{t('Concluída em {data}.', { data: formatarData(registro.concluidaEm, locale) })}</p>
+        )}
         <div className="botoes">
           <button type="button" className="botao secundario" onClick={() => setIndice(0)}>
-            Rever os passos
+            {t('Rever os passos')}
           </button>
           <Link to="/treinar" className="botao primario">
-            Ir para o treino
+            {t('Ir para o treino')}
           </Link>
         </div>
       </section>
@@ -62,7 +64,9 @@ export default function Consagrar() {
       <h1>{titulo}</h1>
       {indice === 0 && registro && (
         <p className="nota">
-          Você concluiu a consagração em {formatarData(registro.concluidaEm)}. Pode refazer quando quiser.
+          {t('Você concluiu a consagração em {data}. Pode refazer quando quiser.', {
+            data: formatarData(registro.concluidaEm, locale),
+          })}
         </p>
       )}
       <BarraDeProgresso atual={indice + 1} total={total} />
@@ -78,10 +82,10 @@ export default function Consagrar() {
           onClick={() => setIndice(indice - 1)}
           disabled={indice === 0}
         >
-          Voltar
+          {t('Voltar')}
         </button>
         <button type="button" className="botao primario" onClick={avancar}>
-          {ultimo ? 'Concluir' : 'Próximo'}
+          {ultimo ? t('Concluir') : t('Próximo')}
         </button>
       </div>
     </section>
