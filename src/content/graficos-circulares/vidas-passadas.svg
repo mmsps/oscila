@@ -2,7 +2,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" class="grafico" viewBox="12 12 976 976" width="976" height="976" font-family="Arial, Helvetica, sans-serif">
 <title>Vidas passadas</title>
 <desc>Centro do gráfico em (500, 500). Ângulos no sentido horário a partir do topo: de 0 a 360 graus.</desc>
-<rect x="12" y="12" width="976" height="976" fill="#ffffff"/>
+<circle cx="500" cy="500" r="478" fill="#ffffff"/>
 <g fill-rule="evenodd"><path d="M92.97 265 A470 470 0 0 1 907.03 265 L859.4 292.5 A415 415 0 0 0 140.6 292.5 Z" fill="#c31daa"/>
 <path d="M907.03 265 A470 470 0 0 1 500 970 L500 915 A415 415 0 0 0 859.4 292.5 Z" fill="#78b014"/>
 <path d="M500 970 A470 470 0 0 1 92.97 265 L140.6 292.5 A415 415 0 0 0 500 915 Z" fill="#1e2a6e"/></g>

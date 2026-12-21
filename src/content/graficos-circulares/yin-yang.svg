@@ -2,7 +2,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" class="grafico" viewBox="13 13 974 974" width="974" height="974" font-family="Arial, Helvetica, sans-serif">
 <title>Yin e yang</title>
 <desc>Centro do gráfico em (500, 500). Ângulos no sentido horário a partir do topo: de 0 a 360 graus.</desc>
-<rect x="13" y="13" width="974" height="974" fill="#ffffff"/>
+<circle cx="500" cy="500" r="477" fill="#ffffff"/>
 <g fill-rule="evenodd"><path d="M500 668 A168 168 0 0 1 332 500 A168 168 0 0 1 500 332 L500 395 A105 105 0 0 0 395 500 A105 105 0 0 0 500 605 Z" fill="#000000"/>
 <path d="M953.98 370.83 A472 472 0 0 1 969.99 456.45 L743.95 477.39 A245 245 0 0 0 735.65 432.95 Z" fill="#336fb0"/>
 <path d="M969.99 456.45 A472 472 0 0 1 969.99 543.55 L743.95 522.61 A245 245 0 0 0 743.95 477.39 Z" fill="#336fb0"/>

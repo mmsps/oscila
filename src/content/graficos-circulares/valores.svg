@@ -2,7 +2,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" class="grafico" viewBox="12 12 976 976" width="976" height="976" font-family="Arial, Helvetica, sans-serif">
 <title>Valores e troca de energia</title>
 <desc>Centro do gráfico em (500, 500). Ângulos no sentido horário a partir do topo: de 0 a 360 graus.</desc>
-<rect x="12" y="12" width="976" height="976" fill="#ffffff"/>
+<circle cx="500" cy="500" r="478" fill="#ffffff"/>
 <g fill-rule="evenodd"><path d="M500 330 A170 170 0 0 1 670 500 L588 500 A88 88 0 0 0 500 412 Z" fill="#bcff1f"/>
 <path d="M670 500 A170 170 0 0 1 500 670 L500 588 A88 88 0 0 0 588 500 Z" fill="#2fe43b"/>
 <path d="M500 670 A170 170 0 0 1 330 500 L412 500 A88 88 0 0 0 500 588 Z" fill="#bcff1f"/>

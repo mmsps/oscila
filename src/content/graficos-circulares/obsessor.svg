@@ -2,7 +2,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" class="grafico" viewBox="15 15 971 960" width="971" height="960" font-family="Arial, Helvetica, sans-serif">
 <title>Tipo de obsessor, espírito ou entidade não corpórea</title>
 <desc>Centro do gráfico em (500, 500). Ângulos no sentido horário a partir do topo: de 192 a 528 graus.</desc>
-<rect x="15" y="15" width="971" height="960" fill="#ffffff"/>
+<path d="M500 500 L401.14 965.11 A475.5 475.5 0 0 1 500 24.5 A475.5 475.5 0 0 1 598.86 965.11 Z" fill="#ffffff"/>
 <g fill-rule="evenodd"><path d="M467.15 654.55 A158 158 0 0 1 500 342 A158 158 0 0 1 532.85 654.55 L510.4 548.91 A50 50 0 0 0 500 450 A50 50 0 0 0 489.6 548.91 Z" fill="#d3d3d3"/>
 <path d="M433.88 811.05 A318 318 0 0 1 500 182 A318 318 0 0 1 566.12 811.05 L548.24 726.93 A232 232 0 0 0 500 268 A232 232 0 0 0 451.76 726.93 Z" fill="#d3d3d3"/></g>
 <g fill="none" stroke="#000000" stroke-width="1.2"><path d="M450.27 494.77 L368.72 486.2"/>

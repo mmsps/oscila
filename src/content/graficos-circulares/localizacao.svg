@@ -2,7 +2,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" class="grafico" viewBox="14 14 972 972" width="972" height="972" font-family="Arial, Helvetica, sans-serif">
 <title>Localização</title>
 <desc>Centro do gráfico em (500, 500). Ângulos no sentido horário a partir do topo: de 0 a 360 graus.</desc>
-<rect x="14" y="14" width="972" height="972" fill="#ffffff"/>
+<circle cx="500" cy="500" r="476" fill="#ffffff"/>
 <g fill-rule="evenodd"><path d="M500 372 A128 128 0 0 1 610.85 564 A128 128 0 0 1 389.15 564 A128 128 0 0 1 500 372 Z M500 400 A100 100 0 0 1 586.6 550 A100 100 0 0 1 413.4 550 A100 100 0 0 1 500 400 Z" fill="#ffffa8"/>
 <path d="M500 142 A358 358 0 0 1 810.04 679 A358 358 0 0 1 189.96 679 A358 358 0 0 1 500 142 Z M500 264 A236 236 0 0 1 704.38 618 A236 236 0 0 1 295.62 618 A236 236 0 0 1 500 264 Z" fill="#ffffa8"/>
 <path d="M500 82 A418 418 0 0 1 862 709 A418 418 0 0 1 138 709 A418 418 0 0 1 500 82 Z M500 112 A388 388 0 0 1 836.02 694 A388 388 0 0 1 163.98 694 A388 388 0 0 1 500 112 Z" fill="#ffffa8"/>

@@ -265,7 +265,10 @@ function desenhar(grafico) {
     `<svg xmlns="http://www.w3.org/2000/svg" class="grafico" viewBox="${x0} ${y0} ${x1 - x0} ${y1 - y0}" width="${x1 - x0}" height="${y1 - y0}" font-family="${FONTE}">`,
     `<title>${escapar(grafico.titulo)}</title>`,
     `<desc>Centro do gráfico em (${CX}, ${CY}). Ângulos no sentido horário a partir do topo: de ${inicio} a ${fim} graus.</desc>`,
-    `<rect x="${x0}" y="${y0}" width="${x1 - x0}" height="${y1 - y0}" fill="#ffffff"/>`,
+    // Fundo branco só no formato do gráfico (círculo ou leque), sem quadrado em volta.
+    completo
+      ? `<circle cx="${CX}" cy="${CY}" r="${arred(rMax)}" fill="#ffffff"/>`
+      : `<path d="${fatia(0, rMax, inicio, fim)}" fill="#ffffff"/>`,
     `<g fill-rule="evenodd">${fundos.join('\n')}</g>`,
     `<g fill="none" stroke="${linha}" stroke-width="${larguraDaLinha}">${tracos.join('\n')}</g>`,
     `<g>${textos.join('\n')}</g>`,
