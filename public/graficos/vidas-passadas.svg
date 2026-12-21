@@ -1,0 +1,137 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="12 12 976 976" width="976" height="976" font-family="Arial, Helvetica, sans-serif">
+<title>Vidas passadas</title>
+<desc>Centro do gráfico em (500, 500). Ângulos no sentido horário a partir do topo: de 0 a 360 graus.</desc>
+<rect x="12" y="12" width="976" height="976" fill="#ffffff"/>
+<g id="fundos" fill-rule="evenodd"><path d="M92.97 265 A470 470 0 0 1 907.03 265 L859.4 292.5 A415 415 0 0 0 140.6 292.5 Z" fill="#c31daa"/>
+<path d="M907.03 265 A470 470 0 0 1 500 970 L500 915 A415 415 0 0 0 859.4 292.5 Z" fill="#78b014"/>
+<path d="M500 970 A470 470 0 0 1 92.97 265 L140.6 292.5 A415 415 0 0 0 500 915 Z" fill="#1e2a6e"/></g>
+<g id="linhas" fill="none" stroke="#000000" stroke-width="1.2"><path d="M490.8 450.85 L457.69 273.92"/>
+<path d="M509.18 450.85 L542.22 273.91"/>
+<path d="M526.31 457.48 L621.04 304.43"/>
+<path d="M539.89 469.86 L683.52 361.36"/>
+<path d="M548.09 486.31 L721.21 437.01"/>
+<path d="M549.79 504.6 L729.02 521.17"/>
+<path d="M544.76 522.28 L705.91 602.48"/>
+<path d="M533.69 536.94 L654.98 669.94"/>
+<path d="M518.07 546.62 L583.13 714.45"/>
+<path d="M500.01 550 L500.05 730"/>
+<path d="M481.95 546.63 L416.96 714.49"/>
+<path d="M466.32 536.96 L345.08 670"/>
+<path d="M455.25 522.3 L294.13 602.56"/>
+<path d="M450.21 504.62 L270.99 521.27"/>
+<path d="M451.91 486.33 L278.77 437.1"/>
+<path d="M460.09 469.88 L316.43 361.43"/>
+<path d="M473.67 457.49 L378.88 304.47"/>
+<path d="M457.69 273.92 A230 230 0 0 1 716.94 576.4 A230 230 0 0 1 325.37 649.68 A230 230 0 0 1 457.69 273.92"/>
+<path d="M490.8 450.85 A50 50 0 0 1 547.16 516.61 A50 50 0 0 1 462.04 532.54 A50 50 0 0 1 490.8 450.85"/>
+<path d="M500 270 L500 85"/>
+<path d="M537.86 273.14 L568.31 90.66"/>
+<path d="M574.68 282.46 L634.75 107.49"/>
+<path d="M609.47 297.72 L697.52 135.02"/>
+<path d="M641.27 318.5 L754.9 172.51"/>
+<path d="M669.22 344.23 L805.33 218.93"/>
+<path d="M692.55 374.2 L847.42 273.02"/>
+<path d="M710.63 407.61 L880.05 333.3"/>
+<path d="M722.96 443.54 L902.3 398.12"/>
+<path d="M729.21 481.01 L913.58 465.73"/>
+<path d="M729.21 518.99 L913.58 534.27"/>
+<path d="M722.96 556.46 L902.3 601.88"/>
+<path d="M710.63 592.39 L880.05 666.7"/>
+<path d="M692.55 625.8 L847.42 726.98"/>
+<path d="M669.22 655.77 L805.33 781.07"/>
+<path d="M641.27 681.5 L754.9 827.49"/>
+<path d="M609.47 702.28 L697.52 864.98"/>
+<path d="M574.68 717.54 L634.75 892.51"/>
+<path d="M537.86 726.86 L568.31 909.34"/>
+<path d="M500 730 L500 915"/>
+<path d="M462.14 726.86 L431.69 909.34"/>
+<path d="M425.32 717.54 L365.25 892.51"/>
+<path d="M390.53 702.28 L302.48 864.98"/>
+<path d="M358.73 681.5 L245.1 827.49"/>
+<path d="M330.78 655.77 L194.67 781.07"/>
+<path d="M307.45 625.8 L152.58 726.98"/>
+<path d="M289.37 592.39 L119.95 666.7"/>
+<path d="M277.04 556.46 L97.7 601.88"/>
+<path d="M270.79 518.99 L86.42 534.27"/>
+<path d="M270.79 481.01 L86.42 465.73"/>
+<path d="M277.04 443.54 L97.7 398.12"/>
+<path d="M289.37 407.61 L119.95 333.3"/>
+<path d="M307.45 374.2 L152.58 273.02"/>
+<path d="M330.78 344.23 L194.67 218.93"/>
+<path d="M358.73 318.5 L245.1 172.51"/>
+<path d="M390.53 297.72 L302.48 135.02"/>
+<path d="M425.32 282.46 L365.25 107.49"/>
+<path d="M462.14 273.14 L431.69 90.66"/>
+<path d="M500 85 A415 415 0 0 1 859.4 707.5 A415 415 0 0 1 140.6 707.5 A415 415 0 0 1 500 85"/>
+<path d="M500 270 A230 230 0 0 1 699.19 615 A230 230 0 0 1 300.81 615 A230 230 0 0 1 500 270"/>
+<path d="M140.6 292.5 L92.97 265"/>
+<path d="M859.4 292.5 L907.03 265"/>
+<path d="M500 915 L500 970"/>
+<path d="M92.97 265 A470 470 0 0 1 907.03 265 A470 470 0 0 1 500 970 A470 470 0 0 1 92.97 265"/>
+<path d="M140.6 292.5 A415 415 0 0 1 859.4 292.5 A415 415 0 0 1 500 915 A415 415 0 0 1 140.6 292.5"/></g>
+<g id="textos"><text x="494.01" y="284" transform="rotate(449.99 494.01 284)" text-anchor="start" font-size="17" fill="#000000">Criminoso</text>
+<text x="583.54" y="300.72" transform="rotate(-68.84 583.54 300.72)" text-anchor="end" font-size="17" fill="#000000">Voto Solidão</text>
+<text x="649.88" y="344.35" transform="rotate(-47.66 649.88 344.35)" text-anchor="end" font-size="17" fill="#000000">Voto Doença</text>
+<text x="691.63" y="400.26" transform="rotate(-26.48 691.63 400.26)" text-anchor="end" font-size="17" fill="#000000">Voto</text>
+<text x="700.35" y="417.76" transform="rotate(-26.48 700.35 417.76)" text-anchor="end" font-size="17" fill="#000000">Sofrimento</text>
+<text x="715.62" y="485.95" transform="rotate(-5.31 715.62 485.95)" text-anchor="end" font-size="17" fill="#000000">Voto Silêncio</text>
+<text x="708.81" y="555.39" transform="rotate(15.87 708.81 555.39)" text-anchor="end" font-size="17" fill="#000000">Voto</text>
+<text x="703.47" y="574.19" transform="rotate(15.87 703.47 574.19)" text-anchor="end" font-size="17" fill="#000000">Obediência</text>
+<text x="668.81" y="634.88" transform="rotate(37.05 668.81 634.88)" text-anchor="end" font-size="17" fill="#000000">Voto Pobreza</text>
+<text x="617" y="681.61" transform="rotate(58.22 617 681.61)" text-anchor="end" font-size="17" fill="#000000">Voto</text>
+<text x="600.38" y="691.9" transform="rotate(58.22 600.38 691.9)" text-anchor="end" font-size="17" fill="#000000">Castidade</text>
+<text x="533.89" y="713.41" transform="rotate(79.4 533.89 713.41)" text-anchor="end" font-size="17" fill="#000000">Magia</text>
+<text x="466.2" y="713.42" transform="rotate(280.58 466.2 713.42)" text-anchor="start" font-size="17" fill="#000000">Vícios</text>
+<text x="391.39" y="686.8" transform="rotate(301.75 391.39 686.8)" text-anchor="start" font-size="17" fill="#000000">Pactos Negros</text>
+<text x="331.24" y="634.95" transform="rotate(322.93 331.24 634.95)" text-anchor="start" font-size="17" fill="#000000">Missão</text>
+<text x="293.89" y="564.88" transform="rotate(344.11 293.89 564.88)" text-anchor="start" font-size="17" fill="#000000">Suicídios</text>
+<text x="284.37" y="486.04" transform="rotate(365.28 284.37 486.04)" text-anchor="start" font-size="17" fill="#000000">Amarrações</text>
+<text x="303.97" y="409.09" transform="rotate(386.46 303.97 409.09)" text-anchor="start" font-size="17" fill="#000000">Sacrifícios</text>
+<text x="350.05" y="344.41" transform="rotate(407.64 350.05 344.41)" text-anchor="start" font-size="17" fill="#000000">Caridade</text>
+<text x="416.38" y="300.75" transform="rotate(428.81 416.38 300.75)" text-anchor="start" font-size="17" fill="#000000">Maldição</text>
+<text x="540.44" y="100.98" transform="rotate(-85.26 540.44 100.98)" text-anchor="end" font-size="21" fill="#000000">Atlântida</text>
+<text x="605.56" y="113.07" transform="rotate(-75.79 605.56 113.07)" text-anchor="end" font-size="21" fill="#000000">Vida Planetária</text>
+<text x="667.81" y="135.73" transform="rotate(-66.32 667.81 135.73)" text-anchor="end" font-size="21" fill="#000000">Curandeiro</text>
+<text x="725.48" y="168.32" transform="rotate(-56.84 725.48 168.32)" text-anchor="end" font-size="21" fill="#000000">Ásia</text>
+<text x="777" y="209.95" transform="rotate(-47.37 777 209.95)" text-anchor="end" font-size="21" fill="#000000">Escravo/Preso</text>
+<text x="820.96" y="259.5" transform="rotate(-37.89 820.96 259.5)" text-anchor="end" font-size="21" fill="#000000">Celta</text>
+<text x="856.17" y="315.61" transform="rotate(-28.42 856.17 315.61)" text-anchor="end" font-size="21" fill="#000000">Maia</text>
+<text x="881.66" y="376.75" transform="rotate(-18.95 881.66 376.75)" text-anchor="end" font-size="21" fill="#000000">Intelectual</text>
+<text x="896.74" y="441.25" transform="rotate(-9.47 896.74 441.25)" text-anchor="end" font-size="21" fill="#000000">Fobia/Trauma</text>
+<text x="901" y="507.35" transform="rotate(0 901 507.35)" text-anchor="end" font-size="21" fill="#000000">Cavaleiro</text>
+<text x="894.32" y="573.25" transform="rotate(9.47 894.32 573.25)" text-anchor="end" font-size="21" fill="#000000">Religioso</text>
+<text x="876.89" y="637.16" transform="rotate(18.95 876.89 637.16)" text-anchor="end" font-size="21" fill="#000000">Vida Amorosa</text>
+<text x="849.17" y="697.32" transform="rotate(28.42 849.17 697.32)" text-anchor="end" font-size="21" fill="#000000">Criminoso</text>
+<text x="811.93" y="752.1" transform="rotate(37.89 811.93 752.1)" text-anchor="end" font-size="21" fill="#000000">Bruxo</text>
+<text x="766.18" y="800" transform="rotate(47.37 766.18 800)" text-anchor="end" font-size="21" fill="#000000">Idade Média</text>
+<text x="713.17" y="839.72" transform="rotate(56.84 713.17 839.72)" text-anchor="end" font-size="21" fill="#000000">Romano</text>
+<text x="654.35" y="870.18" transform="rotate(66.32 654.35 870.18)" text-anchor="end" font-size="21" fill="#000000">Sumério</text>
+<text x="591.31" y="890.53" transform="rotate(75.79 591.31 890.53)" text-anchor="end" font-size="21" fill="#000000">Primitivo</text>
+<text x="525.79" y="900.24" transform="rotate(85.26 525.79 900.24)" text-anchor="end" font-size="21" fill="#000000">Traição/Perda</text>
+<text x="474.21" y="900.24" transform="rotate(274.74 474.21 900.24)" text-anchor="start" font-size="21" fill="#000000">Relação</text>
+<text x="408.69" y="890.53" transform="rotate(284.21 408.69 890.53)" text-anchor="start" font-size="21" fill="#000000">Campo</text>
+<text x="345.65" y="870.18" transform="rotate(293.68 345.65 870.18)" text-anchor="start" font-size="21" fill="#000000">Morte Violenta</text>
+<text x="286.83" y="839.72" transform="rotate(303.16 286.83 839.72)" text-anchor="start" font-size="21" fill="#000000">Batalhas</text>
+<text x="233.82" y="800" transform="rotate(312.63 233.82 800)" text-anchor="start" font-size="21" fill="#000000">Familiar</text>
+<text x="188.07" y="752.1" transform="rotate(322.11 188.07 752.1)" text-anchor="start" font-size="21" fill="#000000">Pobreza</text>
+<text x="150.83" y="697.32" transform="rotate(331.58 150.83 697.32)" text-anchor="start" font-size="21" fill="#000000">Sacerdote</text>
+<text x="123.11" y="637.16" transform="rotate(341.05 123.11 637.16)" text-anchor="start" font-size="21" fill="#000000">Nômade</text>
+<text x="105.68" y="573.25" transform="rotate(350.53 105.68 573.25)" text-anchor="start" font-size="21" fill="#000000">Fome</text>
+<text x="99" y="507.35" transform="rotate(360 99 507.35)" text-anchor="start" font-size="21" fill="#000000">Nobreza</text>
+<text x="103.26" y="441.25" transform="rotate(369.47 103.26 441.25)" text-anchor="start" font-size="21" fill="#000000">Artista Artesão</text>
+<text x="118.34" y="376.75" transform="rotate(378.95 118.34 376.75)" text-anchor="start" font-size="21" fill="#000000">Sexo Diferente</text>
+<text x="143.83" y="315.61" transform="rotate(388.42 143.83 315.61)" text-anchor="start" font-size="21" fill="#000000">Floresta</text>
+<text x="179.04" y="259.5" transform="rotate(397.89 179.04 259.5)" text-anchor="start" font-size="21" fill="#000000">Veículos</text>
+<text x="223" y="209.95" transform="rotate(407.37 223 209.95)" text-anchor="start" font-size="21" fill="#000000">Inquisição</text>
+<text x="274.52" y="168.32" transform="rotate(416.84 274.52 168.32)" text-anchor="start" font-size="21" fill="#000000">Solitária</text>
+<text x="332.19" y="135.73" transform="rotate(426.32 332.19 135.73)" text-anchor="start" font-size="21" fill="#000000">Medicina</text>
+<text x="394.44" y="113.07" transform="rotate(435.79 394.44 113.07)" text-anchor="start" font-size="21" fill="#000000">Egito</text>
+<text x="459.56" y="100.98" transform="rotate(445.26 459.56 100.98)" text-anchor="start" font-size="21" fill="#000000">Autoridade</text>
+<path id="curva1" d="M500 927.8 A427.8 427.8 0 0 1 129.51 286.1 A427.8 427.8 0 0 1 870.49 286.1 A427.8 427.8 0 0 1 500 927.8" fill="none"/><text font-size="42" fill="#ffffff"><textPath href="#curva1" startOffset="50%" text-anchor="middle">Não</textPath></text>
+<path id="curva2" d="M129.51 286.1 A427.8 427.8 0 0 1 870.49 286.1 A427.8 427.8 0 0 1 500 927.8 A427.8 427.8 0 0 1 129.51 286.1" fill="none"/><text font-size="42" fill="#000000"><textPath href="#curva2" startOffset="50%" text-anchor="middle">Fim</textPath></text>
+<path id="curva3" d="M870.49 286.1 A427.8 427.8 0 0 1 500 927.8 A427.8 427.8 0 0 1 129.51 286.1 A427.8 427.8 0 0 1 870.49 286.1" fill="none"/><text font-size="42" fill="#ffffff"><textPath href="#curva3" startOffset="50%" text-anchor="middle">Sim</textPath></text></g>
+<path d="M500 26 A474 474 0 0 1 910.5 737 A474 474 0 0 1 89.5 737 A474 474 0 0 1 500 26" fill="none" stroke="#000000" stroke-width="8"/>
+<circle cx="500" cy="500" r="50" fill="#ffffff" stroke="#000000" stroke-width="1.2"/>
+
+</svg>
