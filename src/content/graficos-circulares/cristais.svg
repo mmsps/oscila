@@ -2,7 +2,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" class="grafico" viewBox="12 12 976 974" width="976" height="974" font-family="Arial, Helvetica, sans-serif">
 <title>Cristais</title>
 <desc>Centro do gráfico em (500, 500). Ângulos no sentido horário a partir do topo: de 185 a 535 graus.</desc>
-<rect x="12" y="12" width="976" height="974" fill="#ffffff"/>
+<path d="M500 500 L458.34 976.18 A478 478 0 0 1 500 22 A478 478 0 0 1 541.66 976.18 Z" fill="#ffffff"/>
 <g fill-rule="evenodd"><path d="M459.04 968.21 A470 470 0 0 1 500 30 A470 470 0 0 1 540.96 968.21 L537.65 930.36 A432 432 0 0 0 500 68 A432 432 0 0 0 462.35 930.36 Z" fill="#ececff"/></g>
 <g fill="none" stroke="#000080" stroke-width="1.2"><path d="M462.41 532.97 L372.19 612.09"/>
 <path d="M450.05 497.82 L330.16 492.58"/>

@@ -2,7 +2,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" class="grafico" viewBox="14 14 972 818" width="972" height="818" font-family="Arial, Helvetica, sans-serif">
 <title>Chakras, corpo e emoções</title>
 <desc>Centro do gráfico em (500, 500). Ângulos no sentido horário a partir do topo: de 227.4 a 492.6 graus.</desc>
-<rect x="14" y="14" width="972" height="818" fill="#ffffff"/>
+<path d="M500 500 L149.62 822.19 A476 476 0 0 1 500 24 A476 476 0 0 1 850.38 822.19 Z" fill="#ffffff"/>
 <g fill-rule="evenodd"><path d="M345.42 642.14 A210 210 0 0 1 290.71 517.26 L422.26 506.41 A78 78 0 0 0 442.58 552.8 Z" fill="#e40000"/>
 <path d="M290.71 517.26 A210 210 0 0 1 324.22 385.1 L434.71 457.32 A78 78 0 0 0 422.26 506.41 Z" fill="#ff8000"/>
 <path d="M324.22 385.1 A210 210 0 0 1 431.83 301.37 L474.68 426.22 A78 78 0 0 0 434.71 457.32 Z" fill="#ffff00"/>

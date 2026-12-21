@@ -1,0 +1,291 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" class="grafico" viewBox="14 14 972 818" width="972" height="818" font-family="Arial, Helvetica, sans-serif">
+<title>Chakras, cuerpo y emociones</title>
+<desc>Centro do gráfico em (500, 500). Ângulos no sentido horário a partir do topo: de 227.4 a 492.6 graus.</desc>
+<path d="M500 500 L149.62 822.19 A476 476 0 0 1 500 24 A476 476 0 0 1 850.38 822.19 Z" fill="#ffffff"/>
+<g fill-rule="evenodd"><path d="M345.42 642.14 A210 210 0 0 1 290.71 517.26 L422.26 506.41 A78 78 0 0 0 442.58 552.8 Z" fill="#e40000"/>
+<path d="M290.71 517.26 A210 210 0 0 1 324.22 385.1 L434.71 457.32 A78 78 0 0 0 422.26 506.41 Z" fill="#ff8000"/>
+<path d="M324.22 385.1 A210 210 0 0 1 431.83 301.37 L474.68 426.22 A78 78 0 0 0 434.71 457.32 Z" fill="#ffff00"/>
+<path d="M431.83 301.37 A210 210 0 0 1 568.17 301.37 L525.32 426.22 A78 78 0 0 0 474.68 426.22 Z" fill="#00ff40"/>
+<path d="M568.17 301.37 A210 210 0 0 1 675.78 385.1 L565.29 457.32 A78 78 0 0 0 525.32 426.22 Z" fill="#80ffff"/>
+<path d="M675.78 385.1 A210 210 0 0 1 709.29 517.26 L577.74 506.41 A78 78 0 0 0 565.29 457.32 Z" fill="#8080ff"/>
+<path d="M709.29 517.26 A210 210 0 0 1 654.58 642.14 L557.42 552.8 A78 78 0 0 0 577.74 506.41 Z" fill="#8000ff"/>
+<path d="M149.62 822.19 A476 476 0 0 1 25.61 539.12 L183.08 526.14 A318 318 0 0 0 265.92 715.25 Z" fill="#e40000"/>
+<path d="M25.61 539.12 A476 476 0 0 1 101.57 239.56 L233.82 326.01 A318 318 0 0 0 183.08 526.14 Z" fill="#ff8000"/>
+<path d="M101.57 239.56 A476 476 0 0 1 345.48 49.78 L396.77 199.22 A318 318 0 0 0 233.82 326.01 Z" fill="#ffff00"/>
+<path d="M345.48 49.78 A476 476 0 0 1 654.52 49.78 L603.23 199.22 A318 318 0 0 0 396.77 199.22 Z" fill="#00ff40"/>
+<path d="M654.52 49.78 A476 476 0 0 1 898.43 239.56 L766.18 326.01 A318 318 0 0 0 603.23 199.22 Z" fill="#80ffff"/>
+<path d="M898.43 239.56 A476 476 0 0 1 974.39 539.12 L816.92 526.14 A318 318 0 0 0 766.18 326.01 Z" fill="#8080ff"/>
+<path d="M974.39 539.12 A476 476 0 0 1 850.38 822.19 L734.08 715.25 A318 318 0 0 0 816.92 526.14 Z" fill="#8000ff"/></g>
+<g fill="none" stroke="#000000" stroke-width="1.2"><path d="M463.37 483.92 L428.58 468.65"/>
+<path d="M500 460 L500 422"/>
+<path d="M536.63 483.92 L571.42 468.65"/>
+<path d="M442.58 552.8 A78 78 0 0 1 500 422 A78 78 0 0 1 557.42 552.8 L529.44 527.08 A40 40 0 0 0 500 460 A40 40 0 0 0 470.56 527.08 Z"/>
+<path d="M422.26 506.41 L290.71 517.26"/>
+<path d="M434.71 457.32 L324.22 385.1"/>
+<path d="M474.68 426.22 L431.83 301.37"/>
+<path d="M525.32 426.22 L568.17 301.37"/>
+<path d="M565.29 457.32 L675.78 385.1"/>
+<path d="M577.74 506.41 L709.29 517.26"/>
+<path d="M345.42 642.14 A210 210 0 0 1 500 290 A210 210 0 0 1 654.58 642.14 L557.42 552.8 A78 78 0 0 0 500 422 A78 78 0 0 0 442.58 552.8 Z"/>
+<path d="M290.71 517.26 L183.08 526.14"/>
+<path d="M324.22 385.1 L233.82 326.01"/>
+<path d="M431.83 301.37 L396.77 199.22"/>
+<path d="M568.17 301.37 L603.23 199.22"/>
+<path d="M675.78 385.1 L766.18 326.01"/>
+<path d="M709.29 517.26 L816.92 526.14"/>
+<path d="M265.92 715.25 A318 318 0 0 1 500 182 A318 318 0 0 1 734.08 715.25 L654.58 642.14 A210 210 0 0 0 500 290 A210 210 0 0 0 345.42 642.14 Z"/>
+<path d="M183.08 526.14 L25.61 539.12"/>
+<path d="M233.82 326.01 L101.57 239.56"/>
+<path d="M396.77 199.22 L345.48 49.78"/>
+<path d="M603.23 199.22 L654.52 49.78"/>
+<path d="M766.18 326.01 L898.43 239.56"/>
+<path d="M816.92 526.14 L974.39 539.12"/>
+<path d="M149.62 822.19 A476 476 0 0 1 500 24 A476 476 0 0 1 850.38 822.19 L734.08 715.25 A318 318 0 0 0 500 182 A318 318 0 0 0 265.92 715.25 Z"/></g>
+<g><text x="447.32" y="508.77" transform="rotate(260.55 447.32 508.77)" text-anchor="middle" font-size="16" fill="#000000">enfermo</text>
+<text x="470.8" y="455.29" transform="rotate(326.85 470.8 455.29)" text-anchor="middle" font-size="16" fill="#000000">frágil</text>
+<text x="529.2" y="455.29" transform="rotate(393.15 529.2 455.29)" text-anchor="middle" font-size="16" fill="#000000">sano</text>
+<text x="552.68" y="508.77" transform="rotate(459.45 552.68 508.77)" text-anchor="middle" font-size="16" fill="#000000">exceso</text>
+<text x="356.7" y="531.75" transform="rotate(336.34 356.7 531.75)" text-anchor="middle" font-size="14.57" fill="#1a1a1a">suprarrenales</text>
+<text x="363.42" y="547.1" transform="rotate(336.34 363.42 547.1)" text-anchor="middle" font-size="14.57" fill="#1a1a1a">chakra raíz</text>
+<text x="370.15" y="562.45" transform="rotate(336.34 370.15 562.45)" text-anchor="middle" font-size="14.57" fill="#1a1a1a">encarno lo que</text>
+<text x="376.87" y="577.8" transform="rotate(336.34 376.87 577.8)" text-anchor="middle" font-size="14.57" fill="#1a1a1a">yo soy</text>
+<text x="383.6" y="593.15" transform="rotate(336.34 383.6 593.15)" text-anchor="middle" font-size="14.57" fill="#1a1a1a">Yo tengo</text>
+<text x="366.94" y="438.89" transform="rotate(374.23 366.94 438.89)" text-anchor="middle" font-size="13.61" fill="#1a1a1a">gónadas</text>
+<text x="363.09" y="454.06" transform="rotate(374.23 363.09 454.06)" text-anchor="middle" font-size="13.61" fill="#1a1a1a">chakra sacro</text>
+<text x="359.25" y="469.22" transform="rotate(374.23 359.25 469.22)" text-anchor="middle" font-size="13.61" fill="#1a1a1a">me gusta lo que</text>
+<text x="355.4" y="484.39" transform="rotate(374.23 355.4 484.39)" text-anchor="middle" font-size="13.61" fill="#1a1a1a">Yo soy</text>
+<text x="351.56" y="499.55" transform="rotate(374.23 351.56 499.55)" text-anchor="middle" font-size="13.61" fill="#1a1a1a">Yo siento</text>
+<text x="431.2" y="371.08" transform="rotate(412.11 431.2 371.08)" text-anchor="middle" font-size="12.75" fill="#1a1a1a">páncreas</text>
+<text x="419.62" y="380.08" transform="rotate(412.11 419.62 380.08)" text-anchor="middle" font-size="12.75" fill="#1a1a1a">chakra del plexo</text>
+<text x="408.05" y="389.09" transform="rotate(412.11 408.05 389.09)" text-anchor="middle" font-size="12.75" fill="#1a1a1a">irradio lo que</text>
+<text x="396.47" y="398.1" transform="rotate(412.11 396.47 398.1)" text-anchor="middle" font-size="12.75" fill="#1a1a1a">Yo soy</text>
+<text x="384.9" y="407.11" transform="rotate(412.11 384.9 407.11)" text-anchor="middle" font-size="12.75" fill="#1a1a1a">Yo puedo</text>
+<text x="528.42" y="356" transform="rotate(90 528.42 356)" text-anchor="middle" font-size="14.57" fill="#1a1a1a">timo</text>
+<text x="511.66" y="356" transform="rotate(90 511.66 356)" text-anchor="middle" font-size="14.57" fill="#1a1a1a">chakra del</text>
+<text x="494.9" y="356" transform="rotate(90 494.9 356)" text-anchor="middle" font-size="14.57" fill="#1a1a1a">corazón</text>
+<text x="478.14" y="356" transform="rotate(90 478.14 356)" text-anchor="middle" font-size="14.57" fill="#1a1a1a">amo lo que soy</text>
+<text x="461.38" y="356" transform="rotate(90 461.38 356)" text-anchor="middle" font-size="14.57" fill="#1a1a1a">Yo amo</text>
+<text x="562.96" y="366.53" transform="rotate(-52.11 562.96 366.53)" text-anchor="middle" font-size="10.41" fill="#1a1a1a">tiroides</text>
+<text x="572.41" y="373.89" transform="rotate(-52.11 572.41 373.89)" text-anchor="middle" font-size="10.41" fill="#1a1a1a">paratiroides</text>
+<text x="581.86" y="381.24" transform="rotate(-52.11 581.86 381.24)" text-anchor="middle" font-size="10.41" fill="#1a1a1a">chakra de la</text>
+<text x="591.3" y="388.59" transform="rotate(-52.11 591.3 388.59)" text-anchor="middle" font-size="10.41" fill="#1a1a1a">garganta</text>
+<text x="600.75" y="395.94" transform="rotate(-52.11 600.75 395.94)" text-anchor="middle" font-size="10.41" fill="#1a1a1a">digo lo que</text>
+<text x="610.2" y="403.29" transform="rotate(-52.11 610.2 403.29)" text-anchor="middle" font-size="10.41" fill="#1a1a1a">Yo soy</text>
+<text x="619.65" y="410.64" transform="rotate(-52.11 619.65 410.64)" text-anchor="middle" font-size="10.41" fill="#1a1a1a">Yo me expreso</text>
+<text x="631.65" y="433.33" transform="rotate(-14.23 631.65 433.33)" text-anchor="middle" font-size="10.41" fill="#1a1a1a">pituitaria</text>
+<text x="634.59" y="444.93" transform="rotate(-14.23 634.59 444.93)" text-anchor="middle" font-size="10.41" fill="#1a1a1a">hipófisis</text>
+<text x="637.54" y="456.53" transform="rotate(-14.23 637.54 456.53)" text-anchor="middle" font-size="10.41" fill="#1a1a1a">chakra del</text>
+<text x="640.48" y="468.14" transform="rotate(-14.23 640.48 468.14)" text-anchor="middle" font-size="10.41" fill="#1a1a1a">tercer ojo</text>
+<text x="643.42" y="479.74" transform="rotate(-14.23 643.42 479.74)" text-anchor="middle" font-size="10.41" fill="#1a1a1a">veo lo que</text>
+<text x="646.36" y="491.34" transform="rotate(-14.23 646.36 491.34)" text-anchor="middle" font-size="10.41" fill="#1a1a1a">Yo soy</text>
+<text x="649.3" y="502.95" transform="rotate(-14.23 649.3 502.95)" text-anchor="middle" font-size="10.41" fill="#1a1a1a">Yo veo</text>
+<text x="641.88" y="535" transform="rotate(23.66 641.88 535)" text-anchor="middle" font-size="12.75" fill="#1a1a1a">pineal</text>
+<text x="635.99" y="548.44" transform="rotate(23.66 635.99 548.44)" text-anchor="middle" font-size="12.75" fill="#1a1a1a">epífisis</text>
+<text x="630.11" y="561.87" transform="rotate(23.66 630.11 561.87)" text-anchor="middle" font-size="12.75" fill="#1a1a1a">chakra coronario</text>
+<text x="624.22" y="575.31" transform="rotate(23.66 624.22 575.31)" text-anchor="middle" font-size="12.75" fill="#1a1a1a">Yo soy lo que</text>
+<text x="618.34" y="588.74" transform="rotate(23.66 618.34 588.74)" text-anchor="middle" font-size="12.75" fill="#1a1a1a">Yo soy</text>
+<text x="231.94" y="546.01" transform="rotate(336.34 231.94 546.01)" text-anchor="middle" font-size="10.95" fill="#333333">huesos, dientes</text>
+<text x="236.99" y="557.55" transform="rotate(336.34 236.99 557.55)" text-anchor="middle" font-size="10.95" fill="#333333">piernas</text>
+<text x="242.04" y="569.08" transform="rotate(336.34 242.04 569.08)" text-anchor="middle" font-size="10.95" fill="#333333">ano, recto</text>
+<text x="247.09" y="580.61" transform="rotate(336.34 247.09 580.61)" text-anchor="middle" font-size="10.95" fill="#333333">columna</text>
+<text x="252.15" y="592.14" transform="rotate(336.34 252.15 592.14)" text-anchor="middle" font-size="10.95" fill="#333333">vertebral</text>
+<text x="257.2" y="603.68" transform="rotate(336.34 257.2 603.68)" text-anchor="middle" font-size="10.95" fill="#333333">uñas</text>
+<text x="262.25" y="615.21" transform="rotate(336.34 262.25 615.21)" text-anchor="middle" font-size="10.95" fill="#333333">próstata</text>
+<text x="267.3" y="626.74" transform="rotate(336.34 267.3 626.74)" text-anchor="middle" font-size="10.95" fill="#333333">intestino</text>
+<text x="272.35" y="638.27" transform="rotate(336.34 272.35 638.27)" text-anchor="middle" font-size="10.95" fill="#333333">grueso</text>
+<text x="277.41" y="649.81" transform="rotate(336.34 277.41 649.81)" text-anchor="middle" font-size="10.95" fill="#333333">sangre</text>
+<text x="282.46" y="661.34" transform="rotate(336.34 282.46 661.34)" text-anchor="middle" font-size="10.95" fill="#333333">estructura</text>
+<text x="287.51" y="672.87" transform="rotate(336.34 287.51 672.87)" text-anchor="middle" font-size="10.95" fill="#333333">celular</text>
+<text x="260.81" y="369.21" transform="rotate(374.23 260.81 369.21)" text-anchor="middle" font-size="9.54" fill="#333333">trastornos</text>
+<text x="258.11" y="379.85" transform="rotate(374.23 258.11 379.85)" text-anchor="middle" font-size="9.54" fill="#333333">sexuales</text>
+<text x="255.41" y="390.49" transform="rotate(374.23 255.41 390.49)" text-anchor="middle" font-size="9.54" fill="#333333">fertilidad,</text>
+<text x="252.72" y="401.12" transform="rotate(374.23 252.72 401.12)" text-anchor="middle" font-size="9.54" fill="#333333">la infertilidad,</text>
+<text x="250.02" y="411.76" transform="rotate(374.23 250.02 411.76)" text-anchor="middle" font-size="9.54" fill="#333333">frigidez,</text>
+<text x="247.32" y="422.39" transform="rotate(374.23 247.32 422.39)" text-anchor="middle" font-size="9.54" fill="#333333">problemas</text>
+<text x="244.63" y="433.03" transform="rotate(374.23 244.63 433.03)" text-anchor="middle" font-size="9.54" fill="#333333">menstruales</text>
+<text x="241.93" y="443.67" transform="rotate(374.23 241.93 443.67)" text-anchor="middle" font-size="9.54" fill="#333333">celulitis,</text>
+<text x="239.23" y="454.3" transform="rotate(374.23 239.23 454.3)" text-anchor="middle" font-size="9.54" fill="#333333">obesidad</text>
+<text x="236.54" y="464.94" transform="rotate(374.23 236.54 464.94)" text-anchor="middle" font-size="9.54" fill="#333333">trastornos óseos</text>
+<text x="233.84" y="475.57" transform="rotate(374.23 233.84 475.57)" text-anchor="middle" font-size="9.54" fill="#333333">retención de agua</text>
+<text x="231.14" y="486.21" transform="rotate(374.23 231.14 486.21)" text-anchor="middle" font-size="9.54" fill="#333333">diarrea,</text>
+<text x="228.44" y="496.85" transform="rotate(374.23 228.44 496.85)" text-anchor="middle" font-size="9.54" fill="#333333">estreñimiento</text>
+<text x="225.75" y="507.48" transform="rotate(374.23 225.75 507.48)" text-anchor="middle" font-size="9.54" fill="#333333">fatiga crónica.</text>
+<text x="391.54" y="249.89" transform="rotate(412.11 391.54 249.89)" text-anchor="middle" font-size="9.54" fill="#333333">hipoglucemia,</text>
+<text x="382.88" y="256.63" transform="rotate(412.11 382.88 256.63)" text-anchor="middle" font-size="9.54" fill="#333333">diabetes</text>
+<text x="374.22" y="263.37" transform="rotate(412.11 374.22 263.37)" text-anchor="middle" font-size="9.54" fill="#333333">problemas de</text>
+<text x="365.56" y="270.11" transform="rotate(412.11 365.56 270.11)" text-anchor="middle" font-size="9.54" fill="#333333">estómago</text>
+<text x="356.9" y="276.85" transform="rotate(412.11 356.9 276.85)" text-anchor="middle" font-size="9.54" fill="#333333">cálculos</text>
+<text x="348.24" y="283.58" transform="rotate(412.11 348.24 283.58)" text-anchor="middle" font-size="9.54" fill="#333333">biliares,</text>
+<text x="339.58" y="290.32" transform="rotate(412.11 339.58 290.32)" text-anchor="middle" font-size="9.54" fill="#333333">náuseas,</text>
+<text x="330.91" y="297.06" transform="rotate(412.11 330.91 297.06)" text-anchor="middle" font-size="9.54" fill="#333333">trastornos</text>
+<text x="322.25" y="303.8" transform="rotate(412.11 322.25 303.8)" text-anchor="middle" font-size="9.54" fill="#333333">hepáticos</text>
+<text x="313.59" y="310.54" transform="rotate(412.11 313.59 310.54)" text-anchor="middle" font-size="9.54" fill="#333333">desequilibrios</text>
+<text x="304.93" y="317.28" transform="rotate(412.11 304.93 317.28)" text-anchor="middle" font-size="9.54" fill="#333333">físicos y</text>
+<text x="296.27" y="324.01" transform="rotate(412.11 296.27 324.01)" text-anchor="middle" font-size="9.54" fill="#333333">psíquicos</text>
+<text x="287.61" y="330.75" transform="rotate(412.11 287.61 330.75)" text-anchor="middle" font-size="9.54" fill="#333333">migraña,</text>
+<text x="278.95" y="337.49" transform="rotate(412.11 278.95 337.49)" text-anchor="middle" font-size="9.54" fill="#333333">dolor lumbar.</text>
+<text x="567.3" y="236" transform="rotate(90 567.3 236)" text-anchor="middle" font-size="10.28" fill="#333333">Problema</text>
+<text x="555.49" y="236" transform="rotate(90 555.49 236)" text-anchor="middle" font-size="10.28" fill="#333333">cardíaco</text>
+<text x="543.67" y="236" transform="rotate(90 543.67 236)" text-anchor="middle" font-size="10.28" fill="#333333">taquicardia</text>
+<text x="531.85" y="236" transform="rotate(90 531.85 236)" text-anchor="middle" font-size="10.28" fill="#333333">tensión</text>
+<text x="520.04" y="236" transform="rotate(90 520.04 236)" text-anchor="middle" font-size="10.28" fill="#333333">arterial</text>
+<text x="508.22" y="236" transform="rotate(90 508.22 236)" text-anchor="middle" font-size="10.28" fill="#333333">arritmia,</text>
+<text x="496.4" y="236" transform="rotate(90 496.4 236)" text-anchor="middle" font-size="10.28" fill="#333333">infarto</text>
+<text x="484.59" y="236" transform="rotate(90 484.59 236)" text-anchor="middle" font-size="10.28" fill="#333333">asma</text>
+<text x="472.77" y="236" transform="rotate(90 472.77 236)" text-anchor="middle" font-size="10.28" fill="#333333">enfisema</text>
+<text x="460.95" y="236" transform="rotate(90 460.95 236)" text-anchor="middle" font-size="10.28" fill="#333333">angina de</text>
+<text x="449.14" y="236" transform="rotate(90 449.14 236)" text-anchor="middle" font-size="10.28" fill="#333333">pecho</text>
+<text x="437.32" y="236" transform="rotate(90 437.32 236)" text-anchor="middle" font-size="10.28" fill="#333333">bronco-</text>
+<text x="425.5" y="236" transform="rotate(90 425.5 236)" text-anchor="middle" font-size="10.28" fill="#333333">neumonía</text>
+<text x="609.06" y="250.36" transform="rotate(-52.11 609.06 250.36)" text-anchor="middle" font-size="10.26" fill="#333333">afonía,</text>
+<text x="618.37" y="257.6" transform="rotate(-52.11 618.37 257.6)" text-anchor="middle" font-size="10.26" fill="#333333">atragantarse,</text>
+<text x="627.69" y="264.85" transform="rotate(-52.11 627.69 264.85)" text-anchor="middle" font-size="10.26" fill="#333333">dolor de</text>
+<text x="637.01" y="272.1" transform="rotate(-52.11 637.01 272.1)" text-anchor="middle" font-size="10.26" fill="#333333">garganta,</text>
+<text x="646.32" y="279.35" transform="rotate(-52.11 646.32 279.35)" text-anchor="middle" font-size="10.26" fill="#333333">tos nerviosa,</text>
+<text x="655.64" y="286.6" transform="rotate(-52.11 655.64 286.6)" text-anchor="middle" font-size="10.26" fill="#333333">hipo / hiper</text>
+<text x="664.95" y="293.85" transform="rotate(-52.11 664.95 293.85)" text-anchor="middle" font-size="10.26" fill="#333333">tiroides</text>
+<text x="674.27" y="301.1" transform="rotate(-52.11 674.27 301.1)" text-anchor="middle" font-size="10.26" fill="#333333">enfermedades del</text>
+<text x="683.59" y="308.34" transform="rotate(-52.11 683.59 308.34)" text-anchor="middle" font-size="10.26" fill="#333333">cuello</text>
+<text x="692.9" y="315.59" transform="rotate(-52.11 692.9 315.59)" text-anchor="middle" font-size="10.26" fill="#333333">dolor de hombro.</text>
+<text x="702.22" y="322.84" transform="rotate(-52.11 702.22 322.84)" text-anchor="middle" font-size="10.26" fill="#333333">dolor de oído</text>
+<text x="711.53" y="330.09" transform="rotate(-52.11 711.53 330.09)" text-anchor="middle" font-size="10.26" fill="#333333">delgadez u</text>
+<text x="720.85" y="337.34" transform="rotate(-52.11 720.85 337.34)" text-anchor="middle" font-size="10.26" fill="#333333">obesidad</text>
+<text x="739.38" y="369.94" transform="rotate(-14.23 739.38 369.94)" text-anchor="middle" font-size="10.26" fill="#333333">dolor de cabeza,</text>
+<text x="742.28" y="381.39" transform="rotate(-14.23 742.28 381.39)" text-anchor="middle" font-size="10.26" fill="#333333">migraña,</text>
+<text x="745.18" y="392.83" transform="rotate(-14.23 745.18 392.83)" text-anchor="middle" font-size="10.26" fill="#333333">sinusitis,</text>
+<text x="748.08" y="404.27" transform="rotate(-14.23 748.08 404.27)" text-anchor="middle" font-size="10.26" fill="#333333">trastornos</text>
+<text x="750.98" y="415.71" transform="rotate(-14.23 750.98 415.71)" text-anchor="middle" font-size="10.26" fill="#333333">visuales,</text>
+<text x="753.88" y="427.15" transform="rotate(-14.23 753.88 427.15)" text-anchor="middle" font-size="10.26" fill="#333333">dolores de</text>
+<text x="756.78" y="438.59" transform="rotate(-14.23 756.78 438.59)" text-anchor="middle" font-size="10.26" fill="#333333">muelas,</text>
+<text x="759.69" y="450.04" transform="rotate(-14.23 759.69 450.04)" text-anchor="middle" font-size="10.26" fill="#333333">neuralgia,</text>
+<text x="762.59" y="461.48" transform="rotate(-14.23 762.59 461.48)" text-anchor="middle" font-size="10.26" fill="#333333">problemas de</text>
+<text x="765.49" y="472.92" transform="rotate(-14.23 765.49 472.92)" text-anchor="middle" font-size="10.26" fill="#333333">equilibrio,</text>
+<text x="768.39" y="484.36" transform="rotate(-14.23 768.39 484.36)" text-anchor="middle" font-size="10.26" fill="#333333">y/o auditivos,</text>
+<text x="771.29" y="495.8" transform="rotate(-14.23 771.29 495.8)" text-anchor="middle" font-size="10.26" fill="#333333">crecimiento</text>
+<text x="774.19" y="507.24" transform="rotate(-14.23 774.19 507.24)" text-anchor="middle" font-size="10.26" fill="#333333">lento</text>
+<text x="766.98" y="548.48" transform="rotate(23.66 766.98 548.48)" text-anchor="middle" font-size="13" fill="#333333">excitación</text>
+<text x="760.98" y="562.17" transform="rotate(23.66 760.98 562.17)" text-anchor="middle" font-size="13" fill="#333333">agitación</text>
+<text x="754.99" y="575.87" transform="rotate(23.66 754.99 575.87)" text-anchor="middle" font-size="13" fill="#333333">insomnio</text>
+<text x="748.99" y="589.56" transform="rotate(23.66 748.99 589.56)" text-anchor="middle" font-size="13" fill="#333333">dolor</text>
+<text x="742.99" y="603.25" transform="rotate(23.66 742.99 603.25)" text-anchor="middle" font-size="13" fill="#333333">de</text>
+<text x="736.99" y="616.95" transform="rotate(23.66 736.99 616.95)" text-anchor="middle" font-size="13" fill="#333333">cabeza</text>
+<text x="730.99" y="630.64" transform="rotate(23.66 730.99 630.64)" text-anchor="middle" font-size="13" fill="#333333">dolor</text>
+<text x="724.99" y="644.34" transform="rotate(23.66 724.99 644.34)" text-anchor="middle" font-size="13" fill="#333333">de</text>
+<text x="718.99" y="658.03" transform="rotate(23.66 718.99 658.03)" text-anchor="middle" font-size="13" fill="#333333">ojos</text>
+<text x="712.99" y="671.72" transform="rotate(23.66 712.99 671.72)" text-anchor="middle" font-size="13" fill="#333333">mareos.</text>
+<text x="95.75" y="566.6" transform="rotate(336.34 95.75 566.6)" text-anchor="middle" font-size="15.45" fill="#1a1a1a">el miedo</text>
+<text x="102.88" y="582.87" transform="rotate(336.34 102.88 582.87)" text-anchor="middle" font-size="15.45" fill="#1a1a1a">perder el</text>
+<text x="110.01" y="599.15" transform="rotate(336.34 110.01 599.15)" text-anchor="middle" font-size="15.45" fill="#1a1a1a">equilibrio,</text>
+<text x="117.14" y="615.43" transform="rotate(336.34 117.14 615.43)" text-anchor="middle" font-size="15.45" fill="#1a1a1a">mareo,</text>
+<text x="124.27" y="631.7" transform="rotate(336.34 124.27 631.7)" text-anchor="middle" font-size="15.45" fill="#1a1a1a">inestabilidad</text>
+<text x="131.4" y="647.98" transform="rotate(336.34 131.4 647.98)" text-anchor="middle" font-size="15.45" fill="#1a1a1a">inseguridad</text>
+<text x="138.53" y="664.26" transform="rotate(336.34 138.53 664.26)" text-anchor="middle" font-size="15.45" fill="#1a1a1a">material</text>
+<text x="145.66" y="680.53" transform="rotate(336.34 145.66 680.53)" text-anchor="middle" font-size="15.45" fill="#1a1a1a">preocupación</text>
+<text x="152.79" y="696.81" transform="rotate(336.34 152.79 696.81)" text-anchor="middle" font-size="15.45" fill="#1a1a1a">la duda</text>
+<text x="159.92" y="713.08" transform="rotate(336.34 159.92 713.08)" text-anchor="middle" font-size="15.45" fill="#1a1a1a">la cólera</text>
+<text x="167.05" y="729.36" transform="rotate(336.34 167.05 729.36)" text-anchor="middle" font-size="15.45" fill="#1a1a1a">el odio</text>
+<text x="174.18" y="745.64" transform="rotate(336.34 174.18 745.64)" text-anchor="middle" font-size="15.45" fill="#1a1a1a">la rabia</text>
+<text x="181.31" y="761.91" transform="rotate(336.34 181.31 761.91)" text-anchor="middle" font-size="15.45" fill="#1a1a1a">el abandono</text>
+<text x="139.23" y="307.56" transform="rotate(374.23 139.23 307.56)" text-anchor="middle" font-size="13.74" fill="#1a1a1a">miedo a la acción:</text>
+<text x="135.35" y="322.87" transform="rotate(374.23 135.35 322.87)" text-anchor="middle" font-size="13.74" fill="#1a1a1a">rigidez</text>
+<text x="131.47" y="338.18" transform="rotate(374.23 131.47 338.18)" text-anchor="middle" font-size="13.74" fill="#1a1a1a">control del deseo</text>
+<text x="127.59" y="353.49" transform="rotate(374.23 127.59 353.49)" text-anchor="middle" font-size="13.74" fill="#1a1a1a">poder dominante</text>
+<text x="123.7" y="368.8" transform="rotate(374.23 123.7 368.8)" text-anchor="middle" font-size="13.74" fill="#1a1a1a">falta</text>
+<text x="119.82" y="384.11" transform="rotate(374.23 119.82 384.11)" text-anchor="middle" font-size="13.74" fill="#1a1a1a">de confianza</text>
+<text x="115.94" y="399.43" transform="rotate(374.23 115.94 399.43)" text-anchor="middle" font-size="13.74" fill="#1a1a1a">frustración</text>
+<text x="112.06" y="414.74" transform="rotate(374.23 112.06 414.74)" text-anchor="middle" font-size="13.74" fill="#1a1a1a">bloqueo mental</text>
+<text x="108.17" y="430.05" transform="rotate(374.23 108.17 430.05)" text-anchor="middle" font-size="13.74" fill="#1a1a1a">inseguridad</text>
+<text x="104.29" y="445.36" transform="rotate(374.23 104.29 445.36)" text-anchor="middle" font-size="13.74" fill="#1a1a1a">represión</text>
+<text x="100.41" y="460.67" transform="rotate(374.23 100.41 460.67)" text-anchor="middle" font-size="13.74" fill="#1a1a1a">autoritarismo</text>
+<text x="96.53" y="475.98" transform="rotate(374.23 96.53 475.98)" text-anchor="middle" font-size="13.74" fill="#1a1a1a">obsesión sexual</text>
+<text x="92.64" y="491.3" transform="rotate(374.23 92.64 491.3)" text-anchor="middle" font-size="13.74" fill="#1a1a1a">claustrofobia</text>
+<text x="88.76" y="506.61" transform="rotate(374.23 88.76 506.61)" text-anchor="middle" font-size="13.74" fill="#1a1a1a">agorafobia.</text>
+<text x="338.74" y="122.46" transform="rotate(412.11 338.74 122.46)" text-anchor="middle" font-size="11.82" fill="#1a1a1a">desequilibrio</text>
+<text x="328.02" y="130.8" transform="rotate(412.11 328.02 130.8)" text-anchor="middle" font-size="11.82" fill="#1a1a1a">psicológico</text>
+<text x="317.29" y="139.14" transform="rotate(412.11 317.29 139.14)" text-anchor="middle" font-size="11.82" fill="#1a1a1a">emociones bloqueadas</text>
+<text x="306.57" y="147.49" transform="rotate(412.11 306.57 147.49)" text-anchor="middle" font-size="11.82" fill="#1a1a1a">falta de</text>
+<text x="295.84" y="155.83" transform="rotate(412.11 295.84 155.83)" text-anchor="middle" font-size="11.82" fill="#1a1a1a">seguridad y</text>
+<text x="285.12" y="164.18" transform="rotate(412.11 285.12 164.18)" text-anchor="middle" font-size="11.82" fill="#1a1a1a">espontaneidad</text>
+<text x="274.39" y="172.52" transform="rotate(412.11 274.39 172.52)" text-anchor="middle" font-size="11.82" fill="#1a1a1a">egoísmo</text>
+<text x="263.67" y="180.87" transform="rotate(412.11 263.67 180.87)" text-anchor="middle" font-size="11.82" fill="#1a1a1a">reflejos lentos</text>
+<text x="252.94" y="189.21" transform="rotate(412.11 252.94 189.21)" text-anchor="middle" font-size="11.82" fill="#1a1a1a">insatisfacción</text>
+<text x="242.22" y="197.56" transform="rotate(412.11 242.22 197.56)" text-anchor="middle" font-size="11.82" fill="#1a1a1a">derrotismo</text>
+<text x="231.49" y="205.9" transform="rotate(412.11 231.49 205.9)" text-anchor="middle" font-size="11.82" fill="#1a1a1a">angustia</text>
+<text x="220.77" y="214.25" transform="rotate(412.11 220.77 214.25)" text-anchor="middle" font-size="11.82" fill="#1a1a1a">ansiedad</text>
+<text x="210.04" y="222.59" transform="rotate(412.11 210.04 222.59)" text-anchor="middle" font-size="11.82" fill="#1a1a1a">represión de</text>
+<text x="199.32" y="230.94" transform="rotate(412.11 199.32 230.94)" text-anchor="middle" font-size="11.82" fill="#1a1a1a">la ira.</text>
+<text x="188.59" y="239.28" transform="rotate(412.11 188.59 239.28)" text-anchor="middle" font-size="11.82" fill="#1a1a1a">mal humor</text>
+<text x="177.87" y="247.63" transform="rotate(412.11 177.87 247.63)" text-anchor="middle" font-size="11.82" fill="#1a1a1a">hacer más para</text>
+<text x="167.15" y="255.97" transform="rotate(412.11 167.15 255.97)" text-anchor="middle" font-size="11.82" fill="#1a1a1a">ser amado.</text>
+<text x="602.3" y="103" transform="rotate(90 602.3 103)" text-anchor="middle" font-size="12.36" fill="#1a1a1a">depresión</text>
+<text x="588.08" y="103" transform="rotate(90 588.08 103)" text-anchor="middle" font-size="12.36" fill="#1a1a1a">excitación</text>
+<text x="573.86" y="103" transform="rotate(90 573.86 103)" text-anchor="middle" font-size="12.36" fill="#1a1a1a">pesimismo</text>
+<text x="559.65" y="103" transform="rotate(90 559.65 103)" text-anchor="middle" font-size="12.36" fill="#1a1a1a">suicida</text>
+<text x="545.43" y="103" transform="rotate(90 545.43 103)" text-anchor="middle" font-size="12.36" fill="#1a1a1a">hiperemotividad</text>
+<text x="531.21" y="103" transform="rotate(90 531.21 103)" text-anchor="middle" font-size="12.36" fill="#1a1a1a">narcisismo,</text>
+<text x="517" y="103" transform="rotate(90 517 103)" text-anchor="middle" font-size="12.36" fill="#1a1a1a">paranoia,</text>
+<text x="502.78" y="103" transform="rotate(90 502.78 103)" text-anchor="middle" font-size="12.36" fill="#1a1a1a">incapacidad</text>
+<text x="488.56" y="103" transform="rotate(90 488.56 103)" text-anchor="middle" font-size="12.36" fill="#1a1a1a">de amar</text>
+<text x="474.35" y="103" transform="rotate(90 474.35 103)" text-anchor="middle" font-size="12.36" fill="#1a1a1a">miedo al rechazo y</text>
+<text x="460.13" y="103" transform="rotate(90 460.13 103)" text-anchor="middle" font-size="12.36" fill="#1a1a1a">al fracaso</text>
+<text x="445.92" y="103" transform="rotate(90 445.92 103)" text-anchor="middle" font-size="12.36" fill="#1a1a1a">indiferencia</text>
+<text x="431.7" y="103" transform="rotate(90 431.7 103)" text-anchor="middle" font-size="12.36" fill="#1a1a1a">egoísmo</text>
+<text x="417.48" y="103" transform="rotate(90 417.48 103)" text-anchor="middle" font-size="12.36" fill="#1a1a1a">encierro en sí mismo</text>
+<text x="403.27" y="103" transform="rotate(90 403.27 103)" text-anchor="middle" font-size="12.36" fill="#1a1a1a">sentimiento</text>
+<text x="389.05" y="103" transform="rotate(90 389.05 103)" text-anchor="middle" font-size="12.36" fill="#1a1a1a">de soledad.</text>
+<text x="661.26" y="122.46" transform="rotate(-52.11 661.26 122.46)" text-anchor="middle" font-size="11.82" fill="#1a1a1a">falta de</text>
+<text x="671.98" y="130.8" transform="rotate(-52.11 671.98 130.8)" text-anchor="middle" font-size="11.82" fill="#1a1a1a">apertura</text>
+<text x="682.71" y="139.14" transform="rotate(-52.11 682.71 139.14)" text-anchor="middle" font-size="11.82" fill="#1a1a1a">hacia fuera,</text>
+<text x="693.43" y="147.49" transform="rotate(-52.11 693.43 147.49)" text-anchor="middle" font-size="11.82" fill="#1a1a1a">orgullo,</text>
+<text x="704.16" y="155.83" transform="rotate(-52.11 704.16 155.83)" text-anchor="middle" font-size="11.82" fill="#1a1a1a">volubilidad,</text>
+<text x="714.88" y="164.18" transform="rotate(-52.11 714.88 164.18)" text-anchor="middle" font-size="11.82" fill="#1a1a1a">falta de</text>
+<text x="725.61" y="172.52" transform="rotate(-52.11 725.61 172.52)" text-anchor="middle" font-size="11.82" fill="#1a1a1a">flexibilidad,</text>
+<text x="736.33" y="180.87" transform="rotate(-52.11 736.33 180.87)" text-anchor="middle" font-size="11.82" fill="#1a1a1a">crítica fácil</text>
+<text x="747.06" y="189.21" transform="rotate(-52.11 747.06 189.21)" text-anchor="middle" font-size="11.82" fill="#1a1a1a">no objetiva,</text>
+<text x="757.78" y="197.56" transform="rotate(-52.11 757.78 197.56)" text-anchor="middle" font-size="11.82" fill="#1a1a1a">en su mente</text>
+<text x="768.51" y="205.9" transform="rotate(-52.11 768.51 205.9)" text-anchor="middle" font-size="11.82" fill="#1a1a1a">no sabe escuchar,</text>
+<text x="779.23" y="214.25" transform="rotate(-52.11 779.23 214.25)" text-anchor="middle" font-size="11.82" fill="#1a1a1a">dificultad</text>
+<text x="789.96" y="222.59" transform="rotate(-52.11 789.96 222.59)" text-anchor="middle" font-size="11.82" fill="#1a1a1a">de expresión.</text>
+<text x="800.68" y="230.94" transform="rotate(-52.11 800.68 230.94)" text-anchor="middle" font-size="11.82" fill="#1a1a1a">falta de</text>
+<text x="811.41" y="239.28" transform="rotate(-52.11 811.41 239.28)" text-anchor="middle" font-size="11.82" fill="#1a1a1a">autoconfianza</text>
+<text x="822.13" y="247.63" transform="rotate(-52.11 822.13 247.63)" text-anchor="middle" font-size="11.82" fill="#1a1a1a">no muestra</text>
+<text x="832.85" y="255.97" transform="rotate(-52.11 832.85 255.97)" text-anchor="middle" font-size="11.82" fill="#1a1a1a">quién es.</text>
+<text x="860.37" y="306.01" transform="rotate(-14.23 860.37 306.01)" text-anchor="middle" font-size="11.24" fill="#1a1a1a">confusión mental</text>
+<text x="863.55" y="318.54" transform="rotate(-14.23 863.55 318.54)" text-anchor="middle" font-size="11.24" fill="#1a1a1a">pensamientos confusos</text>
+<text x="866.73" y="331.07" transform="rotate(-14.23 866.73 331.07)" text-anchor="middle" font-size="11.24" fill="#1a1a1a">concentración y</text>
+<text x="869.9" y="343.6" transform="rotate(-14.23 869.9 343.6)" text-anchor="middle" font-size="11.24" fill="#1a1a1a">memoria insuficientes.</text>
+<text x="873.08" y="356.12" transform="rotate(-14.23 873.08 356.12)" text-anchor="middle" font-size="11.24" fill="#1a1a1a">falta de fe</text>
+<text x="876.26" y="368.65" transform="rotate(-14.23 876.26 368.65)" text-anchor="middle" font-size="11.24" fill="#1a1a1a">influenciable,</text>
+<text x="879.43" y="381.18" transform="rotate(-14.23 879.43 381.18)" text-anchor="middle" font-size="11.24" fill="#1a1a1a">vacilante, perturbado</text>
+<text x="882.61" y="393.71" transform="rotate(-14.23 882.61 393.71)" text-anchor="middle" font-size="11.24" fill="#1a1a1a">desilusión</text>
+<text x="885.79" y="406.23" transform="rotate(-14.23 885.79 406.23)" text-anchor="middle" font-size="11.24" fill="#1a1a1a">pensamientos negativos</text>
+<text x="888.96" y="418.76" transform="rotate(-14.23 888.96 418.76)" text-anchor="middle" font-size="11.24" fill="#1a1a1a">imágenes destructivas</text>
+<text x="892.14" y="431.29" transform="rotate(-14.23 892.14 431.29)" text-anchor="middle" font-size="11.24" fill="#1a1a1a">exceso</text>
+<text x="895.32" y="443.82" transform="rotate(-14.23 895.32 443.82)" text-anchor="middle" font-size="11.24" fill="#1a1a1a">vive fuera de las</text>
+<text x="898.49" y="456.34" transform="rotate(-14.23 898.49 456.34)" text-anchor="middle" font-size="11.24" fill="#1a1a1a">realidades diarias</text>
+<text x="901.67" y="468.87" transform="rotate(-14.23 901.67 468.87)" text-anchor="middle" font-size="11.24" fill="#1a1a1a">fanático</text>
+<text x="904.85" y="481.4" transform="rotate(-14.23 904.85 481.4)" text-anchor="middle" font-size="11.24" fill="#1a1a1a">celoso,</text>
+<text x="908.02" y="493.93" transform="rotate(-14.23 908.02 493.93)" text-anchor="middle" font-size="11.24" fill="#1a1a1a">arrogante</text>
+<text x="911.2" y="506.46" transform="rotate(-14.23 911.2 506.46)" text-anchor="middle" font-size="11.24" fill="#1a1a1a">desdeñoso</text>
+<text x="903.55" y="568.2" transform="rotate(23.66 903.55 568.2)" text-anchor="middle" font-size="11.24" fill="#1a1a1a">estado deprimido</text>
+<text x="898.36" y="580.04" transform="rotate(23.66 898.36 580.04)" text-anchor="middle" font-size="11.24" fill="#1a1a1a">omisiones frecuentes</text>
+<text x="893.17" y="591.88" transform="rotate(23.66 893.17 591.88)" text-anchor="middle" font-size="11.24" fill="#1a1a1a">confusión mental,</text>
+<text x="887.99" y="603.71" transform="rotate(23.66 887.99 603.71)" text-anchor="middle" font-size="11.24" fill="#1a1a1a">la impresión de</text>
+<text x="882.8" y="615.55" transform="rotate(23.66 882.8 615.55)" text-anchor="middle" font-size="11.24" fill="#1a1a1a">no ser amado,</text>
+<text x="877.62" y="627.39" transform="rotate(23.66 877.62 627.39)" text-anchor="middle" font-size="11.24" fill="#1a1a1a">persecución</text>
+<text x="872.43" y="639.23" transform="rotate(23.66 872.43 639.23)" text-anchor="middle" font-size="11.24" fill="#1a1a1a">pérdida de memoria</text>
+<text x="867.24" y="651.07" transform="rotate(23.66 867.24 651.07)" text-anchor="middle" font-size="11.24" fill="#1a1a1a">alucinaciones</text>
+<text x="862.06" y="662.9" transform="rotate(23.66 862.06 662.9)" text-anchor="middle" font-size="11.24" fill="#1a1a1a">falta de concentración</text>
+<text x="856.87" y="674.74" transform="rotate(23.66 856.87 674.74)" text-anchor="middle" font-size="11.24" fill="#1a1a1a">cuentista,</text>
+<text x="851.69" y="686.58" transform="rotate(23.66 851.69 686.58)" text-anchor="middle" font-size="11.24" fill="#1a1a1a">solo cree en lo que ve</text>
+<text x="846.5" y="698.42" transform="rotate(23.66 846.5 698.42)" text-anchor="middle" font-size="11.24" fill="#1a1a1a">esquizofrénico,</text>
+<text x="841.31" y="710.26" transform="rotate(23.66 841.31 710.26)" text-anchor="middle" font-size="11.24" fill="#1a1a1a">rechazo a evolucionar,</text>
+<text x="836.13" y="722.09" transform="rotate(23.66 836.13 722.09)" text-anchor="middle" font-size="11.24" fill="#1a1a1a">rechazo del silencio</text>
+<text x="830.94" y="733.93" transform="rotate(23.66 830.94 733.93)" text-anchor="middle" font-size="11.24" fill="#1a1a1a">y la meditación</text>
+<text x="825.76" y="745.77" transform="rotate(23.66 825.76 745.77)" text-anchor="middle" font-size="11.24" fill="#1a1a1a">incapaz de creer en</text>
+<text x="820.57" y="757.61" transform="rotate(23.66 820.57 757.61)" text-anchor="middle" font-size="11.24" fill="#1a1a1a">sí mismo.</text></g>
+
+<path d="M500 500 L470.56 527.08 A40 40 0 0 1 500 460 A40 40 0 0 1 529.44 527.08 Z" fill="#ffffff" stroke="none"/><path d="M470.56 527.08 A40 40 0 0 1 500 460 A40 40 0 0 1 529.44 527.08" fill="none" stroke="#000000" stroke-width="1.2"/>
+
+</svg>

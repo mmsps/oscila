@@ -1,10 +1,11 @@
 import { useNavigate } from 'react-router'
 import Grafico from '../../components/Grafico/Grafico'
-import { graficos } from '../../content/graficos'
+import { useGraficos } from '../../content/graficos'
 import { abrirNaHorizontal } from '../../lib/telaCheia'
 
 export default function Graficos() {
   const navigate = useNavigate()
+  const graficos = useGraficos()
 
   function abrir(id: string) {
     // A tela cheia precisa ser pedida no próprio toque; navegamos logo em seguida.

@@ -13,6 +13,7 @@ import {
   type Ponto,
   type Vista,
 } from '../../lib/zoom'
+import { useTextos } from '../../content/interface'
 
 // Um toque sem arrastar mais do que isto (em pixels) conta como toque.
 const MOVIMENTO_DE_TOQUE = 10
@@ -26,6 +27,7 @@ type Gesto =
  * um dedo arrasta; a pinça aproxima ou afasta até voltar ao gráfico inteiro. O gráfico nunca gira.
  */
 export default function Zoom({ children }: { children: ReactNode }) {
+  const t = useTextos()
   const area = useRef<HTMLDivElement>(null)
   const [vista, setVista] = useState<Vista>(VISTA_INTEIRA)
   const [animar, setAnimar] = useState(false)
@@ -142,7 +144,7 @@ export default function Zoom({ children }: { children: ReactNode }) {
       </div>
       {ampliada(vista) && (
         <button type="button" className="botao-discreto zoom-voltar" onClick={() => mudar(VISTA_INTEIRA, true)}>
-          Ver inteiro
+          {t.grafico.verInteiro}
         </button>
       )}
     </div>

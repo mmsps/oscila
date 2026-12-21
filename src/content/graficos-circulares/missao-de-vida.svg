@@ -2,7 +2,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" class="grafico" viewBox="12 12 976 836" width="976" height="836" font-family="Arial, Helvetica, sans-serif">
 <title>Missão de vida</title>
 <desc>Centro do gráfico em (500, 500). Ângulos no sentido horário a partir do topo: de 225 a 495 graus.</desc>
-<rect x="12" y="12" width="976" height="836" fill="#ffffff"/>
+<path d="M500 500 L162 838 A478 478 0 0 1 500 22 A478 478 0 0 1 838 838 Z" fill="#ffffff"/>
 <g fill-rule="evenodd"><path d="M218.57 781.43 A398 398 0 0 1 197.01 758.08 L461.94 532.42 A50 50 0 0 0 464.64 535.36 Z" fill="#ffebeb"/>
 <path d="M197.01 758.08 A398 398 0 0 1 177.39 733.08 L459.47 529.28 A50 50 0 0 0 461.94 532.42 Z" fill="#ffebeb"/>
 <path d="M177.39 733.08 A398 398 0 0 1 159.82 706.6 L457.26 525.95 A50 50 0 0 0 459.47 529.28 Z" fill="#ffebeb"/>

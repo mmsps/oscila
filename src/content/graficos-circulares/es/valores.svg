@@ -1,0 +1,153 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" class="grafico" viewBox="12 12 976 976" width="976" height="976" font-family="Arial, Helvetica, sans-serif">
+<title>Valores e intercambio de energía</title>
+<desc>Centro do gráfico em (500, 500). Ângulos no sentido horário a partir do topo: de 0 a 360 graus.</desc>
+<circle cx="500" cy="500" r="478" fill="#ffffff"/>
+<g fill-rule="evenodd"><path d="M500 330 A170 170 0 0 1 670 500 L588 500 A88 88 0 0 0 500 412 Z" fill="#bcff1f"/>
+<path d="M670 500 A170 170 0 0 1 500 670 L500 588 A88 88 0 0 0 588 500 Z" fill="#2fe43b"/>
+<path d="M500 670 A170 170 0 0 1 330 500 L412 500 A88 88 0 0 0 500 588 Z" fill="#bcff1f"/>
+<path d="M330 500 A170 170 0 0 1 500 330 L500 412 A88 88 0 0 0 412 500 Z" fill="#2fe43b"/>
+<path d="M500 245 A255 255 0 0 1 755 500 A255 255 0 0 1 500 755 L500 670 A170 170 0 0 0 670 500 A170 170 0 0 0 500 330 Z" fill="#fff5b8"/>
+<path d="M500 755 A255 255 0 0 1 245 500 A255 255 0 0 1 500 245 L500 330 A170 170 0 0 0 330 500 A170 170 0 0 0 500 670 Z" fill="#d2aeef"/>
+<path d="M662.71 162.14 A375 375 0 0 1 793.19 266.19 L699.37 341.01 A255 255 0 0 0 610.64 270.25 Z" fill="#fdbff6"/>
+<path d="M865.6 416.55 A375 375 0 0 1 865.6 583.45 L748.61 556.74 A255 255 0 0 0 748.61 443.26 Z" fill="#fdbff6"/>
+<path d="M793.19 733.81 A375 375 0 0 1 662.71 837.86 L610.64 729.75 A255 255 0 0 0 699.37 658.99 Z" fill="#fdbff6"/>
+<path d="M500 875 A375 375 0 0 1 337.29 837.86 L389.36 729.75 A255 255 0 0 0 500 755 Z" fill="#fdbff6"/>
+<path d="M206.81 733.81 A375 375 0 0 1 134.4 583.45 L251.39 556.74 A255 255 0 0 0 300.63 658.99 Z" fill="#fdbff6"/>
+<path d="M134.4 416.55 A375 375 0 0 1 206.81 266.19 L300.63 341.01 A255 255 0 0 0 251.39 443.26 Z" fill="#fdbff6"/>
+<path d="M337.29 162.14 A375 375 0 0 1 500 125 L500 245 A255 255 0 0 0 389.36 270.25 Z" fill="#fdbff6"/>
+<path d="M500 30 A470 470 0 0 1 660.75 58.34 L628.26 147.62 A375 375 0 0 0 500 125 Z" fill="#8afdff"/>
+<path d="M802.11 139.96 A470 470 0 0 1 907.03 265 L824.76 312.5 A375 375 0 0 0 741.05 212.73 Z" fill="#8afdff"/>
+<path d="M962.86 418.39 A470 470 0 0 1 962.86 581.61 L869.3 565.12 A375 375 0 0 0 869.3 434.88 Z" fill="#8afdff"/>
+<path d="M907.03 735 A470 470 0 0 1 802.11 860.04 L741.05 787.27 A375 375 0 0 0 824.76 687.5 Z" fill="#8afdff"/>
+<path d="M660.75 941.66 A470 470 0 0 1 500 970 L500 875 A375 375 0 0 0 628.26 852.38 Z" fill="#8afdff"/>
+<path d="M339.25 941.66 A470 470 0 0 1 197.89 860.04 L258.95 787.27 A375 375 0 0 0 371.74 852.38 Z" fill="#8afdff"/>
+<path d="M92.97 735 A470 470 0 0 1 37.14 581.61 L130.7 565.12 A375 375 0 0 0 175.24 687.5 Z" fill="#8afdff"/>
+<path d="M37.14 418.39 A470 470 0 0 1 92.97 265 L175.24 312.5 A375 375 0 0 0 130.7 434.88 Z" fill="#8afdff"/>
+<path d="M197.89 139.96 A470 470 0 0 1 339.25 58.34 L371.74 147.62 A375 375 0 0 0 258.95 212.73 Z" fill="#8afdff"/></g>
+<g fill="none" stroke="#000000" stroke-width="1.2"><path d="M500 588 A88 88 0 0 1 423.79 456 A88 88 0 0 1 576.21 456 A88 88 0 0 1 500 588"/>
+<path d="M500 550 A50 50 0 0 1 456.7 475 A50 50 0 0 1 543.3 475 A50 50 0 0 1 500 550"/>
+<path d="M500 412 L500 330"/>
+<path d="M588 500 L670 500"/>
+<path d="M500 588 L500 670"/>
+<path d="M412 500 L330 500"/>
+<path d="M500 330 A170 170 0 0 1 647.22 585 A170 170 0 0 1 352.78 585 A170 170 0 0 1 500 330"/>
+<path d="M500 412 A88 88 0 0 1 576.21 544 A88 88 0 0 1 423.79 544 A88 88 0 0 1 500 412"/>
+<path d="M500 330 L500 245"/>
+<path d="M500 670 L500 755"/>
+<path d="M500 245 A255 255 0 0 1 720.84 627.5 A255 255 0 0 1 279.16 627.5 A255 255 0 0 1 500 245"/>
+<path d="M500 330 A170 170 0 0 1 647.22 585 A170 170 0 0 1 352.78 585 A170 170 0 0 1 500 330"/>
+<path d="M500 245 L500 125"/>
+<path d="M610.64 270.25 L662.71 162.14"/>
+<path d="M699.37 341.01 L793.19 266.19"/>
+<path d="M748.61 443.26 L865.6 416.55"/>
+<path d="M748.61 556.74 L865.6 583.45"/>
+<path d="M699.37 658.99 L793.19 733.81"/>
+<path d="M610.64 729.75 L662.71 837.86"/>
+<path d="M500 755 L500 875"/>
+<path d="M389.36 729.75 L337.29 837.86"/>
+<path d="M300.63 658.99 L206.81 733.81"/>
+<path d="M251.39 556.74 L134.4 583.45"/>
+<path d="M251.39 443.26 L134.4 416.55"/>
+<path d="M300.63 341.01 L206.81 266.19"/>
+<path d="M389.36 270.25 L337.29 162.14"/>
+<path d="M500 125 A375 375 0 0 1 824.76 687.5 A375 375 0 0 1 175.24 687.5 A375 375 0 0 1 500 125"/>
+<path d="M500 245 A255 255 0 0 1 720.84 627.5 A255 255 0 0 1 279.16 627.5 A255 255 0 0 1 500 245"/>
+<path d="M500 125 L500 30"/>
+<path d="M628.26 147.62 L660.75 58.34"/>
+<path d="M741.05 212.73 L802.11 139.96"/>
+<path d="M824.76 312.5 L907.03 265"/>
+<path d="M869.3 434.88 L962.86 418.39"/>
+<path d="M869.3 565.12 L962.86 581.61"/>
+<path d="M824.76 687.5 L907.03 735"/>
+<path d="M741.05 787.27 L802.11 860.04"/>
+<path d="M628.26 852.38 L660.75 941.66"/>
+<path d="M500 875 L500 970"/>
+<path d="M371.74 852.38 L339.25 941.66"/>
+<path d="M258.95 787.27 L197.89 860.04"/>
+<path d="M175.24 687.5 L92.97 735"/>
+<path d="M130.7 565.12 L37.14 581.61"/>
+<path d="M130.7 434.88 L37.14 418.39"/>
+<path d="M175.24 312.5 L92.97 265"/>
+<path d="M258.95 212.73 L197.89 139.96"/>
+<path d="M371.74 147.62 L339.25 58.34"/>
+<path d="M500 30 A470 470 0 0 1 907.03 735 A470 470 0 0 1 92.97 735 A470 470 0 0 1 500 30"/>
+<path d="M500 125 A375 375 0 0 1 824.76 687.5 A375 375 0 0 1 175.24 687.5 A375 375 0 0 1 500 125"/></g>
+<g><path id="valores-curva1" d="M500 562.35 A62.35 62.35 0 0 1 446 468.83 A62.35 62.35 0 0 1 554 468.83 A62.35 62.35 0 0 1 500 562.35" fill="none"/><text font-size="19" fill="#000000"><textPath href="#valores-curva1" startOffset="50%" text-anchor="middle">¿PUEDE HABER INTERCAMBIO DE ENERGÍA?</textPath></text>
+<text x="585.77" y="414.23" transform="rotate(45 585.77 414.23)" text-anchor="middle" font-size="22" fill="#000000">NO</text>
+<text x="594.72" y="594.72" transform="rotate(135 594.72 594.72)" text-anchor="middle" font-size="22" fill="#000000">INTERCAMBIO</text>
+<text x="576.83" y="576.83" transform="rotate(135 576.83 576.83)" text-anchor="middle" font-size="22" fill="#000000">DE SERVICIO</text>
+<text x="405.28" y="594.72" transform="rotate(225 405.28 594.72)" text-anchor="middle" font-size="22" fill="#000000">VALOR</text>
+<text x="423.17" y="576.83" transform="rotate(225 423.17 576.83)" text-anchor="middle" font-size="22" fill="#000000">SIMBÓLICO</text>
+<text x="414.23" y="414.23" transform="rotate(315 414.23 414.23)" text-anchor="middle" font-size="22" fill="#000000">SÍ</text>
+<text x="717.45" y="500" transform="rotate(90 717.45 500)" text-anchor="middle" font-size="22" fill="#000000">TRATAMIENTO</text>
+<text x="692.15" y="500" transform="rotate(90 692.15 500)" text-anchor="middle" font-size="22" fill="#000000">COMPLETO</text>
+<text x="295.2" y="500" transform="rotate(270 295.2 500)" text-anchor="middle" font-size="22" fill="#000000">CADA SESIÓN</text>
+<text x="571.15" y="188.29" transform="rotate(12.86 571.15 188.29)" text-anchor="middle" font-size="21" fill="#000000">600 a 700</text>
+<text x="565.77" y="211.84" transform="rotate(12.86 565.77 211.84)" text-anchor="middle" font-size="21" fill="#000000">reales</text>
+<text x="699.35" y="250.03" transform="rotate(38.57 699.35 250.03)" text-anchor="middle" font-size="21" fill="#000000">700 a 800</text>
+<text x="684.29" y="268.91" transform="rotate(38.57 684.29 268.91)" text-anchor="middle" font-size="21" fill="#000000">reales</text>
+<text x="788.06" y="361.28" transform="rotate(64.29 788.06 361.28)" text-anchor="middle" font-size="21" fill="#000000">800 a 900</text>
+<text x="766.3" y="371.75" transform="rotate(64.29 766.3 371.75)" text-anchor="middle" font-size="21" fill="#000000">reales</text>
+<text x="819.73" y="500" transform="rotate(90 819.73 500)" text-anchor="middle" font-size="21" fill="#000000">900 a 1.000</text>
+<text x="795.58" y="500" transform="rotate(90 795.58 500)" text-anchor="middle" font-size="21" fill="#000000">reales</text>
+<text x="788.06" y="638.72" transform="rotate(115.71 788.06 638.72)" text-anchor="middle" font-size="21" fill="#000000">1000 a 1100</text>
+<text x="766.3" y="628.25" transform="rotate(115.71 766.3 628.25)" text-anchor="middle" font-size="21" fill="#000000">reales</text>
+<text x="699.35" y="749.97" transform="rotate(141.43 699.35 749.97)" text-anchor="middle" font-size="21" fill="#000000">1100 a 1200</text>
+<text x="684.29" y="731.09" transform="rotate(141.43 684.29 731.09)" text-anchor="middle" font-size="21" fill="#000000">reales</text>
+<text x="571.15" y="811.71" transform="rotate(167.14 571.15 811.71)" text-anchor="middle" font-size="21" fill="#000000">1200 a 1300</text>
+<text x="565.77" y="788.16" transform="rotate(167.14 565.77 788.16)" text-anchor="middle" font-size="21" fill="#000000">reales</text>
+<text x="428.85" y="811.71" transform="rotate(192.86 428.85 811.71)" text-anchor="middle" font-size="21" fill="#000000">10 a 50</text>
+<text x="434.23" y="788.16" transform="rotate(192.86 434.23 788.16)" text-anchor="middle" font-size="21" fill="#000000">reales</text>
+<text x="300.65" y="749.97" transform="rotate(218.57 300.65 749.97)" text-anchor="middle" font-size="21" fill="#000000">100 a 150</text>
+<text x="315.71" y="731.09" transform="rotate(218.57 315.71 731.09)" text-anchor="middle" font-size="21" fill="#000000">reales</text>
+<text x="211.94" y="638.72" transform="rotate(244.29 211.94 638.72)" text-anchor="middle" font-size="21" fill="#000000">150 a 200</text>
+<text x="233.7" y="628.25" transform="rotate(244.29 233.7 628.25)" text-anchor="middle" font-size="21" fill="#000000">reales</text>
+<text x="180.28" y="500" transform="rotate(270 180.28 500)" text-anchor="middle" font-size="21" fill="#000000">200 a 300</text>
+<text x="204.43" y="500" transform="rotate(270 204.43 500)" text-anchor="middle" font-size="21" fill="#000000">reales</text>
+<text x="211.94" y="361.28" transform="rotate(295.71 211.94 361.28)" text-anchor="middle" font-size="21" fill="#000000">300 a 400</text>
+<text x="233.7" y="371.75" transform="rotate(295.71 233.7 371.75)" text-anchor="middle" font-size="21" fill="#000000">reales</text>
+<text x="300.65" y="250.03" transform="rotate(321.43 300.65 250.03)" text-anchor="middle" font-size="21" fill="#000000">400 a 500</text>
+<text x="315.71" y="268.91" transform="rotate(321.43 315.71 268.91)" text-anchor="middle" font-size="21" fill="#000000">reales</text>
+<text x="428.85" y="188.29" transform="rotate(347.14 428.85 188.29)" text-anchor="middle" font-size="21" fill="#000000">500 a 600</text>
+<text x="434.23" y="211.84" transform="rotate(347.14 434.23 211.84)" text-anchor="middle" font-size="21" fill="#000000">reales</text>
+<text x="574.19" y="79.27" transform="rotate(10 574.19 79.27)" text-anchor="middle" font-size="21" fill="#000000">2200 a 2300</text>
+<text x="569.99" y="103.05" transform="rotate(10 569.99 103.05)" text-anchor="middle" font-size="21" fill="#000000">reales</text>
+<text x="713.61" y="130.01" transform="rotate(30 713.61 130.01)" text-anchor="middle" font-size="21" fill="#000000">2300 a 2400</text>
+<text x="701.54" y="150.93" transform="rotate(30 701.54 150.93)" text-anchor="middle" font-size="21" fill="#000000">reales</text>
+<text x="827.27" y="225.39" transform="rotate(50 827.27 225.39)" text-anchor="middle" font-size="21" fill="#000000">2400 a 2500</text>
+<text x="808.77" y="240.91" transform="rotate(50 808.77 240.91)" text-anchor="middle" font-size="21" fill="#000000">reales</text>
+<text x="901.46" y="353.88" transform="rotate(70 901.46 353.88)" text-anchor="middle" font-size="21" fill="#000000">2500 a 2600</text>
+<text x="878.77" y="362.14" transform="rotate(70 878.77 362.14)" text-anchor="middle" font-size="21" fill="#000000">reales</text>
+<text x="927.23" y="500" transform="rotate(90 927.23 500)" text-anchor="middle" font-size="21" fill="#000000">2600 a 2700</text>
+<text x="903.08" y="500" transform="rotate(90 903.08 500)" text-anchor="middle" font-size="21" fill="#000000">reales</text>
+<text x="901.46" y="646.12" transform="rotate(110 901.46 646.12)" text-anchor="middle" font-size="21" fill="#000000">2700 a 2800</text>
+<text x="878.77" y="637.86" transform="rotate(110 878.77 637.86)" text-anchor="middle" font-size="21" fill="#000000">reales</text>
+<text x="827.27" y="774.61" transform="rotate(130 827.27 774.61)" text-anchor="middle" font-size="21" fill="#000000">2800 a 2900</text>
+<text x="808.77" y="759.09" transform="rotate(130 808.77 759.09)" text-anchor="middle" font-size="21" fill="#000000">reales</text>
+<text x="713.61" y="869.99" transform="rotate(150 713.61 869.99)" text-anchor="middle" font-size="21" fill="#000000">2900 a 3000</text>
+<text x="701.54" y="849.07" transform="rotate(150 701.54 849.07)" text-anchor="middle" font-size="21" fill="#000000">reales</text>
+<text x="574.19" y="920.73" transform="rotate(170 574.19 920.73)" text-anchor="middle" font-size="21" fill="#000000">&gt; 3000</text>
+<text x="569.99" y="896.95" transform="rotate(170 569.99 896.95)" text-anchor="middle" font-size="21" fill="#000000">reales</text>
+<text x="425.81" y="920.73" transform="rotate(190 425.81 920.73)" text-anchor="middle" font-size="21" fill="#000000">1300 a 1400</text>
+<text x="430.01" y="896.95" transform="rotate(190 430.01 896.95)" text-anchor="middle" font-size="21" fill="#000000">reales</text>
+<text x="286.39" y="869.99" transform="rotate(210 286.39 869.99)" text-anchor="middle" font-size="21" fill="#000000">1400 a 1500</text>
+<text x="298.46" y="849.07" transform="rotate(210 298.46 849.07)" text-anchor="middle" font-size="21" fill="#000000">reales</text>
+<text x="172.73" y="774.61" transform="rotate(230 172.73 774.61)" text-anchor="middle" font-size="21" fill="#000000">1500 a 1600</text>
+<text x="191.23" y="759.09" transform="rotate(230 191.23 759.09)" text-anchor="middle" font-size="21" fill="#000000">reales</text>
+<text x="98.54" y="646.12" transform="rotate(250 98.54 646.12)" text-anchor="middle" font-size="21" fill="#000000">1600 a 1700</text>
+<text x="121.23" y="637.86" transform="rotate(250 121.23 637.86)" text-anchor="middle" font-size="21" fill="#000000">reales</text>
+<text x="72.78" y="500" transform="rotate(270 72.78 500)" text-anchor="middle" font-size="21" fill="#000000">1700 a 1800</text>
+<text x="96.93" y="500" transform="rotate(270 96.93 500)" text-anchor="middle" font-size="21" fill="#000000">reales</text>
+<text x="98.54" y="353.88" transform="rotate(290 98.54 353.88)" text-anchor="middle" font-size="21" fill="#000000">1800 a 1900</text>
+<text x="121.23" y="362.14" transform="rotate(290 121.23 362.14)" text-anchor="middle" font-size="21" fill="#000000">reales</text>
+<text x="172.73" y="225.39" transform="rotate(310 172.73 225.39)" text-anchor="middle" font-size="21" fill="#000000">1900 a 2000</text>
+<text x="191.23" y="240.91" transform="rotate(310 191.23 240.91)" text-anchor="middle" font-size="21" fill="#000000">reales</text>
+<text x="286.39" y="130.01" transform="rotate(330 286.39 130.01)" text-anchor="middle" font-size="21" fill="#000000">2000 a 2100</text>
+<text x="298.46" y="150.93" transform="rotate(330 298.46 150.93)" text-anchor="middle" font-size="21" fill="#000000">reales</text>
+<text x="425.81" y="79.27" transform="rotate(350 425.81 79.27)" text-anchor="middle" font-size="21" fill="#000000">2100 a 2200</text>
+<text x="430.01" y="103.05" transform="rotate(350 430.01 103.05)" text-anchor="middle" font-size="21" fill="#000000">reales</text></g>
+<path d="M500 26 A474 474 0 0 1 910.5 737 A474 474 0 0 1 89.5 737 A474 474 0 0 1 500 26" fill="none" stroke="#000000" stroke-width="8"/>
+<circle cx="500" cy="500" r="50" fill="#ffffff" stroke="#000000" stroke-width="1.2"/>
+
+</svg>

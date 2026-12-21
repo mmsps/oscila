@@ -1,0 +1,59 @@
+{
+  "instrumento": "pendulo",
+  "titulo": "Practice yes and no",
+  "fonte": "Adapted from the Pequeno Manual do Pêndulo (Little Pendulum Manual) by Julien Lejamble, in the Portuguese translation by Maria Fernanda Coelho, published by subtil.net under the CC BY-SA 4.0 license.",
+  "preparo": {
+    "titulo": "Get ready",
+    "blocos": [
+      {
+        "tipo": "paragrafo",
+        "texto": "Lay your phone flat on the table and hold the pendulum over the cross, in the center of the target."
+      },
+      {
+        "tipo": "lista",
+        "itens": [
+          {
+            "rotulo": "How to hold it",
+            "texto": "Hold the cord firmly, but without pulling it tight, so that the weight can move with complete freedom. A simple way is to hold it with your dominant hand, between thumb and index finger, with the cord inside your hand and the weight hanging under your index finger."
+          },
+          {
+            "rotulo": "Calm your mind",
+            "texto": "Use your breath, a meditation or any other means you choose. Stay light and relaxed, with your eyes open."
+          }
+        ]
+      }
+    ]
+  },
+  "calibracao": {
+    "sim": {
+      "titulo": "First contact: your yes",
+      "texto": "Ask the pendulum to show you its “yes” and watch the movement. From now on, this will be the “yes” signal for you. Which movement did it make?"
+    },
+    "nao": {
+      "titulo": "Second contact: your no",
+      "texto": "Following the same process, find out which movement means “no” for you. Which movement did it make?"
+    },
+    "verificar": {
+      "titulo": "Check",
+      "texto": "Relax your mind, forget the request and watch the pendulum stop moving. Then repeat the experience a few times to check the result. Did the movement repeat?"
+    },
+    "mudou": "If the answers change, it is better to try again later, as you may be too restless.",
+    "convencao": {
+      "titulo": "Your convention",
+      "texto": "If other people have conventions different from yours, that does not matter and should not make you doubt it or change it: you are the one who established it."
+    }
+  },
+  "pratica": {
+    "texto": "Focus on the request, not on the answer. Mark the movement you saw and let the pendulum stop before the next request.",
+    "pedidos": {
+      "sim": "Pendulum, give me a yes.",
+      "nao": "Pendulum, give me a no."
+    },
+    "quantidade": 10
+  },
+  "resultado": {
+    "titulo": "Practice complete",
+    "todasCertas": "Be glad: you have just laid the cornerstone of a beneficial relationship between two parts of yourself.",
+    "algumasErradas": "If the answers changed, it is better to try again later, with a calmer mind."
+  }
+}

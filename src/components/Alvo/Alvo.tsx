@@ -1,7 +1,10 @@
+import { useTextos } from '../../content/interface'
+
 // Alvo com uma cruz no centro, para posicionar o instrumento sobre o celular deitado.
 export default function Alvo({ compacto = false }: { compacto?: boolean }) {
+  const t = useTextos()
   return (
-    <svg className={compacto ? 'alvo compacto' : 'alvo'} viewBox="0 0 200 200" role="img" aria-label="Alvo com uma cruz no centro">
+    <svg className={compacto ? 'alvo compacto' : 'alvo'} viewBox="0 0 200 200" role="img" aria-label={t.alvo}>
       <circle cx="100" cy="100" r="96" className="alvo-anel" />
       <circle cx="100" cy="100" r="70" className="alvo-anel" />
       <circle cx="100" cy="100" r="44" className="alvo-anel" />

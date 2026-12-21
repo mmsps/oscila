@@ -3,6 +3,7 @@ import { renderToString } from 'react-dom/server'
 import { MemoryRouter } from 'react-router'
 import App from './App'
 import pacote from '../package.json'
+import { ProvedorDeIdioma, type Idioma } from './lib/idioma'
 
 const telas = [
   { rota: '/', titulo: 'Oscila' },
@@ -57,5 +58,37 @@ describe('navegação', () => {
     for (const tela of telas) {
       expect(html).toContain(`href="${tela.rota}"`)
     }
+  })
+})
+
+describe('idiomas', () => {
+  const renderizarEm = (idioma: Idioma, rota: string) =>
+    renderToString(
+      <ProvedorDeIdioma inicial={idioma}>
+        <MemoryRouter initialEntries={[rota]}>
+          <App />
+        </MemoryRouter>
+      </ProvedorDeIdioma>,
+    )
+
+  it('mostra o app em inglês', () => {
+    const html = renderizarEm('en', '/treinar')
+    expect(html).toContain('<h1>Practice yes and no</h1>')
+    expect(html).toContain('aria-label="Main menu"')
+  })
+
+  it('mostra o app em espanhol', () => {
+    const html = renderizarEm('es', '/consagrar')
+    expect(html).toContain('<h1>Consagrar el péndulo</h1>')
+    expect(html).toContain('>Siguiente<')
+  })
+
+  it('abre um gráfico traduzido', () => {
+    expect(renderizarEm('en', '/graficos/sim-nao-talvez')).toContain('Yes, No and Maybe')
+  })
+
+  it('deixa escolher o idioma no início', () => {
+    const html = renderizarEm('pt', '/')
+    for (const nome of ['Português', 'English', 'Español']) expect(html).toContain(nome)
   })
 })

@@ -1,0 +1,59 @@
+{
+  "instrumento": "pendulo",
+  "titulo": "Practicar sí y no",
+  "fonte": "Adaptado del Pequeno Manual do Pêndulo (Pequeño manual del péndulo), de Julien Lejamble, en la traducción al portugués de Maria Fernanda Coelho y edición de subtil.net, bajo la licencia CC BY-SA 4.0.",
+  "preparo": {
+    "titulo": "Prepárate",
+    "blocos": [
+      {
+        "tipo": "paragrafo",
+        "texto": "Acuesta el móvil sobre la mesa y sostén el péndulo sobre la cruz, en el centro de la diana."
+      },
+      {
+        "tipo": "lista",
+        "itens": [
+          {
+            "rotulo": "Cómo sostenerlo",
+            "texto": "Sostén el hilo con firmeza, pero sin tensarlo, para que el peso se mueva con total libertad. Una forma sencilla es sostenerlo con la mano dominante, entre el pulgar y el índice, con el hilo dentro de la mano y el peso colgando bajo el índice."
+          },
+          {
+            "rotulo": "Calma la mente",
+            "texto": "Usa la respiración, una meditación u otro medio de tu elección. Mantente ligero y relajado, con los ojos abiertos."
+          }
+        ]
+      }
+    ]
+  },
+  "calibracao": {
+    "sim": {
+      "titulo": "Primer contacto: tu sí",
+      "texto": "Pide al péndulo que te muestre su “sí” y observa el movimiento. A partir de ahora, será la señal del “sí” para ti. ¿Qué movimiento hizo?"
+    },
+    "nao": {
+      "titulo": "Segundo contacto: tu no",
+      "texto": "Siguiendo el mismo proceso, descubre qué movimiento significa “no” para ti. ¿Qué movimiento hizo?"
+    },
+    "verificar": {
+      "titulo": "Verifica",
+      "texto": "Relaja la mente, olvida la petición y mira cómo el péndulo deja de moverse. Después, repite la experiencia algunas veces para verificar el resultado. ¿Se repitió el movimiento?"
+    },
+    "mudou": "Si las respuestas cambian, es mejor intentarlo de nuevo más tarde, porque puede que estés demasiado agitado.",
+    "convencao": {
+      "titulo": "Tu convención",
+      "texto": "Si otras personas tienen convenciones distintas de la tuya, no tiene importancia y no debe hacerte dudar de ella ni cambiarla: fuiste tú quien la estableció."
+    }
+  },
+  "pratica": {
+    "texto": "Concéntrate en la petición, no en la respuesta. Marca el movimiento que viste y deja que el péndulo se detenga antes de la siguiente petición.",
+    "pedidos": {
+      "sim": "Péndulo, dame un sí.",
+      "nao": "Péndulo, dame un no."
+    },
+    "quantidade": 10
+  },
+  "resultado": {
+    "titulo": "Práctica completada",
+    "todasCertas": "Alégrate: acabas de poner la primera piedra de una relación beneficiosa entre dos partes de ti mismo.",
+    "algumasErradas": "Si las respuestas cambiaron, es mejor intentarlo de nuevo más tarde, con la mente más tranquila."
+  }
+}
