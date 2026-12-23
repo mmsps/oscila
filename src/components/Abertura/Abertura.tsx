@@ -2,29 +2,10 @@ import { useEffect, useState } from 'react'
 
 // Tela de abertura: o ícone do Oscila com o pêndulo balançando, por cerca de 2,5 segundos.
 // Um toque pula a abertura.
-// No Android, o sistema mostra antes o ícone parado, num círculo, e isso não pode ser desligado.
-// Por isso a abertura começa igual a ele (forma, tamanho, lugar e ângulo do pêndulo):
-// parece uma imagem só, que começa a balançar.
 export const DURACAO_DA_ABERTURA = 2500
 const DURACAO_DO_SUMICO = 400
 
-// O círculo do sistema fica no centro da tela toda; a abertura, no centro da área entre as barras.
-// Com a barra de botões do Android (48 px), maior que a de cima, a diferença é de alguns pixels.
-export function desvioDoCentro(alturaDaTela: number, alturaDaArea: number) {
-  const barras = alturaDaTela - alturaDaArea
-  if (barras < 70 || barras > 96) return 0
-  return 48 - barras / 2
-}
-
-function desvioNesteAparelho() {
-  if (typeof window === 'undefined') return 0
-  const noAndroidInstalado =
-    /Android/.test(navigator.userAgent) && window.matchMedia('(display-mode: standalone)').matches
-  return noAndroidInstalado ? desvioDoCentro(window.screen.height, window.innerHeight) : 0
-}
-
 export default function Abertura() {
-  const [desvio] = useState(desvioNesteAparelho)
   const [fase, setFase] = useState<'visivel' | 'sumindo' | 'fim'>('visivel')
 
   useEffect(() => {
@@ -46,13 +27,9 @@ export default function Abertura() {
       aria-hidden="true"
       onClick={() => setFase('sumindo')}
     >
-      <svg
-        className="abertura-icone"
-        viewBox="0 0 512 512"
-        style={desvio ? { transform: `translateY(${desvio}px)` } : undefined}
-      >
-        <circle cx="256" cy="256" r="256" fill="#3f4a5c" />
-        <g transform="translate(256 256) scale(0.96) translate(-256 -232)">
+      <svg className="abertura-icone" viewBox="0 0 512 512">
+        <rect width="512" height="512" rx="96" fill="#3f4a5c" />
+        <g transform="translate(0 24)">
           <path d="M60 384 A196 196 0 0 1 452 384 Z" fill="#4b5767" stroke="#7d9a8c" strokeWidth="12" strokeLinejoin="round" />
           <g stroke="#8b939c" strokeWidth="4">
             <line x1="86.3" y1="286" x2="209.2" y2="357" />

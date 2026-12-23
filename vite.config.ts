@@ -35,7 +35,11 @@ export default defineConfig({
         icons: [
           { src: 'icone-192.png', sizes: '192x192', type: 'image/png', purpose: 'any' },
           { src: 'icone-512.png', sizes: '512x512', type: 'image/png', purpose: 'any' },
-          { src: 'icone-maskable-512.png', sizes: '512x512', type: 'image/png', purpose: 'maskable' },
+          // O Android mostra um ícone, cortado em círculo, antes da abertura do Oscila. Ele escolhe o
+          // arquivo pelo tamanho: o menor vai para a tela inicial, e o maior, liso e da cor do
+          // fundo, para essa tela. Assim nenhum ícone aparece antes da abertura.
+          { src: 'icone-maskable-332.png', sizes: '332x332', type: 'image/png', purpose: 'maskable' },
+          { src: 'abertura-lisa-1024.png', sizes: '1024x1024', type: 'image/png', purpose: 'maskable' },
           { src: 'icone.svg', sizes: 'any', type: 'image/svg+xml', purpose: 'any' },
         ],
       },
