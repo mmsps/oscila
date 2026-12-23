@@ -27,7 +27,8 @@ export default defineConfig({
         short_name: 'Oscila',
         description: 'Aprenda radiestesia com pêndulo, com calma.',
         lang: 'pt-BR',
-        theme_color: '#3f4a5c',
+        // Igual ao fundo: as barras do Android não mudam de cor quando a abertura começa.
+        theme_color: '#f6f3ee',
         background_color: '#f6f3ee',
         display: 'standalone',
         start_url: '/oscila/',
@@ -35,10 +36,8 @@ export default defineConfig({
         icons: [
           { src: 'icone-192.png', sizes: '192x192', type: 'image/png', purpose: 'any' },
           { src: 'icone-512.png', sizes: '512x512', type: 'image/png', purpose: 'any' },
-          // O Android corta este ícone em círculo e o mostra antes da abertura do Oscila. O desenho é o
-          // ícone quadrado sobre a cor do fundo do app: o corte não aparece, e só se vê o quadrado.
-          { src: 'icone-quadrado-1024.png', sizes: '1024x1024', type: 'image/png', purpose: 'maskable' },
-          { src: 'icone.svg', sizes: 'any', type: 'image/svg+xml', purpose: 'any' },
+          // Sem ícone 'maskable': o Android o corta em círculo na tela que mostra antes da abertura, e o
+          // corte deixa um anel fino em volta do quadrado. Sem SVG: o Chrome o escolheria no lugar do PNG.
         ],
       },
     }),

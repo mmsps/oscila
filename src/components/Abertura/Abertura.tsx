@@ -1,4 +1,4 @@
-import { useEffect, useLayoutEffect, useRef, useState } from 'react'
+import { useEffect, useLayoutEffect, useRef, useState, type CSSProperties } from 'react'
 
 // Tela de abertura, por cerca de 2,5 segundos. Começa com o ícone parado no mesmo lugar em que o
 // Android o mostra antes de abrir o app; depois o nome aparece e o pêndulo balança.
@@ -22,27 +22,31 @@ export function movimentoAte(de: Retangulo, ate: Retangulo) {
 // altura de cada barra, e o ícone fica no centro da abertura.
 const BARRA_DE_BOTOES = 48
 
-export function desvioDoCentro(alturaDaTela: number, alturaDaJanela: number) {
+// Nos primeiros instantes, o Chrome mostra a página encostada no topo da tela e só depois a desce até
+// abaixo da barra de status. O ícone começa mais baixo, na altura dessa barra (`inicial`), para não
+// aparecer fora do lugar; a animação abertura-assentar, no CSS, tira essa altura quando a página desce.
+export function ajusteDaTela(alturaDaTela: number, alturaDaJanela: number) {
   const barras = alturaDaTela - alturaDaJanela
-  return barras >= 68 && barras <= 100 ? BARRA_DE_BOTOES - barras / 2 : 0
+  if (barras < 68 || barras > 100) return { desvio: 0, inicial: 0 }
+  return { desvio: BARRA_DE_BOTOES - barras / 2, inicial: barras - BARRA_DE_BOTOES }
 }
 
-function medirDesvio() {
+function medirAjuste() {
   const instalado = window.matchMedia('(display-mode: standalone) and (orientation: portrait)').matches
-  if (!instalado || !/Android/.test(navigator.userAgent)) return 0
-  return desvioDoCentro(window.screen.height, window.innerHeight)
+  if (!instalado || !/Android/.test(navigator.userAgent)) return { desvio: 0, inicial: 0 }
+  return ajusteDaTela(window.screen.height, window.innerHeight)
 }
 
 export default function Abertura() {
   const [fase, setFase] = useState<'visivel' | 'sumindo' | 'fim'>('visivel')
   const [movimento, setMovimento] = useState<{ icone: string; nome: string }>()
-  const [desvio, setDesvio] = useState(0)
+  const [ajuste, setAjuste] = useState({ desvio: 0, inicial: 0 })
   const icone = useRef<HTMLDivElement>(null)
   const nome = useRef<HTMLParagraphElement>(null)
 
   // Ao abrir, o Android pode mudar a altura da janela: mede de novo quando isso acontece.
   useLayoutEffect(() => {
-    const medir = () => setDesvio(medirDesvio())
+    const medir = () => setAjuste(medirAjuste())
     medir()
     window.addEventListener('resize', medir)
     return () => window.removeEventListener('resize', medir)
@@ -87,7 +91,10 @@ export default function Abertura() {
       aria-hidden="true"
       onClick={terminar}
     >
-      <div className="abertura-conjunto" style={{ top: desvio }}>
+      <div
+        className="abertura-conjunto"
+        style={{ top: ajuste.desvio, '--altura-inicial': `${ajuste.inicial}px` } as CSSProperties}
+      >
         <div className="abertura-lugar" ref={icone} style={{ transform: movimento?.icone }}>
           <svg className="abertura-icone" viewBox="0 0 512 512">
             <rect width="512" height="512" rx="96" fill="#3f4a5c" />
