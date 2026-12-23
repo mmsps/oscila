@@ -16,8 +16,17 @@ export default function Sobre() {
           {secao.paragrafos.map((texto) => (
             <p key={texto}>{texto}</p>
           ))}
+          {secao.itens && (
+            <ul className="sobre-lista">
+              {secao.itens.map((item) => (
+                <li key={item}>{item}</li>
+              ))}
+            </ul>
+          )}
+          {secao.final && <p>{secao.final}</p>}
         </Fragment>
       ))}
+      <p className="sobre-fonte">{sobre.fonte}</p>
 
       <h2 className="sobre-subtitulo">{sobre.instalarTitulo}</h2>
       <p>{sobre.instalarTexto}</p>
