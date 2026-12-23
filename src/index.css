@@ -915,19 +915,24 @@ body {
   color: var(--cor-texto-suave);
 }
 
-/* Tela de abertura. O ícone tem o tamanho do círculo que o Android mostra antes dela e
-   aparece sem efeito de entrada, para continuar de onde ele parou. */
+/* Tela de abertura */
 .abertura {
   position: fixed;
   inset: 0;
   z-index: 100;
-  --tamanho: min(221px, 72vw, 56dvh);
   display: flex;
+  flex-direction: column;
   align-items: center;
   justify-content: center;
+  gap: 1.25rem;
   background: var(--cor-fundo);
+  /* Cobre também as sobras: ao abrir, o Android muda a altura da tela por um instante. */
+  box-shadow: 0 0 0 100vmax var(--cor-fundo);
   opacity: 1;
-  transition: opacity 0.4s ease;
+  transition:
+    opacity 0.7s ease,
+    background-color 0.7s ease,
+    box-shadow 0.7s ease;
 }
 
 .abertura.sumindo {
@@ -935,35 +940,58 @@ body {
   pointer-events: none;
 }
 
+/* O ícone vai até o lugar do ícone da tela de início; o fundo só some quando ele está chegando. */
+.abertura.encolhendo {
+  transition-duration: 0.4s;
+  transition-delay: 0.35s;
+  opacity: 1;
+  background-color: transparent;
+  box-shadow: 0 0 0 100vmax transparent;
+}
+
+.abertura-lugar {
+  line-height: 0;
+  transition: transform 0.7s cubic-bezier(0.45, 0, 0.2, 1);
+}
+
+.abertura.encolhendo .abertura-nome {
+  opacity: 0;
+}
+
+.abrindo .inicio-icone {
+  visibility: hidden;
+}
+
 .abertura-icone {
-  width: var(--tamanho);
+  width: min(36vw, 36dvh, 9rem);
   height: auto;
+  animation: abertura-surgir 0.6s 0.3s ease-out backwards;
 }
 
 .abertura-pendulo {
-  transform: rotate(12deg);
   transform-origin: 256px 72px;
-  animation: abertura-balancar 1.6s ease-in-out infinite;
+  /* Termina inclinado para o mesmo lado do ícone da tela de início. */
+  transform: rotate(12deg);
+  animation: abertura-balancar 1.6s ease-in-out 1.5;
 }
 
 .abertura-nome {
-  position: absolute;
-  top: calc(50% + var(--tamanho) / 2 + 1.25rem);
   margin: 0;
   font-size: 1.75rem;
   font-weight: 500;
   letter-spacing: 0.06em;
   color: var(--cor-primaria);
-  animation: abertura-surgir 0.6s 0.2s ease-out both;
+  transition: opacity 0.3s ease;
+  animation: abertura-surgir 0.6s 0.5s ease-out backwards;
 }
 
 @keyframes abertura-balancar {
   0%,
   100% {
-    transform: rotate(12deg);
+    transform: rotate(-12deg);
   }
   50% {
-    transform: rotate(-12deg);
+    transform: rotate(12deg);
   }
 }
 
@@ -975,6 +1003,7 @@ body {
 }
 
 @media (prefers-reduced-motion: reduce) {
+  .abertura-icone,
   .abertura-pendulo,
   .abertura-nome {
     animation: none;

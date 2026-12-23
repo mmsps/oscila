@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest'
 import { renderToString } from 'react-dom/server'
-import Abertura, { DURACAO_DA_ABERTURA, desvioDoCentro } from './Abertura'
+import Abertura, { DURACAO_DA_ABERTURA, movimentoAte } from './Abertura'
 
 describe('abertura', () => {
   it('mostra o ícone e o nome do Oscila', () => {
@@ -15,10 +15,9 @@ describe('abertura', () => {
     expect(DURACAO_DA_ABERTURA).toBeLessThanOrEqual(3000)
   })
 
-  it('acompanha o centro do círculo do Android quando há barra de botões', () => {
-    expect(desvioDoCentro(873, 792)).toBe(7.5)
-    expect(desvioDoCentro(873, 873)).toBe(0)
-    expect(desvioDoCentro(873, 816)).toBe(0)
-    expect(desvioDoCentro(393, 873)).toBe(0)
+  it('leva o ícone até o tamanho e o centro do ícone da tela de início', () => {
+    const abertura = { left: 125, top: 325, width: 144, height: 144 }
+    const inicio = { left: 149, top: 72, width: 96, height: 96 }
+    expect(movimentoAte(abertura, inicio)).toBe(`translate(0px, -277px) scale(${96 / 144})`)
   })
 })
