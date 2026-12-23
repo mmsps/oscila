@@ -1,4 +1,5 @@
 import { useNavigate } from 'react-router'
+import Cabecalho from '../../components/Cabecalho/Cabecalho'
 import Grafico from '../../components/Grafico/Grafico'
 import { useGraficos } from '../../content/graficos'
 import { abrirNaHorizontal } from '../../lib/telaCheia'
@@ -15,7 +16,7 @@ export default function Graficos() {
 
   return (
     <section>
-      <h1>{graficos.titulo}</h1>
+      <Cabecalho titulo={graficos.titulo} />
       <p>{graficos.introducao}</p>
       <ul className="lista-graficos">
         {graficos.graficos.map((g) => (

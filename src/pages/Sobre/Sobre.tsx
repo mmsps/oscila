@@ -1,4 +1,5 @@
 import { Fragment } from 'react'
+import Cabecalho from '../../components/Cabecalho/Cabecalho'
 import EscolhaDeIdioma from '../../components/EscolhaDeIdioma/EscolhaDeIdioma'
 import { useTextos } from '../../content/interface'
 import { useIdioma } from '../../lib/idioma'
@@ -8,7 +9,7 @@ export default function Sobre() {
   const { idioma } = useIdioma()
   return (
     <section>
-      <h1>{sobre.titulo}</h1>
+      <Cabecalho titulo={sobre.titulo} />
 
       {sobre.secoes.map((secao) => (
         <Fragment key={secao.titulo}>

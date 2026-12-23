@@ -1,5 +1,6 @@
 import { useEffect, useRef, useState } from 'react'
 import { Link, useNavigate, useParams } from 'react-router'
+import Cabecalho from '../../components/Cabecalho/Cabecalho'
 import Grafico from '../../components/Grafico/Grafico'
 import Zoom from '../../components/Zoom/Zoom'
 import { buscarGrafico, useGraficos } from '../../content/graficos'
@@ -30,7 +31,7 @@ export default function GraficoAberto() {
   if (!definicao) {
     return (
       <main className="conteudo">
-        <h1>{graficos.titulo}</h1>
+        <Cabecalho titulo={graficos.titulo} />
         <p>{t.grafico.naoEncontrado}</p>
         <Link to="/graficos" className="botao secundario">
           {t.grafico.verGraficos}

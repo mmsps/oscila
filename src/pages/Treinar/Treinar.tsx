@@ -1,4 +1,5 @@
 import { useState } from 'react'
+import Cabecalho from '../../components/Cabecalho/Cabecalho'
 import Alvo from '../../components/Alvo/Alvo'
 import BarraDeProgresso from '../../components/BarraDeProgresso/BarraDeProgresso'
 import ConteudoDoPasso from '../../components/ConteudoDoPasso/ConteudoDoPasso'
@@ -86,7 +87,7 @@ export default function Treinar() {
     case 'preparo':
       return (
         <section className="treino">
-          <h1>{titulo}</h1>
+          <Cabecalho titulo={titulo} />
           <h2>{treino.preparo.titulo}</h2>
           <ConteudoDoPasso blocos={treino.preparo.blocos} />
           <Alvo />
@@ -126,7 +127,7 @@ export default function Treinar() {
       const texto = ehSim ? textos.sim : textos.nao
       return (
         <section className="treino">
-          <h1>{titulo}</h1>
+          <Cabecalho titulo={titulo} />
           <h2>{texto.titulo}</h2>
           <p>{texto.texto}</p>
           <Alvo compacto />
@@ -154,7 +155,7 @@ export default function Treinar() {
       const escolhido = ehSim ? sim : nao
       return (
         <section className="treino">
-          <h1>{titulo}</h1>
+          <Cabecalho titulo={titulo} />
           <h2>{textos.verificar.titulo}</h2>
           {escolhido && (
             <p className="nota">
@@ -182,7 +183,7 @@ export default function Treinar() {
     case 'mudou':
       return (
         <section className="treino">
-          <h1>{titulo}</h1>
+          <Cabecalho titulo={titulo} />
           <p>{textos.mudou}</p>
           <div className="botoes">
             <button type="button" className="botao secundario" onClick={() => setEtapa('preparo')}>
@@ -198,7 +199,7 @@ export default function Treinar() {
     case 'convencao':
       return (
         <section className="treino">
-          <h1>{titulo}</h1>
+          <Cabecalho titulo={titulo} />
           <h2>{textos.convencao.titulo}</h2>
           {calibracao && (
             <p className="placar">
@@ -221,7 +222,7 @@ export default function Treinar() {
       const atual = vistos.length
       return (
         <section className="treino">
-          <h1>{titulo}</h1>
+          <Cabecalho titulo={titulo} />
           <BarraDeProgresso atual={atual + 1} total={pedidos.length} prefixo={t.pedido} />
           <p className="pergunta">{pratica.pedidos[pedidos[atual]]}</p>
           <p className="nota">{pratica.texto}</p>
@@ -235,7 +236,7 @@ export default function Treinar() {
       const resultado = calibracao ? avaliar(pedidos, vistos, calibracao) : null
       return (
         <section className="treino">
-          <h1>{titulo}</h1>
+          <Cabecalho titulo={titulo} />
           <h2>{treino.resultado.titulo}</h2>
           {resultado && (
             <>

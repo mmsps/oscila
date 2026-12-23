@@ -39,6 +39,57 @@ body {
   color: var(--cor-primaria);
 }
 
+/* Cabeçalho das telas: título destacado, com uma linha embaixo, e o ícone que leva ao Sobre */
+.cabecalho {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+  padding-bottom: 0.75rem;
+  border-bottom: 1px solid var(--cor-borda);
+}
+
+.cabecalho::after {
+  content: '';
+  position: absolute;
+  bottom: -2px;
+  left: 0;
+  width: 4rem;
+  height: 3px;
+  border-radius: 2px;
+  background: var(--cor-destaque);
+}
+
+.conteudo .cabecalho h1 {
+  margin: 0;
+  font-size: 1.5rem;
+  font-weight: 600;
+  line-height: 1.2;
+  letter-spacing: 0.01em;
+}
+
+.cabecalho-icone {
+  flex: none;
+  display: grid;
+  place-items: center;
+  width: 2.75rem;
+  height: 2.75rem;
+  border-radius: 0.6rem;
+}
+
+.cabecalho-icone img {
+  display: block;
+  width: 2.5rem;
+  height: 2.5rem;
+}
+
+.cabecalho-icone:focus-visible {
+  outline: 2px solid var(--cor-destaque);
+  outline-offset: 2px;
+}
+
 .conteudo p {
   margin: 0 0 1rem;
   line-height: 1.6;
@@ -158,16 +209,9 @@ body {
 }
 
 /* Passo a passo guiado */
-.passo-a-passo h1 {
-  margin-bottom: 0.75rem;
-  font-size: 0.95rem;
-  font-weight: 500;
-  color: var(--cor-texto-suave);
-}
-
 .passo-a-passo h2 {
   margin: 1.5rem 0 1rem;
-  font-size: 1.6rem;
+  font-size: 1.35rem;
   font-weight: 500;
   color: var(--cor-primaria);
   outline: none;
@@ -278,16 +322,9 @@ body {
 }
 
 /* Treino */
-.treino h1 {
-  margin-bottom: 0.75rem;
-  font-size: 0.95rem;
-  font-weight: 500;
-  color: var(--cor-texto-suave);
-}
-
 .treino h2 {
   margin: 0 0 0.5rem;
-  font-size: 1.4rem;
+  font-size: 1.35rem;
   font-weight: 500;
   color: var(--cor-primaria);
 }
@@ -811,6 +848,11 @@ body {
   .menu a {
     min-height: 2.75rem;
     padding: 0.25rem;
+  }
+
+  .cabecalho {
+    margin-bottom: 1rem;
+    padding-bottom: 0.4rem;
   }
 
   .inicio {

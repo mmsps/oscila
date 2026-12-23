@@ -61,6 +61,25 @@ describe('navegação', () => {
   })
 })
 
+describe('ícone no cabeçalho', () => {
+  const renderizar = (rota: string) =>
+    renderToString(
+      <MemoryRouter initialEntries={[rota]}>
+        <App />
+      </MemoryRouter>,
+    )
+
+  it.each(['/consagrar', '/treinar', '/graficos'])('leva da tela %s ao Sobre', (rota) => {
+    expect(renderizar(rota)).toMatch(/<a [^>]*aria-label="Sobre o Oscila"[^>]*href="\/sobre"/)
+  })
+
+  it('não é um link na própria tela Sobre', () => {
+    const html = renderizar('/sobre')
+    expect(html).toContain('<span class="cabecalho-icone">')
+    expect(html).not.toContain('aria-label="Sobre o Oscila"')
+  })
+})
+
 describe('idiomas', () => {
   const renderizarEm = (idioma: Idioma, rota: string) =>
     renderToString(
