@@ -14,7 +14,7 @@ O Oscila já é um PWA instalável. Para a loja, ele é empacotado como um app A
 - [x] Política de privacidade numa página pública, dizendo que o app não coleta dados e guarda tudo só no aparelho (`public/privacidade.html`, publicada em `mmsps.github.io/oscila/privacidade.html`).
 - [ ] Formulário de segurança dos dados (Data safety): nenhum dado coletado nem compartilhado.
 - [ ] Questionário de classificação indicativa, público-alvo e declaração de anúncios (nenhum).
-- [ ] Ficha da loja: ícone 512 px, imagem de destaque, capturas de tela de celular, descrição curta e completa.
+- [ ] Ficha da loja: ícone 512 px, imagem de destaque, capturas de tela de celular, descrição curta e completa. Textos, imagens e respostas dos formulários prontos em `loja/`; falta enviar no Play Console.
 - [ ] Revisar os textos contra as políticas de conteúdo: nenhuma afirmação de saúde ou científica (já é regra do CLAUDE.md).
 - [ ] Teste fechado antes da produção, se a conta for pessoal e nova (a Google exige um número mínimo de testadores por alguns dias).
 
