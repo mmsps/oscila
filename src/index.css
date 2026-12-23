@@ -835,6 +835,12 @@ body {
   color: var(--cor-primaria);
 }
 
+.sobre-link {
+  display: inline-block;
+  padding: 0.6rem 0;
+  color: var(--cor-primaria);
+}
+
 .conteudo .sobre-versao {
   margin-top: 2rem;
   font-size: 0.85rem;

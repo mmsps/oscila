@@ -13,6 +13,7 @@ export type Interface = {
     instalarTitulo: string
     instalarTexto: string
     semInternet: string
+    privacidade: string
     versao: (v: string) => string
   }
   progresso: (prefixo: string, atual: number, total: number) => string
@@ -80,6 +81,7 @@ const pt: Interface = {
     instalarTexto:
       'No Android, abra o menu do navegador e toque em “Instalar app” ou “Adicionar à tela inicial”. No iPhone, abra no Safari, toque em Compartilhar e depois em “Adicionar à Tela de Início”.',
     semInternet: 'Depois de aberto uma vez, o Oscila funciona sem internet, inclusive no modo avião.',
+    privacidade: 'Política de privacidade',
     versao: (v) => `Versão ${v}`,
   },
   progresso: (prefixo, atual, total) => `${prefixo} ${atual} de ${total}`,
@@ -156,6 +158,7 @@ const en: Interface = {
     instalarTexto:
       'On Android, open the browser menu and tap “Install app” or “Add to Home screen”. On iPhone, open it in Safari, tap Share and then “Add to Home Screen”.',
     semInternet: 'Once opened, Oscila works without internet, even in airplane mode.',
+    privacidade: 'Privacy policy',
     versao: (v) => `Version ${v}`,
   },
   progresso: (prefixo, atual, total) => `${prefixo} ${atual} of ${total}`,
@@ -232,6 +235,7 @@ const es: Interface = {
     instalarTexto:
       'En Android, abre el menú del navegador y toca “Instalar aplicación” o “Añadir a pantalla de inicio”. En iPhone, ábrelo en Safari, toca Compartir y luego “Añadir a pantalla de inicio”.',
     semInternet: 'Después de abrirlo una vez, Oscila funciona sin internet, incluso en modo avión.',
+    privacidade: 'Política de privacidad',
     versao: (v) => `Versión ${v}`,
   },
   progresso: (prefixo, atual, total) => `${prefixo} ${atual} de ${total}`,
