@@ -20,11 +20,18 @@
             <meta-data
                 android:name="android.support.customtabs.trusted.DEFAULT_URL"
                 android:value="https://mmsps.github.io/oscila/" />
+            <!-- Barras da cor do fundo, como no site, também no modo escuro do celular. -->
             <meta-data
                 android:name="android.support.customtabs.trusted.STATUS_BAR_COLOR"
-                android:resource="@color/primaria" />
+                android:resource="@color/fundo" />
+            <meta-data
+                android:name="android.support.customtabs.trusted.STATUS_BAR_COLOR_DARK"
+                android:resource="@color/fundo" />
             <meta-data
                 android:name="android.support.customtabs.trusted.NAVIGATION_BAR_COLOR"
+                android:resource="@color/fundo" />
+            <meta-data
+                android:name="android.support.customtabs.trusted.NAVIGATION_BAR_COLOR_DARK"
                 android:resource="@color/fundo" />
             <!-- Só o fundo claro até o site aparecer com a abertura do Oscila. -->
             <meta-data
