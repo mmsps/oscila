@@ -921,10 +921,8 @@ body {
   inset: 0;
   z-index: 100;
   display: flex;
-  flex-direction: column;
   align-items: center;
   justify-content: center;
-  gap: 1.25rem;
   background: var(--cor-fundo);
   /* Cobre também as sobras: ao abrir, o Android muda a altura da tela por um instante. */
   box-shadow: 0 0 0 100vmax var(--cor-fundo);
@@ -940,7 +938,7 @@ body {
   pointer-events: none;
 }
 
-/* O ícone vai até o lugar do ícone da tela de início; o fundo só some quando ele está chegando. */
+/* O ícone e o nome vão até o lugar deles na tela de início; o fundo só some quando estão chegando. */
 .abertura.encolhendo {
   transition-duration: 0.4s;
   transition-delay: 0.35s;
@@ -949,49 +947,59 @@ body {
   box-shadow: 0 0 0 100vmax transparent;
 }
 
+/* Só o ícone conta para centralizar: o nome fica pendurado embaixo e não o empurra para cima. */
+.abertura-conjunto {
+  position: relative;
+}
+
 .abertura-lugar {
   line-height: 0;
   transition: transform 0.7s cubic-bezier(0.45, 0, 0.2, 1);
 }
 
-.abertura.encolhendo .abertura-nome {
-  opacity: 0;
-}
-
-.abrindo .inicio-icone {
+.abrindo .inicio-icone,
+.abrindo .inicio h1 {
   visibility: hidden;
 }
 
 .abertura-icone {
   width: min(36vw, 36dvh, 9rem);
   height: auto;
-  animation: abertura-surgir 0.6s 0.3s ease-out backwards;
 }
 
 .abertura-pendulo {
   transform-origin: 256px 72px;
-  /* Termina inclinado para o mesmo lado do ícone da tela de início. */
+  /* Começa e termina inclinado como no ícone que o Android mostra e no da tela de início. */
   transform: rotate(12deg);
-  animation: abertura-balancar 1.6s ease-in-out 1.5;
+  animation: abertura-balancar 1.7s 0.5s ease-in-out;
 }
 
 .abertura-nome {
+  position: absolute;
+  top: calc(100% + 1rem);
+  left: 50%;
+  translate: -50%;
   margin: 0;
-  font-size: 1.75rem;
+  /* Mesmas letras do título da tela de início, um pouco maiores, para encolher até ele. */
+  font-size: 3rem;
   font-weight: 500;
-  letter-spacing: 0.06em;
+  letter-spacing: 0.04em;
   color: var(--cor-primaria);
-  transition: opacity 0.3s ease;
-  animation: abertura-surgir 0.6s 0.5s ease-out backwards;
+  transition: transform 0.7s cubic-bezier(0.45, 0, 0.2, 1);
+}
+
+.abertura-nome span {
+  display: block;
+  animation: abertura-surgir 0.7s 0.5s ease-out backwards;
 }
 
 @keyframes abertura-balancar {
   0%,
   100% {
-    transform: rotate(-12deg);
+    transform: rotate(12deg);
   }
   50% {
-    transform: rotate(12deg);
+    transform: rotate(-12deg);
   }
 }
 
@@ -1003,9 +1011,8 @@ body {
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .abertura-icone,
   .abertura-pendulo,
-  .abertura-nome {
+  .abertura-nome span {
     animation: none;
   }
 }
