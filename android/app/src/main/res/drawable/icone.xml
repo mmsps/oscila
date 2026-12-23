@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- O mesmo desenho de public/icone.svg, com a margem que o Android pede. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <group android:scaleX="0.10969" android:scaleY="0.10969" android:translateX="25.920" android:translateY="28.552">
+            <path android:pathData="M60,384 A196,196 0 0 1 452,384 Z" android:fillColor="#4B5767" android:strokeColor="#7D9A8C" android:strokeWidth="12" android:strokeLineJoin="round" />
+            <path android:pathData="M86.3,286.0 L209.2,357.0 M158.0,214.3 L229.0,337.2 M256.0,188.0 L256.0,330.0 M354.0,214.3 L283.0,337.2 M425.7,286.0 L302.8,357.0" android:strokeColor="#8B939C" android:strokeWidth="4" />
+            <path android:pathData="M202,384 A54,54 0 0 1 310,384 Z" android:fillColor="#3F4A5C" android:strokeColor="#7D9A8C" android:strokeWidth="8" android:strokeLineJoin="round" />
+        <group android:pivotX="256" android:pivotY="72" android:rotation="12">
+            <path android:pathData="M256,72 L256,258" android:strokeColor="#F6F3EE" android:strokeWidth="12" android:strokeLineCap="round" />
+            <path android:pathData="M256,252 L292,294 L256,358 L220,294 Z" android:fillColor="#F6F3EE" />
+        </group>
+    </group>
+</vector>

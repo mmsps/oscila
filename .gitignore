@@ -3,3 +3,14 @@ dist
 dev-dist
 *.tsbuildinfo
 .DS_Store
+
+# Pacote Android: nunca publicar a chave de envio
+android/.gradle
+android/build
+android/app/build
+android/local.properties
+android/chave.properties
+*.jks
+*.keystore
+*.aab
+*.apk

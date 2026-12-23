@@ -1,0 +1,50 @@
+import groovy.json.JsonSlurper
+
+plugins {
+    id 'com.android.application' version '8.9.1'
+}
+
+// A versão mostrada na loja é a mesma do site, lida do package.json.
+def pacote = new JsonSlurper().parse(file('../../package.json'))
+
+// Chave de envio: fica fora do repositório. Veja android/LEIAME.md.
+def arquivoDaChave = rootProject.file('chave.properties')
+def chave = new Properties()
+if (arquivoDaChave.exists()) arquivoDaChave.withInputStream { chave.load(it) }
+
+android {
+    namespace 'io.github.mmsps.oscila'
+    compileSdk 36
+
+    defaultConfig {
+        applicationId 'io.github.mmsps.oscila'
+        minSdk 24
+        targetSdk 36
+        // Aumente 1 a cada envio para a Google Play.
+        versionCode 1
+        versionName pacote.version
+    }
+
+    signingConfigs {
+        if (arquivoDaChave.exists()) {
+            envio {
+                storeFile file(chave.arquivo)
+                storePassword chave.senha
+                keyAlias chave.apelido
+                keyPassword chave.senha
+            }
+        }
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled true
+            signingConfig signingConfigs.findByName('envio')
+        }
+    }
+}
+
+dependencies {
+    // Abre o site do Oscila em tela cheia, como app (Trusted Web Activity).
+    implementation 'com.google.androidbrowserhelper:androidbrowserhelper:2.8.0'
+}
