@@ -9,6 +9,7 @@ O Oscila já é um PWA instalável. Para a loja, ele é empacotado como um app A
 
 - [x] Conta de desenvolvedor no Google Play Console (taxa única).
 - [ ] Empacotar o PWA como Android (Bubblewrap ou PWABuilder) e assinar o pacote.
+- [ ] No pacote Android, deixar transparente o ícone da abertura do sistema (o ícone redondo que o Android mostra antes da abertura do Oscila). Na versão instalada pelo navegador isso não pode ser mudado.
 - [ ] Publicar o arquivo `.well-known/assetlinks.json` na raiz do domínio, que liga o app ao site. No GitHub Pages ele precisa estar em `mmsps.github.io/.well-known/`, fora da pasta `/oscila/`, ou o app passa a usar um domínio próprio.
 - [x] Política de privacidade numa página pública, dizendo que o app não coleta dados e guarda tudo só no aparelho (`public/privacidade.html`, publicada em `mmsps.github.io/oscila/privacidade.html`).
 - [ ] Formulário de segurança dos dados (Data safety): nenhum dado coletado nem compartilhado.

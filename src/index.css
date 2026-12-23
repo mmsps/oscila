@@ -53,6 +53,12 @@ body {
   padding-top: 3rem;
 }
 
+.inicio-icone {
+  width: 6rem;
+  height: 6rem;
+  margin-bottom: 1rem;
+}
+
 .inicio h1 {
   font-size: 2.5rem;
   letter-spacing: 0.04em;
@@ -809,6 +815,12 @@ body {
 
   .inicio {
     padding-top: 1rem;
+  }
+
+  .inicio-icone {
+    width: 4rem;
+    height: 4rem;
+    margin-bottom: 0.5rem;
   }
 
   .movimentos {
