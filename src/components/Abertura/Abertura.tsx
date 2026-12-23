@@ -1,10 +1,10 @@
 import { useEffect, useLayoutEffect, useRef, useState } from 'react'
 
-// Tela de abertura, por cerca de 2,5 segundos. Começa lisa, igual à tela que o Android mostra antes
-// de abrir o app (veja os ícones em vite.config.ts); depois surgem o ícone e o nome, e o pêndulo balança.
+// Tela de abertura, por cerca de 3 segundos. Começa lisa, igual à tela que o Android mostra antes
+// de abrir o app (veja os ícones em vite.config.ts); depois surge o ícone, o pêndulo balança e surge o nome.
 // No fim, o ícone e o nome encolhem e deslizam até o ícone e o título da tela de início.
 // Nas outras telas, a abertura só some aos poucos. Um toque pula a abertura.
-export const DURACAO_DA_ABERTURA = 2500
+export const DURACAO_DA_ABERTURA = 2900
 const DURACAO_DO_SUMICO = 800
 
 type Retangulo = { left: number; top: number; width: number; height: number }
