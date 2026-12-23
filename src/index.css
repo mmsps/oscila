@@ -942,7 +942,7 @@ body {
 }
 
 .abertura-pendulo {
-  transform-origin: 256px 96px;
+  transform-origin: 256px 72px;
   animation: abertura-balancar 1.6s ease-in-out infinite;
 }
 
