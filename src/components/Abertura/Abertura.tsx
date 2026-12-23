@@ -1,7 +1,7 @@
-import { useEffect, useLayoutEffect, useRef, useState, type CSSProperties } from 'react'
+import { useEffect, useLayoutEffect, useRef, useState } from 'react'
 
-// Tela de abertura, por cerca de 2,5 segundos. Começa com o ícone parado no mesmo lugar em que o
-// Android o mostra antes de abrir o app; depois o nome aparece e o pêndulo balança.
+// Tela de abertura, por cerca de 2,5 segundos. Começa lisa, igual à tela que o Android mostra antes
+// de abrir o app (veja os ícones em vite.config.ts); depois surgem o ícone e o nome, e o pêndulo balança.
 // No fim, o ícone e o nome encolhem e deslizam até o ícone e o título da tela de início.
 // Nas outras telas, a abertura só some aos poucos. Um toque pula a abertura.
 export const DURACAO_DA_ABERTURA = 2500
@@ -16,41 +16,11 @@ export function movimentoAte(de: Retangulo, ate: Retangulo) {
   return `translate(${x}px, ${y}px) scale(${ate.width / de.width})`
 }
 
-// O Android centraliza o ícone dele na tela inteira, e a abertura ocupa só o espaço entre a barra de
-// status e a de navegação. Com a barra de três botões (48 px), que é mais alta que a de status, o centro
-// da tela fica um pouco abaixo do centro da abertura. Com navegação por gestos não há como saber a
-// altura de cada barra, e o ícone fica no centro da abertura.
-const BARRA_DE_BOTOES = 48
-
-// Nos primeiros instantes, o Chrome mostra a página encostada no topo da tela e só depois a desce até
-// abaixo da barra de status. O ícone começa mais baixo, na altura dessa barra (`inicial`), para não
-// aparecer fora do lugar; a animação abertura-assentar, no CSS, tira essa altura quando a página desce.
-export function ajusteDaTela(alturaDaTela: number, alturaDaJanela: number) {
-  const barras = alturaDaTela - alturaDaJanela
-  if (barras < 68 || barras > 100) return { desvio: 0, inicial: 0 }
-  return { desvio: BARRA_DE_BOTOES - barras / 2, inicial: barras - BARRA_DE_BOTOES }
-}
-
-function medirAjuste() {
-  const instalado = window.matchMedia('(display-mode: standalone) and (orientation: portrait)').matches
-  if (!instalado || !/Android/.test(navigator.userAgent)) return { desvio: 0, inicial: 0 }
-  return ajusteDaTela(window.screen.height, window.innerHeight)
-}
-
 export default function Abertura() {
   const [fase, setFase] = useState<'visivel' | 'sumindo' | 'fim'>('visivel')
   const [movimento, setMovimento] = useState<{ icone: string; nome: string }>()
-  const [ajuste, setAjuste] = useState({ desvio: 0, inicial: 0 })
   const icone = useRef<HTMLDivElement>(null)
   const nome = useRef<HTMLParagraphElement>(null)
-
-  // Ao abrir, o Android pode mudar a altura da janela: mede de novo quando isso acontece.
-  useLayoutEffect(() => {
-    const medir = () => setAjuste(medirAjuste())
-    medir()
-    window.addEventListener('resize', medir)
-    return () => window.removeEventListener('resize', medir)
-  }, [])
 
   // Esconde o ícone e o título da tela de início até os da abertura chegarem no lugar deles.
   useLayoutEffect(() => {
@@ -91,10 +61,7 @@ export default function Abertura() {
       aria-hidden="true"
       onClick={terminar}
     >
-      <div
-        className="abertura-conjunto"
-        style={{ top: ajuste.desvio, '--altura-inicial': `${ajuste.inicial}px` } as CSSProperties}
-      >
+      <div className="abertura-conjunto">
         <div className="abertura-lugar" ref={icone} style={{ transform: movimento?.icone }}>
           <svg className="abertura-icone" viewBox="0 0 512 512">
             <rect width="512" height="512" rx="96" fill="#3f4a5c" />

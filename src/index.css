@@ -950,8 +950,6 @@ body {
 /* Só o ícone conta para centralizar: o nome fica pendurado embaixo e não o empurra para cima. */
 .abertura-conjunto {
   position: relative;
-  /* Tempo medido em gravação da tela: a página desce entre 0,21 e 0,26 s depois do início. */
-  animation: abertura-assentar 0.26s linear;
 }
 
 .abertura-lugar {
@@ -967,13 +965,15 @@ body {
 .abertura-icone {
   width: min(36vw, 36dvh, 9rem);
   height: auto;
+  /* Só surge depois que o Chrome termina de posicionar a página (cerca de 0,25 s), para não piscar. */
+  animation: abertura-surgir 0.5s 0.4s ease-out backwards;
 }
 
 .abertura-pendulo {
   transform-origin: 256px 72px;
-  /* Começa e termina inclinado como no ícone que o Android mostra e no da tela de início. */
+  /* Começa e termina inclinado como no ícone da tela de início. */
   transform: rotate(12deg);
-  animation: abertura-balancar 1.7s 0.5s ease-in-out;
+  animation: abertura-balancar 1.7s 0.7s ease-in-out;
 }
 
 .abertura-nome {
@@ -992,17 +992,7 @@ body {
 
 .abertura-nome span {
   display: block;
-  animation: abertura-surgir 0.7s 0.5s ease-out backwards;
-}
-
-@keyframes abertura-assentar {
-  0%,
-  80% {
-    transform: translateY(var(--altura-inicial, 0));
-  }
-  100% {
-    transform: none;
-  }
+  animation: abertura-surgir 0.6s 0.7s ease-out backwards;
 }
 
 @keyframes abertura-balancar {
@@ -1023,6 +1013,7 @@ body {
 }
 
 @media (prefers-reduced-motion: reduce) {
+  .abertura-icone,
   .abertura-pendulo,
   .abertura-nome span {
     animation: none;
