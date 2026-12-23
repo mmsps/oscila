@@ -1,5 +1,18 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
   <rect width="512" height="512" rx="96" fill="#3f4a5c"/>
-  <line x1="256" y1="96" x2="256" y2="316" stroke="#f6f3ee" stroke-width="10" stroke-linecap="round"/>
-  <path d="M256 316 L296 360 L256 430 L216 360 Z" fill="#f6f3ee"/>
+  <g transform="translate(0 24)">
+    <path d="M60 384 A196 196 0 0 1 452 384 Z" fill="#4b5767" stroke="#7d9a8c" stroke-width="12" stroke-linejoin="round"/>
+    <g stroke="#8b939c" stroke-width="4">
+      <line x1="86.3" y1="286" x2="209.2" y2="357"/>
+      <line x1="158" y1="214.3" x2="229" y2="337.2"/>
+      <line x1="256" y1="188" x2="256" y2="330"/>
+      <line x1="354" y1="214.3" x2="283" y2="337.2"/>
+      <line x1="425.7" y1="286" x2="302.8" y2="357"/>
+    </g>
+    <path d="M202 384 A54 54 0 0 1 310 384 Z" fill="#3f4a5c" stroke="#7d9a8c" stroke-width="8" stroke-linejoin="round"/>
+    <g transform="rotate(12 256 72)">
+      <line x1="256" y1="72" x2="256" y2="258" stroke="#f6f3ee" stroke-width="12" stroke-linecap="round"/>
+      <path d="M256 252 L292 294 L256 358 L220 294 Z" fill="#f6f3ee"/>
+    </g>
+  </g>
 </svg>

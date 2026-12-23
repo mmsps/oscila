@@ -8,13 +8,13 @@ As regras das lojas mudam com frequência: confira cada item na documentação o
 O Oscila já é um PWA instalável. Para a loja, ele é empacotado como um app Android que abre o site (Trusted Web Activity), sem reescrever o código.
 
 - [x] Conta de desenvolvedor no Google Play Console (taxa única).
-- [ ] Empacotar o PWA como Android (Bubblewrap ou PWABuilder) e assinar o pacote.
-- [ ] No pacote Android, deixar transparente o ícone da abertura do sistema (o ícone redondo que o Android mostra antes da abertura do Oscila). Na versão instalada pelo navegador isso não pode ser mudado.
+- [x] Empacotar o PWA como Android e assinar o pacote (pasta `android/`).
+- [x] No pacote Android, deixar transparente o ícone da abertura do sistema (o ícone redondo que o Android mostra antes da abertura do Oscila). Na versão instalada pelo navegador isso não pode ser mudado.
 - [ ] Publicar o arquivo `.well-known/assetlinks.json` na raiz do domínio, que liga o app ao site. No GitHub Pages ele precisa estar em `mmsps.github.io/.well-known/`, fora da pasta `/oscila/`, ou o app passa a usar um domínio próprio.
 - [x] Política de privacidade numa página pública, dizendo que o app não coleta dados e guarda tudo só no aparelho (`public/privacidade.html`, publicada em `mmsps.github.io/oscila/privacidade.html`).
 - [ ] Formulário de segurança dos dados (Data safety): nenhum dado coletado nem compartilhado.
 - [ ] Questionário de classificação indicativa, público-alvo e declaração de anúncios (nenhum).
-- [ ] Ficha da loja: ícone 512 px, imagem de destaque, capturas de tela de celular, descrição curta e completa.
+- [ ] Ficha da loja: ícone 512 px, imagem de destaque, capturas de tela de celular, descrição curta e completa. Textos, imagens e respostas dos formulários prontos em `loja/`; falta enviar no Play Console.
 - [ ] Revisar os textos contra as políticas de conteúdo: nenhuma afirmação de saúde ou científica (já é regra do CLAUDE.md).
 - [ ] Teste fechado antes da produção, se a conta for pessoal e nova (a Google exige um número mínimo de testadores por alguns dias).
 

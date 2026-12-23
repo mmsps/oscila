@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Tira o ícone redondo que o Android 12 ou mais novo mostra ao abrir o app. -->
+    <style name="Oscila" parent="@android:style/Theme.Translucent.NoTitleBar">
+        <item name="android:windowSplashScreenBackground">@color/fundo</item>
+        <item name="android:windowSplashScreenAnimatedIcon">@drawable/vazio</item>
+    </style>
+</resources>
