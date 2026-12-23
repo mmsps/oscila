@@ -30,3 +30,5 @@ App para ensinar radiestesia com pêndulo a iniciantes: consagrar o pêndulo, tr
 - Poucas dependências: pergunte antes de adicionar uma nova.
 - Mudanças pequenas e focadas na tarefa pedida. Não refatore o que não foi pedido.
 - No fim de cada tarefa: rode build e testes e dê um resumo curto do que mudou e do que testar.
+- Há conversas em paralelo (computador e celular) no mesmo projeto. No início de cada tarefa e antes de publicar ou gerar pacote: busque a main no GitHub, veja os commits e pull requests recentes e parta dela. Se algo de outra conversa mudou o que está em andamento, avise. Não desfaça nem refaça o trabalho da outra conversa sem perguntar.
+- Registre decisões e pendências no ROTEIRO.md: é por ele que uma conversa sabe o que a outra fez.
