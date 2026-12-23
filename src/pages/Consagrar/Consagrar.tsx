@@ -1,5 +1,6 @@
 import { useEffect, useRef, useState } from 'react'
 import { Link } from 'react-router'
+import Cabecalho from '../../components/Cabecalho/Cabecalho'
 import BarraDeProgresso from '../../components/BarraDeProgresso/BarraDeProgresso'
 import ConteudoDoPasso from '../../components/ConteudoDoPasso/ConteudoDoPasso'
 import { useConsagracao } from '../../content/consagracao'
@@ -35,7 +36,7 @@ export default function Consagrar() {
   if (indice === total) {
     return (
       <section className="passo-a-passo conclusao">
-        <h1>{titulo}</h1>
+        <Cabecalho titulo={titulo} />
         <h2 ref={tituloRef} tabIndex={-1}>
           {conclusao.titulo}
         </h2>
@@ -58,7 +59,7 @@ export default function Consagrar() {
 
   return (
     <section className="passo-a-passo">
-      <h1>{titulo}</h1>
+      <Cabecalho titulo={titulo} />
       {indice === 0 && registro && (
         <p className="nota">
           {t.consagrar.voceConcluiu(formatarData(registro.concluidaEm))}

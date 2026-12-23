@@ -18,6 +18,12 @@ describe('tela inicial', () => {
     expect(html).toContain('Boas-vindas')
   })
 
+  it('mostra o ícone do Oscila acima do título', () => {
+    const html = renderizar('/')
+    expect(html).toContain('icone.svg')
+    expect(html.indexOf('icone.svg')).toBeLessThan(html.indexOf('<h1>Oscila</h1>'))
+  })
+
   it('recomenda o modo avião', () => {
     expect(renderizar('/')).toContain('modo avião')
   })
