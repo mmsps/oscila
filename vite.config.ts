@@ -34,14 +34,13 @@ export default defineConfig({
         start_url: '/oscila/',
         scope: '/oscila/',
         icons: [
+          // O Chrome escolhe um ícone para a tela inicial do celular (tamanho mais perto de 48 dp) e
+          // outro para a tela que mostra antes da abertura (128 dp ou mais, sempre acima de 192 px).
+          // Esse segundo é transparente, para não aparecer nada antes da abertura do Oscila.
+          // Não use 'maskable': o Android o corta em círculo e deixa um fio em volta, mesmo que ele
+          // tenha a cor do fundo. Não use SVG nem outro tamanho com desenho: seriam escolhidos antes.
           { src: 'icone-192.png', sizes: '192x192', type: 'image/png', purpose: 'any' },
-          { src: 'icone-512.png', sizes: '512x512', type: 'image/png', purpose: 'any' },
-          // O Android corta em círculo os ícones 'maskable'. O Chrome escolhe um para a tela inicial do
-          // celular (tamanho mais perto de 83 dp) e outro, maior, para a tela que aparece antes da
-          // abertura. Esse segundo é liso, da cor do fundo: assim não há círculo, anel nem piscada.
-          // Sem SVG: o Chrome o escolheria no lugar do PNG.
-          { src: 'icone-maskable-332.png', sizes: '332x332', type: 'image/png', purpose: 'maskable' },
-          { src: 'abertura-lisa-1024.png', sizes: '1024x1024', type: 'image/png', purpose: 'maskable' },
+          { src: 'abertura-transparente-512.png', sizes: '512x512', type: 'image/png', purpose: 'any' },
         ],
       },
     }),

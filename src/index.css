@@ -965,8 +965,8 @@ body {
 .abertura-icone {
   width: min(36vw, 36dvh, 9rem);
   height: auto;
-  /* Só surge depois que o Chrome termina de posicionar a página (cerca de 0,25 s), para não piscar. */
-  animation: abertura-surgir 0.5s 0.4s ease-out backwards;
+  /* Só surge depois que o Chrome termina de posicionar a página (cerca de 0,2 s nas gravações), para não piscar. */
+  animation: abertura-surgir 0.5s 0.5s ease-out backwards;
 }
 
 .abertura-pendulo {
