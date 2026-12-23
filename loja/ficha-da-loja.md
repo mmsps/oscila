@@ -173,10 +173,6 @@ Respostas sugeridas. Confira cada uma antes de enviar: quem declara é você, e 
 | Notícias | Não é um app de notícias |
 | App governamental | Não |
 | Recursos financeiros | Nenhum |
-| Saúde | "Nenhum recurso de saúde" (veja "Conferir antes de enviar") |
+| Saúde | "Nenhum recurso de saúde" |
 
 **Classificação indicativa:** responda conforme o que está nos gráficos no dia do envio. Sem violência, sem compras, sem conversa entre usuários e sem compartilhar localização. Alguns gráficos têm palavras sobre sexualidade, álcool, tabaco e drogas: se a pergunta tratar de menções, diga que sim.
-
-## Conferir antes de enviar
-
-O gráfico **Gráficos radiônicos** lista nomes como "anti depressão", "anti dor", "SOS saúde" e "cura por frutas". São nomes de outros gráficos, mas podem ser lidos como afirmação de saúde.
