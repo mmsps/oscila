@@ -44,11 +44,6 @@ body {
   line-height: 1.6;
 }
 
-.exemplo {
-  color: var(--cor-texto-suave);
-  font-style: italic;
-}
-
 /* Tela inicial */
 .inicio {
   display: flex;
@@ -832,6 +827,27 @@ body {
   margin: 1.5rem 0 0.5rem;
   font-size: 1.1rem;
   font-weight: 600;
+  color: var(--cor-primaria);
+}
+
+.sobre-lista {
+  margin: 0 0 1rem;
+  padding-left: 1.25rem;
+  line-height: 1.6;
+}
+
+.sobre-lista li + li {
+  margin-top: 0.35rem;
+}
+
+.conteudo .sobre-fonte {
+  font-size: 0.85rem;
+  color: var(--cor-texto-suave);
+}
+
+.sobre-link {
+  display: inline-block;
+  padding: 0.6rem 0;
   color: var(--cor-primaria);
 }
 
