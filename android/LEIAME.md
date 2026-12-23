@@ -18,6 +18,7 @@ Precisa de Java 17 ou mais novo, Gradle 8.14 e o SDK do Android (`platforms;andr
        senha=...
 
 3. Rode `gradle bundleRelease` nesta pasta. O pacote sai em `app/build/outputs/bundle/release/app-release.aab`.
+4. Antes de enviar, instale o APK (`gradle assembleRelease`) num Android e veja se o app abre.
 
 **A chave e a senha nunca entram no repositório, que é público.**
 
