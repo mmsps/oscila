@@ -950,6 +950,8 @@ body {
 /* Só o ícone conta para centralizar: o nome fica pendurado embaixo e não o empurra para cima. */
 .abertura-conjunto {
   position: relative;
+  /* Tempo medido em gravação da tela: a página desce entre 0,21 e 0,26 s depois do início. */
+  animation: abertura-assentar 0.26s linear;
 }
 
 .abertura-lugar {
@@ -991,6 +993,16 @@ body {
 .abertura-nome span {
   display: block;
   animation: abertura-surgir 0.7s 0.5s ease-out backwards;
+}
+
+@keyframes abertura-assentar {
+  0%,
+  80% {
+    transform: translateY(var(--altura-inicial, 0));
+  }
+  100% {
+    transform: none;
+  }
 }
 
 @keyframes abertura-balancar {
