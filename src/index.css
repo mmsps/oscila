@@ -915,16 +915,16 @@ body {
   color: var(--cor-texto-suave);
 }
 
-/* Tela de abertura */
+/* Tela de abertura. O ícone tem o tamanho do círculo que o Android mostra antes dela e
+   aparece sem efeito de entrada, para continuar de onde ele parou. */
 .abertura {
   position: fixed;
   inset: 0;
   z-index: 100;
+  --tamanho: min(221px, 72vw, 56dvh);
   display: flex;
-  flex-direction: column;
   align-items: center;
   justify-content: center;
-  gap: 1.25rem;
   background: var(--cor-fundo);
   opacity: 1;
   transition: opacity 0.4s ease;
@@ -936,17 +936,19 @@ body {
 }
 
 .abertura-icone {
-  width: min(36vw, 36dvh, 9rem);
+  width: var(--tamanho);
   height: auto;
-  animation: abertura-surgir 0.6s ease-out both;
 }
 
 .abertura-pendulo {
+  transform: rotate(12deg);
   transform-origin: 256px 72px;
   animation: abertura-balancar 1.6s ease-in-out infinite;
 }
 
 .abertura-nome {
+  position: absolute;
+  top: calc(50% + var(--tamanho) / 2 + 1.25rem);
   margin: 0;
   font-size: 1.75rem;
   font-weight: 500;
@@ -958,10 +960,10 @@ body {
 @keyframes abertura-balancar {
   0%,
   100% {
-    transform: rotate(-12deg);
+    transform: rotate(12deg);
   }
   50% {
-    transform: rotate(12deg);
+    transform: rotate(-12deg);
   }
 }
 
@@ -973,7 +975,6 @@ body {
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .abertura-icone,
   .abertura-pendulo,
   .abertura-nome {
     animation: none;
