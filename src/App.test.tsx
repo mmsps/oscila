@@ -10,7 +10,7 @@ const telas = [
   { rota: '/consagrar', titulo: 'Consagrar o pêndulo' },
   { rota: '/treinar', titulo: 'Treinar sim e não' },
   { rota: '/graficos', titulo: 'Gráficos' },
-  { rota: '/sobre', titulo: 'Sobre' },
+  { rota: '/sobre', titulo: 'Sobre o Oscila' },
 ]
 
 describe('gráfico aberto', () => {

@@ -9,7 +9,7 @@ export type Interface = {
   inicio: { boasVindas: string; avisoTitulo: string; avisoTexto: string }
   sobre: {
     titulo: string
-    exemplo: string
+    secoes: { titulo: string; paragrafos: string[] }[]
     instalarTitulo: string
     instalarTexto: string
     semInternet: string
@@ -75,8 +75,36 @@ const pt: Interface = {
       'Recomendamos ligar o modo avião durante as sessões, para que notificações e chamadas não interrompam o seu momento.',
   },
   sobre: {
-    titulo: 'Sobre',
-    exemplo: 'Conteúdo de exemplo. O texto sobre o Oscila ainda vai ser adicionado.',
+    titulo: 'Sobre o Oscila',
+    secoes: [
+      {
+        titulo: 'O que é a radiestesia',
+        paragrafos: [
+          'A radiestesia é uma prática antiga, conhecida pelo uso de varinhas e pêndulos na procura de água e de outras coisas escondidas. Com o tempo, muitas pessoas passaram a usá-la também como um caminho de escuta interior e autoconhecimento.',
+          'Para quem pratica, o instrumento torna visível uma percepção sutil, difícil de notar no dia a dia.',
+        ],
+      },
+      {
+        titulo: 'Como funciona o pêndulo',
+        paragrafos: [
+          'O pêndulo é um pequeno peso preso a um fio. Você o segura com leveza, acalma a mente, faz um pedido ou uma pergunta e observa o movimento: ele pode ir e vir ou girar.',
+          'Cada pessoa descobre qual movimento é o seu “sim” e qual é o seu “não”. Com essa convenção, o pêndulo também pode ser usado sobre gráficos, em que cada setor é uma resposta possível.',
+        ],
+      },
+      {
+        titulo: 'A proposta do Oscila',
+        paragrafos: [
+          'O Oscila acompanha quem está começando, com calma e um passo de cada vez. Aqui você consagra o seu pêndulo, descobre e treina o sim e o não e usa os gráficos na tela do celular.',
+          'Não há pressa nem jeito perfeito de começar. Pratique no seu ritmo e observe o que faz sentido para você.',
+        ],
+      },
+      {
+        titulo: 'Um cuidado',
+        paragrafos: [
+          'O Oscila é um convite à prática e à reflexão. As respostas do pêndulo não são garantia de nada e não substituem a orientação de profissionais, como os de saúde, direito ou finanças.',
+        ],
+      },
+    ],
     instalarTitulo: 'Instalar no celular',
     instalarTexto:
       'No Android, abra o menu do navegador e toque em “Instalar app” ou “Adicionar à tela inicial”. No iPhone, abra no Safari, toque em Compartilhar e depois em “Adicionar à Tela de Início”.',
@@ -152,8 +180,36 @@ const en: Interface = {
       'We recommend turning on airplane mode during your sessions, so that notifications and calls do not interrupt your moment.',
   },
   sobre: {
-    titulo: 'About',
-    exemplo: 'Sample content. The text about Oscila will be added later.',
+    titulo: 'About Oscila',
+    secoes: [
+      {
+        titulo: 'What dowsing is',
+        paragrafos: [
+          'Dowsing is an old practice, known for the use of rods and pendulums in the search for water and other hidden things. Over time, many people also came to use it as a path of inner listening and self-knowledge.',
+          'For those who practice it, the instrument makes visible a subtle perception that is hard to notice in everyday life.',
+        ],
+      },
+      {
+        titulo: 'How the pendulum works',
+        paragrafos: [
+          'A pendulum is a small weight hanging from a cord. You hold it lightly, calm your mind, make a request or ask a question, and watch the movement: it may swing back and forth or turn in circles.',
+          'Each person discovers which movement is their “yes” and which is their “no”. With this convention, the pendulum can also be used over charts, where each sector is a possible answer.',
+        ],
+      },
+      {
+        titulo: 'What Oscila offers',
+        paragrafos: [
+          'Oscila accompanies those who are just starting out, calmly and one step at a time. Here you consecrate your pendulum, discover and practice your yes and no, and use the charts on your phone screen.',
+          'There is no hurry and no perfect way to begin. Practice at your own pace and notice what makes sense to you.',
+        ],
+      },
+      {
+        titulo: 'A word of care',
+        paragrafos: [
+          'Oscila is an invitation to practice and reflect. The pendulum’s answers are not a guarantee of anything and do not replace the guidance of professionals, such as those in health, law or finance.',
+        ],
+      },
+    ],
     instalarTitulo: 'Install on your phone',
     instalarTexto:
       'On Android, open the browser menu and tap “Install app” or “Add to Home screen”. On iPhone, open it in Safari, tap Share and then “Add to Home Screen”.',
@@ -229,8 +285,36 @@ const es: Interface = {
       'Recomendamos activar el modo avión durante las sesiones, para que las notificaciones y las llamadas no interrumpan tu momento.',
   },
   sobre: {
-    titulo: 'Acerca de',
-    exemplo: 'Contenido de ejemplo. El texto sobre Oscila se añadirá más adelante.',
+    titulo: 'Acerca de Oscila',
+    secoes: [
+      {
+        titulo: 'Qué es la radiestesia',
+        paragrafos: [
+          'La radiestesia es una práctica antigua, conocida por el uso de varillas y péndulos en la búsqueda de agua y de otras cosas ocultas. Con el tiempo, muchas personas empezaron a usarla también como un camino de escucha interior y autoconocimiento.',
+          'Para quienes la practican, el instrumento hace visible una percepción sutil, difícil de notar en el día a día.',
+        ],
+      },
+      {
+        titulo: 'Cómo funciona el péndulo',
+        paragrafos: [
+          'El péndulo es un pequeño peso sujeto a un hilo. Lo sostienes con suavidad, calmas la mente, haces una petición o una pregunta y observas el movimiento: puede ir y venir o girar.',
+          'Cada persona descubre qué movimiento es su “sí” y cuál es su “no”. Con esa convención, el péndulo también se puede usar sobre gráficos, en los que cada sector es una respuesta posible.',
+        ],
+      },
+      {
+        titulo: 'La propuesta de Oscila',
+        paragrafos: [
+          'Oscila acompaña a quienes están empezando, con calma y paso a paso. Aquí consagras tu péndulo, descubres y practicas el sí y el no, y usas los gráficos en la pantalla del móvil.',
+          'No hay prisa ni una forma perfecta de empezar. Practica a tu ritmo y observa lo que tiene sentido para ti.',
+        ],
+      },
+      {
+        titulo: 'Un cuidado',
+        paragrafos: [
+          'Oscila es una invitación a la práctica y a la reflexión. Las respuestas del péndulo no son garantía de nada y no sustituyen la orientación de profesionales, como los de salud, derecho o finanzas.',
+        ],
+      },
+    ],
     instalarTitulo: 'Instalar en el móvil',
     instalarTexto:
       'En Android, abre el menú del navegador y toca “Instalar aplicación” o “Añadir a pantalla de inicio”. En iPhone, ábrelo en Safari, toca Compartir y luego “Añadir a pantalla de inicio”.',

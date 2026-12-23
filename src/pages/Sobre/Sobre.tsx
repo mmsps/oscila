@@ -1,3 +1,4 @@
+import { Fragment } from 'react'
 import EscolhaDeIdioma from '../../components/EscolhaDeIdioma/EscolhaDeIdioma'
 import { useTextos } from '../../content/interface'
 import { useIdioma } from '../../lib/idioma'
@@ -8,7 +9,15 @@ export default function Sobre() {
   return (
     <section>
       <h1>{sobre.titulo}</h1>
-      <p className="exemplo">{sobre.exemplo}</p>
+
+      {sobre.secoes.map((secao) => (
+        <Fragment key={secao.titulo}>
+          <h2 className="sobre-subtitulo">{secao.titulo}</h2>
+          {secao.paragrafos.map((texto) => (
+            <p key={texto}>{texto}</p>
+          ))}
+        </Fragment>
+      ))}
 
       <h2 className="sobre-subtitulo">{sobre.instalarTitulo}</h2>
       <p>{sobre.instalarTexto}</p>

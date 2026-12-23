@@ -44,11 +44,6 @@ body {
   line-height: 1.6;
 }
 
-.exemplo {
-  color: var(--cor-texto-suave);
-  font-style: italic;
-}
-
 /* Tela inicial */
 .inicio {
   display: flex;
