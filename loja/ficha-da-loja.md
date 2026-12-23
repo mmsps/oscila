@@ -173,14 +173,10 @@ Respostas sugeridas. Confira cada uma antes de enviar: quem declara é você, e 
 | Notícias | Não é um app de notícias |
 | App governamental | Não |
 | Recursos financeiros | Nenhum |
-| Saúde | "Nenhum recurso de saúde", só depois de resolver os gráficos abaixo |
+| Saúde | "Nenhum recurso de saúde" (veja "Conferir antes de enviar") |
 
 **Classificação indicativa:** responda conforme o que está nos gráficos no dia do envio. Sem violência, sem compras, sem conversa entre usuários e sem compartilhar localização. Alguns gráficos têm palavras sobre sexualidade, álcool, tabaco e drogas: se a pergunta tratar de menções, diga que sim.
 
-## Pendente antes de enviar
+## Conferir antes de enviar
 
-Estes gráficos citam doenças, tratamentos ou cura e podem ser lidos como afirmação de saúde:
-
-- **Códigos Grabovoi:** "autocura do corpo", "combater depressão", "emagrecer", "combate ao alcoolismo".
-- **Chakras, corpo e emoções:** diabetes, ataque cardíaco, esquizofrenia e outros.
-- **Causas de desequilíbrio:** colesterol, medicamentos, infecção e outros.
+O gráfico **Gráficos radiônicos** lista nomes como "anti depressão", "anti dor", "SOS saúde" e "cura por frutas". São nomes de outros gráficos, mas podem ser lidos como afirmação de saúde.
