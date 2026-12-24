@@ -1,4 +1,4 @@
-import { useEffect, useState, type FormEvent } from 'react'
+import { useEffect, useLayoutEffect, useRef, useState, type FormEvent, type KeyboardEvent, type PointerEvent } from 'react'
 import { Link, useNavigate, useParams } from 'react-router'
 import Cabecalho from '../../components/Cabecalho/Cabecalho'
 import Grafico from '../../components/Grafico/Grafico'
@@ -13,10 +13,17 @@ import {
   excluirMeuGrafico,
   guardarMeuGrafico,
   limparSetores,
+  moverItem,
   novoId,
+  posicaoAoArrastar,
 } from '../../lib/meusGraficos'
 
 type Linha = { chave: number; texto: string; cor: string }
+type Arraste = { chave: number; de: number; para: number; dy: number; passo: number }
+
+// Perto da borda da área visível, a página rola sozinha durante o arraste (em pixels).
+const BORDA = 48
+const ROLAGEM = 8
 
 export default function EditorDeGrafico() {
   const { id } = useParams()
@@ -34,6 +41,38 @@ export default function EditorDeGrafico() {
     })),
   )
   const [erro, setErro] = useState('')
+  const [arraste, setArraste] = useState<Arraste | null>(null)
+  const [aviso, setAviso] = useState('')
+  const dedo = useRef({ id: -1, y: 0, inicio: 0 })
+  const previa = useRef<HTMLDivElement>(null)
+  const comFoco = useRef<HTMLElement | null>(null)
+
+  // Ao trocar a linha de lugar na página, o navegador pode tirar o foco do botão: devolve.
+  useLayoutEffect(() => {
+    comFoco.current?.focus()
+    comFoco.current = null
+  }, [linhas])
+
+  const de = arraste?.de
+  const passo = arraste?.passo
+  const total = linhas.length
+  useEffect(() => {
+    if (de === undefined || passo === undefined) return
+    let quadro = 0
+    const seguir = () => {
+      const { y, inicio } = dedo.current
+      const topo = Math.max(0, previa.current?.getBoundingClientRect().bottom ?? 0)
+      const base = document.querySelector('.menu')?.getBoundingClientRect().top ?? window.innerHeight
+      const dy = y + window.scrollY - inicio
+      const para = posicaoAoArrastar(de, dy, passo, total)
+      setArraste((a) => (!a || (dy === a.dy && para === a.para) ? a : { ...a, dy, para }))
+      if (y < topo + BORDA && para > 0) window.scrollBy(0, -ROLAGEM)
+      else if (y > base - BORDA && para < total - 1) window.scrollBy(0, ROLAGEM)
+      quadro = requestAnimationFrame(seguir)
+    }
+    quadro = requestAnimationFrame(seguir)
+    return () => cancelAnimationFrame(quadro)
+  }, [de, passo, total])
 
   // Abre no topo, e devolve a lista ao topo, onde ficam os gráficos da pessoa.
   useEffect(() => {
@@ -53,17 +92,51 @@ export default function EditorDeGrafico() {
     )
   }
 
-  const setores = linhas.map(({ texto, cor }) => (comCores ? { texto, cor } : { texto }))
+  // Durante o arraste, o desenho já mostra a ordem nova.
+  const emOrdem = arraste ? moverItem(linhas, arraste.de, arraste.para) : linhas
+  const setores = emOrdem.map(({ texto, cor }) => (comCores ? { texto, cor } : { texto }))
 
   const mudar = (chave: number, mudanca: Partial<Linha>) =>
     setLinhas((atuais) => atuais.map((l) => (l.chave === chave ? { ...l, ...mudanca } : l)))
 
-  const subir = (i: number) =>
-    setLinhas((atuais) => {
-      const novas = [...atuais]
-      ;[novas[i - 1], novas[i]] = [novas[i], novas[i - 1]]
-      return novas
-    })
+  function mover(de: number, para: number) {
+    if (de === para || para < 0 || para >= linhas.length) return
+    comFoco.current = document.activeElement as HTMLElement | null
+    setLinhas(moverItem(linhas, de, para))
+    setAviso(t.moveu(para + 1, linhas.length))
+  }
+
+  function pegar(e: PointerEvent<HTMLButtonElement>, i: number) {
+    if (arraste || !e.isPrimary || e.button !== 0) return
+    const itens = e.currentTarget.closest('ol')!.children
+    const passo = itens[1].getBoundingClientRect().top - itens[0].getBoundingClientRect().top
+    e.currentTarget.setPointerCapture(e.pointerId)
+    dedo.current = { id: e.pointerId, y: e.clientY, inicio: e.clientY + window.scrollY }
+    setArraste({ chave: linhas[i].chave, de: i, para: i, dy: 0, passo })
+  }
+
+  function soltar(e: PointerEvent, vale: boolean) {
+    if (!arraste || e.pointerId !== dedo.current.id) return
+    const dy = e.clientY + window.scrollY - dedo.current.inicio
+    if (vale) mover(arraste.de, posicaoAoArrastar(arraste.de, dy, arraste.passo, linhas.length))
+    setArraste(null)
+  }
+
+  function moverPeloTeclado(e: KeyboardEvent, i: number) {
+    if (e.key !== 'ArrowUp' && e.key !== 'ArrowDown') return
+    e.preventDefault()
+    if (!arraste) mover(i, e.key === 'ArrowUp' ? i - 1 : i + 1)
+  }
+
+  // A linha arrastada segue o dedo; as outras abrem espaço para ela.
+  function deslocamento(i: number) {
+    if (!arraste) return undefined
+    const { de, para, dy, passo } = arraste
+    if (i === de) return { transform: `translateY(${dy}px)` }
+    if (i > de && i <= para) return { transform: `translateY(${-passo}px)` }
+    if (i < de && i >= para) return { transform: `translateY(${passo}px)` }
+    return undefined
+  }
 
   const acrescentar = () =>
     setLinhas((atuais) => [
@@ -92,7 +165,7 @@ export default function EditorDeGrafico() {
       <Cabecalho titulo={original ? t.editar : t.criar} />
       <p>{t.introducao}</p>
       <form className="editor" onSubmit={salvar}>
-        <div className="editor-previa">
+        <div className="editor-previa" ref={previa}>
           <Grafico definicao={{ id: 'previa', titulo: titulo || t.previa, setores }} />
         </div>
 
@@ -107,9 +180,25 @@ export default function EditorDeGrafico() {
             <input type="checkbox" checked={comCores} onChange={(e) => setComCores(e.target.checked)} />
             {t.usarCores}
           </label>
-          <ol>
+          <ol className={arraste ? 'arrastando' : undefined}>
             {linhas.map((l, i) => (
-              <li key={l.chave}>
+              <li key={l.chave} className={arraste?.chave === l.chave ? 'na-mao' : undefined} style={deslocamento(i)}>
+                <button
+                  type="button"
+                  className="botao-discreto editor-alca"
+                  aria-label={t.mover(i + 1)}
+                  aria-describedby="editor-como-mover"
+                  onPointerDown={(e) => pegar(e, i)}
+                  onPointerMove={(e) => {
+                    if (e.pointerId === dedo.current.id) dedo.current.y = e.clientY
+                  }}
+                  onPointerUp={(e) => soltar(e, true)}
+                  onPointerCancel={(e) => soltar(e, false)}
+                  onKeyDown={(e) => moverPeloTeclado(e, i)}
+                  onContextMenu={(e) => e.preventDefault()}
+                >
+                  <span aria-hidden="true">⠿</span>
+                </button>
                 <input
                   type="text"
                   value={l.texto}
@@ -126,14 +215,15 @@ export default function EditorDeGrafico() {
                     onChange={(e) => mudar(l.chave, { cor: e.target.value })}
                   />
                 )}
+                {/* Leitores de tela no celular não arrastam nem têm setas: este botão é só para eles. */}
                 <button
                   type="button"
-                  className="botao-discreto"
-                  aria-label={t.subir(i + 1)}
-                  disabled={i === 0}
-                  onClick={() => subir(i)}
+                  className="so-leitor"
+                  tabIndex={-1}
+                  aria-disabled={i === 0}
+                  onClick={() => mover(i, i - 1)}
                 >
-                  ↑
+                  {t.subir(i + 1)}
                 </button>
                 <button
                   type="button"
@@ -147,6 +237,12 @@ export default function EditorDeGrafico() {
               </li>
             ))}
           </ol>
+          <p id="editor-como-mover" hidden>
+            {t.comoMover}
+          </p>
+          <p className="so-leitor" role="status">
+            {aviso}
+          </p>
           <button type="button" className="botao-discreto" disabled={linhas.length >= MAX_SETORES} onClick={acrescentar}>
             {t.acrescentar}
           </button>

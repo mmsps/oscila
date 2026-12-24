@@ -41,6 +41,19 @@ export function limparSetores(setores: SetorProprio[]): SetorProprio[] {
   return setores.map((s) => ({ ...s, texto: s.texto.trim() })).filter((s) => s.texto)
 }
 
+/** Leva um item da lista para outra posição. Fora da lista, nada muda. */
+export function moverItem<T>(itens: T[], de: number, para: number): T[] {
+  if (de === para || !(de in itens) || !(para in itens)) return itens
+  const novos = [...itens]
+  novos.splice(para, 0, ...novos.splice(de, 1))
+  return novos
+}
+
+/** Posição em que a linha cai quando é arrastada `distancia` pixels, com uma linha a cada `passo` pixels. */
+export function posicaoAoArrastar(de: number, distancia: number, passo: number, total: number) {
+  return Math.min(total - 1, Math.max(0, de + Math.round(distancia / passo)))
+}
+
 /** Guarda um gráfico novo ou, com o mesmo id, troca o que existe. Devolve false se o aparelho não deixou guardar. */
 export function guardarMeuGrafico(grafico: GraficoProprio): boolean {
   const todos = meusGraficos()

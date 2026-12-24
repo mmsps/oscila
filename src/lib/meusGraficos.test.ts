@@ -1,5 +1,14 @@
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest'
-import { buscarMeuGrafico, excluirMeuGrafico, guardarMeuGrafico, limparSetores, meusGraficos, novoId } from './meusGraficos'
+import {
+  buscarMeuGrafico,
+  excluirMeuGrafico,
+  guardarMeuGrafico,
+  limparSetores,
+  meusGraficos,
+  moverItem,
+  novoId,
+  posicaoAoArrastar,
+} from './meusGraficos'
 
 const grafico = { id: 'meu-1', titulo: 'Caminhos', setores: [{ texto: 'Esquerda' }, { texto: 'Direita', cor: '#cfe0d6' }] }
 
@@ -44,6 +53,23 @@ describe('meus gráficos', () => {
       { texto: 'Sim' },
       { texto: 'Não', cor: '#ffffff' },
     ])
+  })
+
+  it('muda a ordem das opções', () => {
+    const itens = ['a', 'b', 'c', 'd']
+    expect(moverItem(itens, 0, 2)).toEqual(['b', 'c', 'a', 'd'])
+    expect(moverItem(itens, 3, 0)).toEqual(['d', 'a', 'b', 'c'])
+    expect(moverItem(itens, 0, -1)).toEqual(itens)
+    expect(moverItem(itens, 3, 4)).toEqual(itens)
+    expect(itens).toEqual(['a', 'b', 'c', 'd'])
+  })
+
+  it('acha a posição da opção arrastada, sem sair da lista', () => {
+    expect(posicaoAoArrastar(1, 20, 52, 4)).toBe(1)
+    expect(posicaoAoArrastar(1, 30, 52, 4)).toBe(2)
+    expect(posicaoAoArrastar(1, -30, 52, 4)).toBe(0)
+    expect(posicaoAoArrastar(1, 900, 52, 4)).toBe(3)
+    expect(posicaoAoArrastar(1, -900, 52, 4)).toBe(0)
   })
 
   it('cria um id próprio para o endereço', () => {
