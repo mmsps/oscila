@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="nome" translatable="false">Oscila</string>
-    <string name="ligacao_com_o_site" translatable="false">[{\"relation\": [\"delegate_permission/common.handle_all_urls\"], \"target\": {\"namespace\": \"web\", \"site\": \"https://mmsps.github.io\"}}]</string>
+    <string name="ligacao_com_o_site" translatable="false">[{\"relation\": [\"delegate_permission/common.handle_all_urls\"], \"target\": {\"namespace\": \"web\", \"site\": \"https://oscilapendulo.com.br\"}}]</string>
 
     <color name="primaria">#3F4A5C</color>
     <color name="fundo">#F6F3EE</color>

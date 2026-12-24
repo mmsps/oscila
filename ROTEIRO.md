@@ -8,12 +8,23 @@ As regras das lojas mudam com frequência: confira cada item na documentação o
 - [x] Primeira versão (24/12/2026): em Gráficos, "Criar gráfico" monta um semicírculo de um anel, com nome, de 2 a 24 opções e cores. Fica só no aparelho (`oscila:meus-graficos`), abre em tela cheia e pode ser salvo em PNG e PDF, editado e excluído. A política de privacidade cita esses gráficos.
 - [ ] Decidir se vale ter mais de um anel, gráfico circular e passar um gráfico para outro aparelho. Se houver troca de gráficos entre pessoas, rever a classificação indicativa da Play, que declara não haver partilha de conteúdo.
 
+## Domínio próprio: oscilapendulo.com.br
+
+Registrado no Registro.br em 24/12/2026, com renovação anual. **Não publique a mudança de endereço antes de o domínio estar ligado ao GitHub**: o site sairia do ar. Ordem:
+
+- [x] Preparar o site na raiz do domínio, com o `assetlinks.json` dentro dele, e o pacote Android (envio 4).
+- [ ] No Registro.br, apontar o domínio para o GitHub Pages: quatro registros A na raiz (185.199.108.153, 185.199.109.153, 185.199.110.153 e 185.199.111.153) e um CNAME de `www` para `mmsps.github.io`.
+- [ ] Nas configurações do repositório `oscila`, em Pages, informar o domínio, publicar a mudança e ligar "Enforce HTTPS".
+- [ ] Conferir o site, a política de privacidade e o `assetlinks.json` no endereço novo.
+- [ ] Só então enviar o envio 4 (já assinado, na pasta "Oscila - Google Play" do Drive) no teste interno e trocar o endereço da política no Play Console.
+- [ ] Reinstalar o app nos celulares de teste. O que estava guardado no endereço antigo (treinos e gráficos) não passa para o novo.
+
 ## Anúncios
 
 Espaços do Google AdSense preparados e **desligados** (`src/lib/anuncios.ts`): um na lista de gráficos, depois do sexto, e um no fim do Sobre. Nunca na consagração, no treino, no editor nem no gráfico aberto. Para ver os espaços: `VITE_ANUNCIOS=exemplo npm run dev`.
 
 - [ ] Decidir: anúncios, app pago, ou grátis com compra. Um app lançado grátis na Play não pode virar pago depois.
-- [ ] Decidir o endereço: há relatos contraditórios sobre o AdSense aprovar sites em `github.io`, e o GitHub Pages não é feito para sites principalmente comerciais. Um domínio próprio é o caminho mais seguro, mas muda o endereço dentro do pacote Android (pacote novo) e o que a pessoa guardou no aparelho não passa sozinho para ele. Melhor decidir antes de lançar.
+- [x] Endereço: domínio próprio, `oscilapendulo.com.br`.
 - [ ] Criar a conta no AdSense, enviar o site para aprovação e publicar o `ads.txt` na raiz do domínio.
 
 Só depois da aprovação, tudo na mesma publicação:

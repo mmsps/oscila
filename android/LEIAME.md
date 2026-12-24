@@ -1,6 +1,6 @@
 # Oscila para Android
 
-App pequeno que abre https://mmsps.github.io/oscila/ em tela cheia (Trusted Web Activity).
+App pequeno que abre https://oscilapendulo.com.br/ em tela cheia (Trusted Web Activity).
 O conteúdo vem do site: mudou o site, mudou o app. Só é preciso um pacote novo quando algo desta pasta mudar.
 
 - Identificador: `io.github.mmsps.oscila` (não pode mudar depois do primeiro envio)
@@ -24,8 +24,8 @@ Precisa de Java 17 ou mais novo, Gradle 8.14 e o SDK do Android (`platforms;andr
 
 ## Ligação com o site
 
-Sem ela, o app abre com a barra do navegador em cima. O arquivo fica em outro repositório, `mmsps.github.io`,
-no endereço `https://mmsps.github.io/.well-known/assetlinks.json`:
+Sem ela, o app abre com a barra do navegador em cima. O arquivo é `public/.well-known/assetlinks.json`,
+publicado em `https://oscilapendulo.com.br/.well-known/assetlinks.json`:
 
     [{
       "relation": ["delegate_permission/common.handle_all_urls"],
@@ -39,4 +39,3 @@ no endereço `https://mmsps.github.io/.well-known/assetlinks.json`:
 O código SHA-256 é o da **chave de assinatura do app**, mostrado no Play Console depois do primeiro envio, e não o da chave de envio.
 A Play pode assinar com mais de uma chave, e todas precisam estar na lista. Para conferir, baixe o APK universal assinado no Explorador de pacotes do Play Console
 e veja as chaves dele com `apksigner verify --print-certs`.
-Nesse repositório é preciso também um arquivo vazio `.nojekyll`, ou o GitHub Pages ignora a pasta `.well-known`.
