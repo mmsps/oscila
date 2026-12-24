@@ -1,4 +1,5 @@
 import { Fragment } from 'react'
+import Anuncio from '../../components/Anuncio/Anuncio'
 import Cabecalho from '../../components/Cabecalho/Cabecalho'
 import EscolhaDeIdioma from '../../components/EscolhaDeIdioma/EscolhaDeIdioma'
 import { useTextos } from '../../content/interface'
@@ -42,6 +43,8 @@ export default function Sobre() {
       </p>
 
       <p className="sobre-versao">{sobre.versao(__VERSAO__)}</p>
+
+      <Anuncio lugar="sobre" />
     </section>
   )
 }

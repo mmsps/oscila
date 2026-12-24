@@ -60,6 +60,7 @@ export type Interface = {
     erroAoSalvar: string
     verInteiro: string
   }
+  anuncio: string
   editor: {
     criar: string
     editar: string
@@ -240,6 +241,7 @@ const pt: Interface = {
     erroAoSalvar: 'Não foi possível salvar. Tente de novo.',
     verInteiro: 'Ver inteiro',
   },
+  anuncio: 'Anúncio',
   editor: {
     criar: 'Criar gráfico',
     editar: 'Editar gráfico',
@@ -429,6 +431,7 @@ const en: Interface = {
     erroAoSalvar: 'Could not save. Please try again.',
     verInteiro: 'See whole chart',
   },
+  anuncio: 'Advertisement',
   editor: {
     criar: 'Create chart',
     editar: 'Edit chart',
@@ -618,6 +621,7 @@ const es: Interface = {
     erroAoSalvar: 'No se pudo guardar. Inténtalo de nuevo.',
     verInteiro: 'Ver completo',
   },
+  anuncio: 'Anuncio',
   editor: {
     criar: 'Crear gráfico',
     editar: 'Editar gráfico',

@@ -8,6 +8,22 @@ As regras das lojas mudam com frequência: confira cada item na documentação o
 - [x] Primeira versão (24/12/2026): em Gráficos, "Criar gráfico" monta um semicírculo de um anel, com nome, de 2 a 24 opções e cores. Fica só no aparelho (`oscila:meus-graficos`), abre em tela cheia e pode ser salvo em PNG e PDF, editado e excluído. A política de privacidade cita esses gráficos.
 - [ ] Decidir se vale ter mais de um anel, gráfico circular e passar um gráfico para outro aparelho. Se houver troca de gráficos entre pessoas, rever a classificação indicativa da Play, que declara não haver partilha de conteúdo.
 
+## Anúncios
+
+Espaços do Google AdSense preparados e **desligados** (`src/lib/anuncios.ts`): um na lista de gráficos, depois do sexto, e um no fim do Sobre. Nunca na consagração, no treino, no editor nem no gráfico aberto. Para ver os espaços: `VITE_ANUNCIOS=exemplo npm run dev`.
+
+- [ ] Decidir: anúncios, app pago, ou grátis com compra. Um app lançado grátis na Play não pode virar pago depois.
+- [ ] Decidir o endereço: há relatos contraditórios sobre o AdSense aprovar sites em `github.io`, e o GitHub Pages não é feito para sites principalmente comerciais. Um domínio próprio é o caminho mais seguro, mas muda o endereço dentro do pacote Android (pacote novo) e o que a pessoa guardou no aparelho não passa sozinho para ele. Melhor decidir antes de lançar.
+- [ ] Criar a conta no AdSense, enviar o site para aprovação e publicar o `ads.txt` na raiz do domínio.
+
+Só depois da aprovação, tudo na mesma publicação:
+
+- [ ] Preencher `cliente` e `blocos`, e deixar desligados os anúncios automáticos no AdSense.
+- [ ] Ligar no AdSense a mensagem de consentimento para a Europa e conferir as regras do Brasil (LGPD).
+- [ ] Política de privacidade nos três idiomas: hoje ela diz que não há anúncios nem coleta.
+- [ ] Texto do Sobre e da ficha da loja, se disserem que não há anúncios.
+- [ ] Play Console: "contém anúncios" e a coleta para publicidade em Segurança dos dados.
+
 ## Passo 1: Publicar na Google Play
 
 O Oscila já é um PWA instalável. Para a loja, ele é empacotado como um app Android que abre o site (Trusted Web Activity), sem reescrever o código.
