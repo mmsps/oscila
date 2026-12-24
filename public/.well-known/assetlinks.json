@@ -1,0 +1,16 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.mmsps.oscila",
+      "sha256_cert_fingerprints": [
+        "6D:7D:02:00:47:01:BE:00:25:E6:2E:5E:1F:E3:40:FB:13:34:98:76:E5:7F:EB:7D:38:D4:19:AE:DE:20:37:B6",
+        "DD:B3:FD:02:95:A0:C0:21:53:21:DC:89:20:70:09:5E:24:A0:DA:18:B9:EC:88:EF:69:62:DE:BD:42:F8:CB:F5",
+        "79:63:75:29:17:3F:57:A9:1E:E2:6A:64:B5:C4:FE:F3:25:AF:EA:75:FA:72:40:30:46:A3:96:5B:B5:EB:8A:68"
+      ]
+    }
+  }
+]

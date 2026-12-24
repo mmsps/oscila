@@ -4,9 +4,9 @@ import react from '@vitejs/plugin-react'
 import { VitePWA } from 'vite-plugin-pwa'
 import pacote from './package.json'
 
-// Publicado no GitHub Pages em https://<usuario>.github.io/oscila/
+// Publicado no GitHub Pages, no domínio próprio https://oscilapendulo.com.br/
 export default defineConfig({
-  base: '/oscila/',
+  base: '/',
   // Versão do app, lida do package.json e mostrada na tela Sobre.
   define: {
     __VERSAO__: JSON.stringify(pacote.version),
@@ -22,7 +22,7 @@ export default defineConfig({
         cleanupOutdatedCaches: true,
       },
       manifest: {
-        id: '/oscila/',
+        id: '/',
         name: 'Oscila',
         short_name: 'Oscila',
         description: 'Aprenda radiestesia com pêndulo, com calma.',
@@ -31,8 +31,8 @@ export default defineConfig({
         theme_color: '#f6f3ee',
         background_color: '#f6f3ee',
         display: 'standalone',
-        start_url: '/oscila/',
-        scope: '/oscila/',
+        start_url: '/',
+        scope: '/',
         icons: [
           // O Chrome escolhe um ícone para a tela inicial do celular (tamanho mais perto de 48 dp) e
           // outro para a tela que mostra antes da abertura (128 dp ou mais, sempre acima de 192 px).

@@ -12,7 +12,7 @@ O português é o original; ao mudar, atualize as traduções.
 | Categoria | Estilo de vida |
 | Idioma padrão | Português (Brasil) |
 | Traduções | Inglês (en-US) e espanhol (es-419) |
-| Política de privacidade | https://mmsps.github.io/oscila/privacidade.html |
+| Política de privacidade | https://oscilapendulo.com.br/privacidade.html |
 | E-mail de contato | (escolha um e-mail; ele fica público na loja) |
 | Ícone | `icone-loja-512.png` |
 

@@ -6,8 +6,39 @@ As regras das lojas mudam com frequência: confira cada item na documentação o
 ## Editor de gráficos
 
 - [x] Primeira versão (24/12/2026): em Gráficos, "Criar gráfico" monta um semicírculo de um anel, com nome, de 2 a 24 opções e cores. Fica só no aparelho (`oscila:meus-graficos`), abre em tela cheia e pode ser salvo em PNG e PDF, editado e excluído. A política de privacidade cita esses gráficos.
+- [ ] No editor, trocar o botão ↑ de mudar a ordem das opções por uma alça “⠿” (os pontinhos “::”) de arrastar e soltar. Precisa funcionar com o dedo no celular, e a ordem precisa continuar podendo ser mudada pelo teclado e pelo leitor de tela.
+- [x] Sentido do texto no editor: fica automático, sem botão (decidido em 24/12/2026). O app escolhe para o gráfico inteiro, pelo texto mais comprido.
 - [ ] Decidir se vale ter mais de um anel, gráfico circular e passar um gráfico para outro aparelho. Se houver troca de gráficos entre pessoas, rever a classificação indicativa da Play, que declara não haver partilha de conteúdo.
 - [x] Alça “⠿” no lugar do botão ↑ (24/12/2026): arrasta com o dedo ou o mouse para mudar a ordem das opções. Pelo teclado, as setas para cima e para baixo na alça; pelo leitor de tela, um botão “Subir a opção” que só ele encontra.
+
+## Domínio próprio: oscilapendulo.com.br
+
+Registrado no Registro.br em 24/12/2026, com renovação anual. **Não publique a mudança de endereço antes de o domínio estar ligado ao GitHub**: o site sairia do ar. Ordem:
+
+- [x] Preparar o site na raiz do domínio, com o `assetlinks.json` dentro dele, e o pacote Android (envio 4).
+- [x] No Registro.br, criar na zona DNS os quatro registros A na raiz (185.199.108.153, 185.199.109.153, 185.199.110.153 e 185.199.111.153) e o CNAME de `www` para `mmsps.github.io` (salvos em 24/12/2026).
+- [ ] Esperar os registros aparecerem na internet. Às 11h44 de 24/12/2026 ainda não apareciam. Se demorar, conferir se continuam em "Configurar zona DNS".
+- [ ] Quem faz o quê: o Mauricio (ou o Claude no Chrome) salva o domínio no GitHub Pages; a conversa do código faz o pull request e o merge logo em seguida, com o ok dele. Um passo sem o outro deixa o site quebrado.
+- [ ] Nas configurações do repositório `oscila`, em Pages, informar o domínio, publicar a mudança e ligar "Enforce HTTPS".
+- [ ] Conferir o site, a política de privacidade e o `assetlinks.json` no endereço novo.
+- [ ] Só então enviar o envio 4 (já assinado, na pasta "Oscila - Google Play" do Drive) no teste interno e trocar o endereço da política no Play Console.
+- [ ] Reinstalar o app nos celulares de teste. O que estava guardado no endereço antigo (treinos e gráficos) não passa para o novo.
+
+## Anúncios
+
+Espaços do Google AdSense preparados e **desligados** (`src/lib/anuncios.ts`): um na lista de gráficos, depois do sexto, e um no fim do Sobre. Nunca na consagração, no treino, no editor nem no gráfico aberto. Para ver os espaços: `VITE_ANUNCIOS=exemplo npm run dev`.
+
+- [ ] Decidir: anúncios, app pago, ou grátis com compra. Um app lançado grátis na Play não pode virar pago depois.
+- [x] Endereço: domínio próprio, `oscilapendulo.com.br`.
+- [ ] Criar a conta no AdSense, enviar o site para aprovação e publicar o `ads.txt` na raiz do domínio.
+
+Só depois da aprovação, tudo na mesma publicação:
+
+- [ ] Preencher `cliente` e `blocos`, e deixar desligados os anúncios automáticos no AdSense.
+- [ ] Ligar no AdSense a mensagem de consentimento para a Europa e conferir as regras do Brasil (LGPD).
+- [ ] Política de privacidade nos três idiomas: hoje ela diz que não há anúncios nem coleta.
+- [ ] Texto do Sobre e da ficha da loja, se disserem que não há anúncios.
+- [ ] Play Console: "contém anúncios" e a coleta para publicidade em Segurança dos dados.
 
 ## Passo 1: Publicar na Google Play
 

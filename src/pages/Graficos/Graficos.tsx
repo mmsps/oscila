@@ -1,10 +1,15 @@
 import { Link, useNavigate } from 'react-router'
+import Anuncio from '../../components/Anuncio/Anuncio'
 import Cabecalho from '../../components/Cabecalho/Cabecalho'
 import Grafico from '../../components/Grafico/Grafico'
 import { useGraficos, type DefinicaoDeGrafico } from '../../content/graficos'
 import { useTextos } from '../../content/interface'
+import { temAnuncio } from '../../lib/anuncios'
 import { meusGraficos } from '../../lib/meusGraficos'
 import { abrirNaHorizontal } from '../../lib/telaCheia'
+
+// O anúncio fica entre os cartões, depois deste número de gráficos.
+const GRAFICOS_ANTES_DO_ANUNCIO = 6
 
 export default function Graficos() {
   const navigate = useNavigate()
@@ -47,7 +52,15 @@ export default function Graficos() {
           <h2>{t.graficosDoOscila}</h2>
         </>
       )}
-      {lista(graficos.graficos)}
+      {temAnuncio('graficos') ? (
+        <>
+          {lista(graficos.graficos.slice(0, GRAFICOS_ANTES_DO_ANUNCIO))}
+          <Anuncio lugar="graficos" />
+          {lista(graficos.graficos.slice(GRAFICOS_ANTES_DO_ANUNCIO))}
+        </>
+      ) : (
+        lista(graficos.graficos)
+      )}
     </section>
   )
 }

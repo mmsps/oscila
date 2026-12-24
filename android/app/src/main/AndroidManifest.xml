@@ -8,7 +8,7 @@
         android:supportsRtl="true"
         android:theme="@style/Oscila">
 
-        <!-- Liga o app ao site. O outro lado fica em mmsps.github.io/.well-known/assetlinks.json -->
+        <!-- Liga o app ao site. O outro lado fica em public/.well-known/assetlinks.json -->
         <meta-data
             android:name="asset_statements"
             android:resource="@string/ligacao_com_o_site" />
@@ -19,7 +19,7 @@
             android:exported="true">
             <meta-data
                 android:name="android.support.customtabs.trusted.DEFAULT_URL"
-                android:value="https://mmsps.github.io/oscila/" />
+                android:value="https://oscilapendulo.com.br/" />
             <!-- Barras da cor do fundo, como no site, também no modo escuro do celular. -->
             <meta-data
                 android:name="android.support.customtabs.trusted.STATUS_BAR_COLOR"
@@ -56,8 +56,7 @@
                 <category android:name="android.intent.category.DEFAULT" />
                 <category android:name="android.intent.category.BROWSABLE" />
                 <data
-                    android:host="mmsps.github.io"
-                    android:pathPrefix="/oscila/"
+                    android:host="oscilapendulo.com.br"
                     android:scheme="https" />
             </intent-filter>
         </activity>
@@ -70,7 +69,7 @@
             android:exported="false">
             <meta-data
                 android:name="android.support.customtabs.trusted.MANAGE_SPACE_URL"
-                android:value="https://mmsps.github.io/oscila/" />
+                android:value="https://oscilapendulo.com.br/" />
         </activity>
 
         <provider
