@@ -7,7 +7,7 @@ As regras das lojas mudam com frequência: confira cada item na documentação o
 
 - [x] Primeira versão (24/12/2026): em Gráficos, "Criar gráfico" monta um semicírculo de um anel, com nome, de 2 a 24 opções e cores. Fica só no aparelho (`oscila:meus-graficos`), abre em tela cheia e pode ser salvo em PNG e PDF, editado e excluído. A política de privacidade cita esses gráficos.
 - [ ] No editor, trocar o botão ↑ de mudar a ordem das opções por uma alça “⠿” (os pontinhos “::”) de arrastar e soltar. Precisa funcionar com o dedo no celular, e a ordem precisa continuar podendo ser mudada pelo teclado e pelo leitor de tela.
-- [ ] No editor, um botão para escolher o sentido do texto: horizontal ou acompanhando o ângulo da linha da célula. Hoje o app escolhe sozinho entre seguir o arco e seguir o raio. A escolha fica guardada no gráfico e vale também na tela cheia, no PNG e no PDF; na horizontal, o texto precisa diminuir para caber na célula.
+- [x] Sentido do texto no editor: fica automático, sem botão (decidido em 24/12/2026). O app escolhe para o gráfico inteiro, pelo texto mais comprido.
 - [ ] Decidir se vale ter mais de um anel, gráfico circular e passar um gráfico para outro aparelho. Se houver troca de gráficos entre pessoas, rever a classificação indicativa da Play, que declara não haver partilha de conteúdo.
 
 ## Domínio próprio: oscilapendulo.com.br
