@@ -15,7 +15,9 @@ As regras das lojas mudam com frequência: confira cada item na documentação o
 Registrado no Registro.br em 24/12/2026, com renovação anual. **Não publique a mudança de endereço antes de o domínio estar ligado ao GitHub**: o site sairia do ar. Ordem:
 
 - [x] Preparar o site na raiz do domínio, com o `assetlinks.json` dentro dele, e o pacote Android (envio 4).
-- [ ] No Registro.br, apontar o domínio para o GitHub Pages: quatro registros A na raiz (185.199.108.153, 185.199.109.153, 185.199.110.153 e 185.199.111.153) e um CNAME de `www` para `mmsps.github.io`.
+- [x] No Registro.br, criar na zona DNS os quatro registros A na raiz (185.199.108.153, 185.199.109.153, 185.199.110.153 e 185.199.111.153) e o CNAME de `www` para `mmsps.github.io` (salvos em 24/12/2026).
+- [ ] Esperar os registros aparecerem na internet. Às 11h44 de 24/12/2026 ainda não apareciam. Se demorar, conferir se continuam em "Configurar zona DNS".
+- [ ] Quem faz o quê: o Mauricio (ou o Claude no Chrome) salva o domínio no GitHub Pages; a conversa do código faz o pull request e o merge logo em seguida, com o ok dele. Um passo sem o outro deixa o site quebrado.
 - [ ] Nas configurações do repositório `oscila`, em Pages, informar o domínio, publicar a mudança e ligar "Enforce HTTPS".
 - [ ] Conferir o site, a política de privacidade e o `assetlinks.json` no endereço novo.
 - [ ] Só então enviar o envio 4 (já assinado, na pasta "Oscila - Google Play" do Drive) no teste interno e trocar o endereço da política no Play Console.
