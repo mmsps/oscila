@@ -9,6 +9,7 @@ As regras das lojas mudam com frequência: confira cada item na documentação o
 - [ ] No editor, trocar o botão ↑ de mudar a ordem das opções por uma alça “⠿” (os pontinhos “::”) de arrastar e soltar. Precisa funcionar com o dedo no celular, e a ordem precisa continuar podendo ser mudada pelo teclado e pelo leitor de tela.
 - [x] Sentido do texto no editor: fica automático, sem botão (decidido em 24/12/2026). O app escolhe para o gráfico inteiro, pelo texto mais comprido.
 - [ ] Decidir se vale ter mais de um anel, gráfico circular e passar um gráfico para outro aparelho. Se houver troca de gráficos entre pessoas, rever a classificação indicativa da Play, que declara não haver partilha de conteúdo.
+- [x] Alça “⠿” no lugar do botão ↑ (24/12/2026): arrasta com o dedo ou o mouse para mudar a ordem das opções. Pelo teclado, as setas para cima e para baixo na alça; pelo leitor de tela, um botão “Subir a opção” que só ele encontra.
 
 ## Domínio próprio: oscilapendulo.com.br
 

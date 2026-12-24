@@ -74,6 +74,9 @@ export type Interface = {
     opcao: (n: number) => string
     corDaOpcao: (n: number) => string
     subir: (n: number) => string
+    mover: (n: number) => string
+    comoMover: string
+    moveu: (n: number, total: number) => string
     tirar: (n: number) => string
     usarCores: string
     acrescentar: string
@@ -255,6 +258,9 @@ const pt: Interface = {
     opcao: (n) => `Opção ${n}`,
     corDaOpcao: (n) => `Cor da opção ${n}`,
     subir: (n) => `Subir a opção ${n}`,
+    mover: (n) => `Mudar a ordem da opção ${n}`,
+    comoMover: 'Arraste, ou use as setas para cima e para baixo do teclado.',
+    moveu: (n, total) => `Opção na posição ${n} de ${total}.`,
     tirar: (n) => `Tirar a opção ${n}`,
     usarCores: 'Usar cores',
     acrescentar: 'Acrescentar opção',
@@ -445,6 +451,9 @@ const en: Interface = {
     opcao: (n) => `Option ${n}`,
     corDaOpcao: (n) => `Color of option ${n}`,
     subir: (n) => `Move option ${n} up`,
+    mover: (n) => `Reorder option ${n}`,
+    comoMover: 'Drag, or use the up and down arrow keys.',
+    moveu: (n, total) => `Option in position ${n} of ${total}.`,
     tirar: (n) => `Remove option ${n}`,
     usarCores: 'Use colors',
     acrescentar: 'Add option',
@@ -635,6 +644,9 @@ const es: Interface = {
     opcao: (n) => `Opción ${n}`,
     corDaOpcao: (n) => `Color de la opción ${n}`,
     subir: (n) => `Subir la opción ${n}`,
+    mover: (n) => `Cambiar el orden de la opción ${n}`,
+    comoMover: 'Arrastra, o usa las flechas arriba y abajo del teclado.',
+    moveu: (n, total) => `Opción en la posición ${n} de ${total}.`,
     tirar: (n) => `Quitar la opción ${n}`,
     usarCores: 'Usar colores',
     acrescentar: 'Añadir opción',
