@@ -37,4 +37,6 @@ no endereço `https://mmsps.github.io/.well-known/assetlinks.json`:
     }]
 
 O código SHA-256 é o da **chave de assinatura do app**, mostrado no Play Console depois do primeiro envio, e não o da chave de envio.
+A Play pode assinar com mais de uma chave, e todas precisam estar na lista. Para conferir, baixe o APK universal assinado no Explorador de pacotes do Play Console
+e veja as chaves dele com `apksigner verify --print-certs`.
 Nesse repositório é preciso também um arquivo vazio `.nojekyll`, ou o GitHub Pages ignora a pasta `.well-known`.
