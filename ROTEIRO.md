@@ -13,15 +13,15 @@ As regras das lojas mudam com frequência: confira cada item na documentação o
 
 ## Domínio próprio: oscilapendulo.com.br
 
-Registrado no Registro.br em 24/12/2026, com renovação anual. **Não publique a mudança de endereço antes de o domínio estar ligado ao GitHub**: o site sairia do ar. Ordem:
+Registrado no Registro.br em 24/12/2026, com renovação anual. **No ar desde 24/12/2026** (pull request #27): o site é servido em https://oscilapendulo.com.br/ e o endereço antigo, `mmsps.github.io/oscila/`, redireciona para ele. Ordem:
 
 - [x] Preparar o site na raiz do domínio, com o `assetlinks.json` dentro dele, e o pacote Android (envio 4).
 - [x] No Registro.br, criar na zona DNS os quatro registros A na raiz (185.199.108.153, 185.199.109.153, 185.199.110.153 e 185.199.111.153) e o CNAME de `www` para `mmsps.github.io` (salvos em 24/12/2026).
-- [ ] Esperar os registros aparecerem na internet. Às 11h44 de 24/12/2026 ainda não apareciam. Se demorar, conferir se continuam em "Configurar zona DNS".
-- [ ] Quem faz o quê: o Mauricio (ou o Claude no Chrome) salva o domínio no GitHub Pages; a conversa do código faz o pull request e o merge logo em seguida, com o ok dele. Um passo sem o outro deixa o site quebrado.
-- [ ] Nas configurações do repositório `oscila`, em Pages, informar o domínio, publicar a mudança e ligar "Enforce HTTPS".
-- [ ] Conferir o site, a política de privacidade e o `assetlinks.json` no endereço novo.
-- [ ] Só então enviar o envio 4 (já assinado, na pasta "Oscila - Google Play" do Drive) no teste interno e trocar o endereço da política no Play Console.
+- [x] Esperar os registros aparecerem na internet (conferidos em 24/12/2026).
+- [x] Nas configurações do repositório `oscila`, em Pages, informar o domínio e publicar a mudança logo em seguida (24/12/2026, pull request #27).
+- [x] Conferir o site, a política de privacidade e o `assetlinks.json` no endereço novo (24/12/2026, todos respondendo com HTTPS).
+- [ ] Em Pages, ligar "Enforce HTTPS". Na conferência de 24/12/2026, o endereço antigo ainda redirecionava para `http://`.
+- [ ] Enviar o envio 4 (já assinado, na pasta "Oscila - Google Play" do Drive) no teste interno e trocar o endereço da política no Play Console para `https://oscilapendulo.com.br/privacidade.html`.
 - [ ] Reinstalar o app nos celulares de teste. O que estava guardado no endereço antigo (treinos e gráficos) não passa para o novo.
 
 ## Anúncios
@@ -50,7 +50,7 @@ O Oscila já é um PWA instalável. Para a loja, ele é empacotado como um app A
 - [x] Enviar `oscila-0.1.0-envio3.aab` (na pasta "Oscila - Google Play" do Drive) no teste interno. O envio 2 fecha sozinho ao abrir, porque faltava declarar a tela `ManageDataLauncherActivity` no pacote. Corrigido no envio 3, que abre normalmente no celular.
 - [x] No pacote Android, deixar transparente o ícone da abertura do sistema (o ícone redondo que o Android mostra antes da abertura do Oscila). Na versão instalada pelo site, o manifesto traz um ícone para a tela inicial e uma imagem transparente, maior, para essa tela, e nenhum ícone `maskable`, que deixa um fio em círculo: o Chrome escolhe pelo tamanho (conferido no código do Chromium). O GitHub Pages guarda o manifesto por 10 minutos: só reinstale o app uns 15 minutos depois de publicar. Falta confirmar no celular.
 - [x] Abrir o app da Play sem a barra de endereços (confirmado no celular em 24/12/2026). O arquivo `.well-known/assetlinks.json`, que liga o app ao site, está publicado no repositório `mmsps.github.io`. Em 24/12/2026 entrou nele a chave `6D:7D:02:00…`, que assina o APK da Play e faltava: só com as duas chaves copiadas do Play Console, a barra aparecia. Não tire nenhuma das três.
-- [x] Política de privacidade numa página pública, dizendo que o app não coleta dados e guarda tudo só no aparelho (`public/privacidade.html`, publicada em `mmsps.github.io/oscila/privacidade.html`).
+- [x] Política de privacidade numa página pública, dizendo que o app não coleta dados e guarda tudo só no aparelho (`public/privacidade.html`, publicada em `oscilapendulo.com.br/privacidade.html`).
 - [ ] Formulário de segurança dos dados (Data safety): nenhum dado coletado nem compartilhado.
 - [ ] Questionário de classificação indicativa, público-alvo e declaração de anúncios (nenhum).
 - [ ] Ficha da loja: ícone 512 px, imagem de destaque, capturas de tela de celular, descrição curta e completa. Textos, imagens e respostas dos formulários prontos em `loja/`; falta enviar no Play Console. Até a primeira revisão do Google, a página da Play mostra `io.github.mmsps.oscila (unreviewed)` e o robozinho do Android; o app instalado já aparece com o nome e o ícone certos.
