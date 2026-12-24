@@ -7,6 +7,7 @@ As regras das lojas mudam com frequência: confira cada item na documentação o
 
 - [x] Primeira versão (24/12/2026): em Gráficos, "Criar gráfico" monta um semicírculo de um anel, com nome, de 2 a 24 opções e cores. Fica só no aparelho (`oscila:meus-graficos`), abre em tela cheia e pode ser salvo em PNG e PDF, editado e excluído. A política de privacidade cita esses gráficos.
 - [ ] Decidir se vale ter mais de um anel, gráfico circular e passar um gráfico para outro aparelho. Se houver troca de gráficos entre pessoas, rever a classificação indicativa da Play, que declara não haver partilha de conteúdo.
+- [x] Alça “⠿” no lugar do botão ↑ (24/12/2026): arrasta com o dedo ou o mouse para mudar a ordem das opções. Pelo teclado, as setas para cima e para baixo na alça; pelo leitor de tela, um botão “Subir a opção” que só ele encontra.
 
 ## Passo 1: Publicar na Google Play
 
