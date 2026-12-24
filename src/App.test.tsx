@@ -35,6 +35,26 @@ describe('gráfico aberto', () => {
   })
 })
 
+describe('editor de gráfico', () => {
+  const renderizar = (rota: string) =>
+    renderToString(
+      <MemoryRouter initialEntries={[rota]}>
+        <App />
+      </MemoryRouter>,
+    )
+
+  it('abre a criação de um gráfico a partir da lista', () => {
+    expect(renderizar('/graficos')).toContain('href="/graficos/novo"')
+    const html = renderizar('/graficos/novo')
+    expect(html).toContain('<h1>Criar gráfico</h1>')
+    expect(html).toContain('class="grafico"')
+  })
+
+  it('avisa quando o gráfico a editar não existe', () => {
+    expect(renderizar('/graficos/meu-nada/editar')).toContain('não foi encontrado')
+  })
+})
+
 describe('sobre', () => {
   it('mostra a versão do app', () => {
     const html = renderToString(
