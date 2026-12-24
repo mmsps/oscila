@@ -60,6 +60,31 @@ export type Interface = {
     erroAoSalvar: string
     verInteiro: string
   }
+  editor: {
+    criar: string
+    editar: string
+    botaoEditar: string
+    meusGraficos: string
+    graficosDoOscila: string
+    introducao: string
+    previa: string
+    nome: string
+    opcoes: string
+    opcao: (n: number) => string
+    corDaOpcao: (n: number) => string
+    subir: (n: number) => string
+    tirar: (n: number) => string
+    usarCores: string
+    acrescentar: string
+    salvar: string
+    cancelar: string
+    excluir: string
+    confirmarExclusao: (titulo: string) => string
+    faltaNome: string
+    faltamOpcoes: string
+    erroAoGuardar: string
+    soNoAparelho: string
+  }
   movimento: string
   movimentoDoDiagrama: (nome: string) => string
   alvo: string
@@ -214,6 +239,31 @@ const pt: Interface = {
     fechar: 'Fechar',
     erroAoSalvar: 'Não foi possível salvar. Tente de novo.',
     verInteiro: 'Ver inteiro',
+  },
+  editor: {
+    criar: 'Criar gráfico',
+    editar: 'Editar gráfico',
+    botaoEditar: 'Editar',
+    meusGraficos: 'Meus gráficos',
+    graficosDoOscila: 'Gráficos do Oscila',
+    introducao: 'Dê um nome ao gráfico e escreva as opções. Elas aparecem da esquerda para a direita.',
+    previa: 'Seu gráfico',
+    nome: 'Nome do gráfico',
+    opcoes: 'Opções',
+    opcao: (n) => `Opção ${n}`,
+    corDaOpcao: (n) => `Cor da opção ${n}`,
+    subir: (n) => `Subir a opção ${n}`,
+    tirar: (n) => `Tirar a opção ${n}`,
+    usarCores: 'Usar cores',
+    acrescentar: 'Acrescentar opção',
+    salvar: 'Salvar',
+    cancelar: 'Cancelar',
+    excluir: 'Excluir gráfico',
+    confirmarExclusao: (titulo) => `Excluir o gráfico “${titulo}”? Não dá para desfazer.`,
+    faltaNome: 'Dê um nome ao gráfico.',
+    faltamOpcoes: 'Escreva pelo menos duas opções.',
+    erroAoGuardar: 'Não foi possível guardar neste aparelho. Tente de novo.',
+    soNoAparelho: 'Os seus gráficos ficam só neste aparelho.',
   },
   movimento: 'Movimento',
   movimentoDoDiagrama: (nome) => `Movimento ${nome}`,
@@ -379,6 +429,31 @@ const en: Interface = {
     erroAoSalvar: 'Could not save. Please try again.',
     verInteiro: 'See whole chart',
   },
+  editor: {
+    criar: 'Create chart',
+    editar: 'Edit chart',
+    botaoEditar: 'Edit',
+    meusGraficos: 'My charts',
+    graficosDoOscila: 'Oscila charts',
+    introducao: 'Name your chart and write the options. They appear from left to right.',
+    previa: 'Your chart',
+    nome: 'Chart name',
+    opcoes: 'Options',
+    opcao: (n) => `Option ${n}`,
+    corDaOpcao: (n) => `Color of option ${n}`,
+    subir: (n) => `Move option ${n} up`,
+    tirar: (n) => `Remove option ${n}`,
+    usarCores: 'Use colors',
+    acrescentar: 'Add option',
+    salvar: 'Save',
+    cancelar: 'Cancel',
+    excluir: 'Delete chart',
+    confirmarExclusao: (titulo) => `Delete the chart “${titulo}”? This cannot be undone.`,
+    faltaNome: 'Give your chart a name.',
+    faltamOpcoes: 'Write at least two options.',
+    erroAoGuardar: 'Could not save on this device. Please try again.',
+    soNoAparelho: 'Your charts stay only on this device.',
+  },
   movimento: 'Movement',
   movimentoDoDiagrama: (nome) => `${nome} movement`,
   alvo: 'Target with a cross in the center',
@@ -542,6 +617,31 @@ const es: Interface = {
     fechar: 'Cerrar',
     erroAoSalvar: 'No se pudo guardar. Inténtalo de nuevo.',
     verInteiro: 'Ver completo',
+  },
+  editor: {
+    criar: 'Crear gráfico',
+    editar: 'Editar gráfico',
+    botaoEditar: 'Editar',
+    meusGraficos: 'Mis gráficos',
+    graficosDoOscila: 'Gráficos de Oscila',
+    introducao: 'Ponle un nombre al gráfico y escribe las opciones. Aparecen de izquierda a derecha.',
+    previa: 'Tu gráfico',
+    nome: 'Nombre del gráfico',
+    opcoes: 'Opciones',
+    opcao: (n) => `Opción ${n}`,
+    corDaOpcao: (n) => `Color de la opción ${n}`,
+    subir: (n) => `Subir la opción ${n}`,
+    tirar: (n) => `Quitar la opción ${n}`,
+    usarCores: 'Usar colores',
+    acrescentar: 'Añadir opción',
+    salvar: 'Guardar',
+    cancelar: 'Cancelar',
+    excluir: 'Eliminar gráfico',
+    confirmarExclusao: (titulo) => `¿Eliminar el gráfico “${titulo}”? No se puede deshacer.`,
+    faltaNome: 'Ponle un nombre al gráfico.',
+    faltamOpcoes: 'Escribe al menos dos opciones.',
+    erroAoGuardar: 'No se pudo guardar en este dispositivo. Inténtalo de nuevo.',
+    soNoAparelho: 'Tus gráficos se quedan solo en este dispositivo.',
   },
   movimento: 'Movimiento',
   movimentoDoDiagrama: (nome) => `Movimiento ${nome}`,

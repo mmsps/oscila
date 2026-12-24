@@ -1,12 +1,16 @@
-import { useNavigate } from 'react-router'
+import { Link, useNavigate } from 'react-router'
 import Cabecalho from '../../components/Cabecalho/Cabecalho'
 import Grafico from '../../components/Grafico/Grafico'
-import { useGraficos } from '../../content/graficos'
+import { useGraficos, type DefinicaoDeGrafico } from '../../content/graficos'
+import { useTextos } from '../../content/interface'
+import { meusGraficos } from '../../lib/meusGraficos'
 import { abrirNaHorizontal } from '../../lib/telaCheia'
 
 export default function Graficos() {
   const navigate = useNavigate()
   const graficos = useGraficos()
+  const { editor: t } = useTextos()
+  const meus = meusGraficos()
 
   function abrir(id: string) {
     // A tela cheia precisa ser pedida no próprio toque; navegamos logo em seguida.
@@ -14,22 +18,36 @@ export default function Graficos() {
     navigate(`/graficos/${id}`)
   }
 
+  const lista = (itens: DefinicaoDeGrafico[]) => (
+    <ul className="lista-graficos">
+      {itens.map((g) => (
+        <li key={g.id}>
+          <button type="button" className="cartao-grafico" onClick={() => abrir(g.id)}>
+            <Grafico definicao={g} />
+            <span className="cartao-grafico-titulo">{g.titulo}</span>
+            {g.descricao && <span className="nota">{g.descricao}</span>}
+            {g.fonte && <span className="cartao-grafico-fonte">{g.fonte}</span>}
+          </button>
+        </li>
+      ))}
+    </ul>
+  )
+
   return (
     <section>
       <Cabecalho titulo={graficos.titulo} />
       <p>{graficos.introducao}</p>
-      <ul className="lista-graficos">
-        {graficos.graficos.map((g) => (
-          <li key={g.id}>
-            <button type="button" className="cartao-grafico" onClick={() => abrir(g.id)}>
-              <Grafico definicao={g} />
-              <span className="cartao-grafico-titulo">{g.titulo}</span>
-              {g.descricao && <span className="nota">{g.descricao}</span>}
-              {g.fonte && <span className="cartao-grafico-fonte">{g.fonte}</span>}
-            </button>
-          </li>
-        ))}
-      </ul>
+      <Link to="/graficos/novo" className="botao secundario criar-grafico">
+        {t.criar}
+      </Link>
+      {meus.length > 0 && (
+        <>
+          <h2>{t.meusGraficos}</h2>
+          {lista(meus)}
+          <h2>{t.graficosDoOscila}</h2>
+        </>
+      )}
+      {lista(graficos.graficos)}
     </section>
   )
 }

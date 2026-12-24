@@ -3,6 +3,11 @@
 Passos combinados para o fim do projeto, depois que o app estiver completo.
 As regras das lojas mudam com frequência: confira cada item na documentação oficial na hora de fazer.
 
+## Editor de gráficos
+
+- [x] Primeira versão (24/12/2026): em Gráficos, "Criar gráfico" monta um semicírculo de um anel, com nome, de 2 a 24 opções e cores. Fica só no aparelho (`oscila:meus-graficos`), abre em tela cheia e pode ser salvo em PNG e PDF, editado e excluído. A política de privacidade cita esses gráficos.
+- [ ] Decidir se vale ter mais de um anel, gráfico circular e passar um gráfico para outro aparelho. Se houver troca de gráficos entre pessoas, rever a classificação indicativa da Play, que declara não haver partilha de conteúdo.
+
 ## Passo 1: Publicar na Google Play
 
 O Oscila já é um PWA instalável. Para a loja, ele é empacotado como um app Android que abre o site (Trusted Web Activity), sem reescrever o código.

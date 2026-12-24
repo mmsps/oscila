@@ -6,6 +6,7 @@ import Zoom from '../../components/Zoom/Zoom'
 import { buscarGrafico, useGraficos } from '../../content/graficos'
 import { useTextos } from '../../content/interface'
 import { useIdioma } from '../../lib/idioma'
+import { buscarMeuGrafico } from '../../lib/meusGraficos'
 import { salvarPdf, salvarPng } from '../../lib/exportar'
 import { useTelaAcesa } from '../../lib/telaAcesa'
 import { abrirNaHorizontal, sairDaTelaCheia, useEmTelaCheia, useNaVertical } from '../../lib/telaCheia'
@@ -16,7 +17,8 @@ export default function GraficoAberto() {
   const { idioma } = useIdioma()
   const graficos = useGraficos()
   const t = useTextos()
-  const definicao = buscarGrafico(id, idioma)
+  const meu = buscarMeuGrafico(id)
+  const definicao = buscarGrafico(id, idioma) ?? meu
   const naVertical = useNaVertical()
   const emTelaCheia = useEmTelaCheia()
   const podeTelaCheia = typeof document !== 'undefined' && document.fullscreenEnabled
@@ -62,6 +64,11 @@ export default function GraficoAberto() {
           {podeTelaCheia && !emTelaCheia && (
             <button type="button" className="botao-discreto" onClick={() => abrirNaHorizontal()}>
               {t.grafico.telaCheia}
+            </button>
+          )}
+          {meu && (
+            <button type="button" className="botao-discreto" onClick={() => navigate(`/graficos/${meu.id}/editar`)}>
+              {t.editor.botaoEditar}
             </button>
           )}
           <button type="button" className="botao-discreto" disabled={salvando} onClick={() => salvar(salvarPng)}>
